@@ -11,7 +11,7 @@
   var homeBtn = document.getElementById("home");
   var IMG = "/img/guida/";
   function src(f) { return IMG + f; }
-  var WA = "https://wa.me/393651656864";
+  var WA = "https://wa.me/393791656864";
   var MAPS = "https://www.google.com/maps/dir/?api=1&destination=";
 
   // ---------- stato ----------
@@ -180,7 +180,7 @@
       '<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?q=Dimora+delle+Storie+Tempio+Pausania">' + esc(t("writeReview")) + "</a>" +
       '<div class="filo"></div><h2 style="text-align:center">' + esc(t("thanksForChoosing")) + "</h2>" +
       '<div class="scheda vel velluto-chiaro contatti" id="contatti"><p class="serif" style="font-size:24px;color:var(--crema);margin-bottom:8px">Luca, Ornella e Alice</p>' +
-      '<a href="' + WA + '" target="_blank" rel="noopener">' + ic("phone") + "+39 365 165 6864</a>" +
+      '<a href="' + WA + '" target="_blank" rel="noopener">' + ic("phone") + "+39 379 165 6864</a>" +
       '<a href="mailto:info@dimoradellestorie.com">' + ic("mail") + "info@dimoradellestorie.com</a></div>" +
       '<h2 style="text-align:center">' + esc(t("keepInTouchTitle")) + '</h2><p class="firma">Luca, Ornella e Alice</p>';
   };
