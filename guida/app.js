@@ -136,17 +136,17 @@
     return "<h1>" + esc(t("wifiTitle")) + '</h1><div class="scheda vel velluto-chiaro">' + corpo + "</div>";
   };
   V.rules = function () {
-    return "<h1>" + esc(t("menuRules")) + '</h1><div class="scheda">' +
+    return '<h1 class="voce-menu">' + esc(t("menuRules")) + '</h1><div class="scheda">' +
       [1, 2, 3, 4, 5, 6].map(function (n) { return '<h3 style="margin-top:' + (n > 1 ? "22px" : "0") + '">' + esc(t("rule" + n + "Title")) + "</h3><p>" + esc(t("rule" + n + "Desc")) + "</p>"; }).join("") +
       "</div><h2>" + esc(t("wasteManagementTitle")) + "</h2><p>" + esc(t("wasteManagementDesc")) + '</p><div class="scheda vel"><h3>' + esc(t("wasteScheduleTitle")) + '</h3><p class="pre">' + esc(t("wasteSchedule")) + "</p><p>" + esc(t("wasteNB")) + "</p></div><p>" + esc(t("wasteNote")) + "</p>";
   };
   V.faq = function () {
-    return "<h1>" + esc(t("menuFaq")) + "</h1>" + [1, 2, 3, 4].map(function (n) {
+    return '<h1 class="voce-menu">' + esc(t("menuFaq")) + "</h1>" + [1, 2, 3, 4].map(function (n) {
       return "<details><summary>" + esc(t("faq" + n + "Q")) + '</summary><p class="pre">' + esc(t("faq" + n + "A")) + "</p></details>";
     }).join("");
   };
   V.supermarket = function () {
-    return "<h1>" + esc(t("menuSupermarket")) + '</h1><p class="sotto">' + esc(t("supermarketSubtitle")) + "</p>" + SPESA.map(luogo).join("") +
+    return '<h1 class="voce-menu">' + esc(t("menuSupermarket")) + '</h1><p class="sotto">' + esc(t("supermarketSubtitle")) + "</p>" + SPESA.map(luogo).join("") +
       "<h2>" + esc(t("whereToBuy")) + "</h2><h3>" + esc(t("clothing")) + "</h3>" + ABITI.map(luogo).join("");
   };
   V.food = function () {
@@ -170,7 +170,7 @@
     var extra = [["extraCleaning", "extraCleaningPrice", "pulizia-extra.webp"], ["bathLinen", "linenPrice", "biancheria.webp"]];
     return "<h1>" + esc(t("servicesTitlePage")) + "</h1><h3>" + esc(t("laundryTitle")) + "</h3>" + LAVANDERIA.map(luogo).join("") +
       "<h2>" + esc(t("extraServicesTitle")) + '</h2><p class="sotto">' + esc(t("contactToRequest")) + '</p><div class="scheda">' +
-      extra.map(function (s) { return '<div class="luogo"><div class="tondo" style="width:72px;height:72px"><img loading="lazy" src="' + src(s[2]) + '" alt=""></div><div><h4>' + esc(t(s[0])) + '</h4><p class="dist">' + esc(t(s[1])) + "</p></div></div>"; }).join("") +
+      extra.map(function (s) { return '<div class="luogo"><div class="tondo"><img loading="lazy" src="' + src(s[2]) + '" alt=""></div><div><h4>' + esc(t(s[0])) + '</h4><p class="dist">' + esc(t(s[1])) + "</p></div></div>"; }).join("") +
       '</div><div class="azioni"><a class="btn wa" href="' + WA + '" target="_blank" rel="noopener">' + ic("message-circle") + "WhatsApp</a></div>";
   };
   V.review = function () {

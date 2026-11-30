@@ -30,7 +30,7 @@ h1,h2,h3,.serif{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;font-opt
 /* testata */
 .top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;background:rgba(15,17,26,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--riga)}
 .top .logo{height:52px;display:block}
-.btn-ic{appearance:none;border:1px solid var(--riga);background:transparent;color:var(--oro2);width:42px;height:42px;border-radius:50%;display:grid;place-items:center;cursor:pointer}
+.btn-ic{appearance:none;border:1px solid var(--riga);background:transparent;color:var(--oro2);width:42px;height:42px;border-radius:12px;display:grid;place-items:center;cursor:pointer}
 .btn-ic svg{width:20px;height:20px}
 .lingue{position:relative}
 .lingue select{appearance:none;background:transparent;border:1px solid var(--riga);color:var(--crema);border-radius:999px;padding:9px 30px 9px 14px;font:500 13px 'Inter';letter-spacing:.08em;cursor:pointer}
@@ -56,12 +56,13 @@ main{max-width:760px;margin:0 auto;padding:0 20px 80px}
 /* navigazione interna */
 .chips{display:flex;gap:8px;overflow-x:auto;padding:18px 2px 6px;margin:0 -20px 0;padding-left:20px;padding-right:20px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
-.chip{flex:none;appearance:none;border:1px solid var(--riga);background:transparent;color:var(--oro2);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;cursor:pointer}
+.chip{flex:none;appearance:none;border:1px solid var(--riga);background:transparent;color:var(--oro2);width:48px;height:48px;border-radius:14px;display:grid;place-items:center;cursor:pointer}
 .chip svg{width:20px;height:20px}
 .chip.on{background:var(--oro);color:#1A1406;border-color:var(--oro)}
 .vista{animation:entra .5s cubic-bezier(.2,.7,.1,1) both}
 @keyframes entra{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-.vista h1{font-size:clamp(36px,8vw,54px);line-height:1.08;margin:28px 0 18px;white-space:pre-line}
+.vista h1{font-size:clamp(32px,7vw,50px);line-height:1.1;margin:28px 0 18px;white-space:pre-line;overflow-wrap:break-word;hyphens:auto}
+.vista h1.voce-menu{text-transform:lowercase}.vista h1.voce-menu::first-letter{text-transform:uppercase}
 .vista h2{font-size:30px;margin:44px 0 12px;color:var(--crema)}
 .vista h3{font-size:24px;margin:0 0 8px;color:var(--oro2)}
 .vista p{color:var(--fioco);margin:0 0 14px}
@@ -82,7 +83,7 @@ ol.passi li{counter-increment:p;display:flex;gap:12px;margin:0 0 10px;color:var(
 ol.passi li::before{content:counter(p);flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--oro);color:var(--oro2);display:grid;place-items:center;font:600 12px 'Inter'}
 .luogo{display:flex;align-items:center;gap:18px;padding:18px 0;border-bottom:1px solid var(--riga)}
 .luogo:last-child{border-bottom:0}
-.luogo .tondo{flex:none;width:96px;height:96px;border-radius:50%;overflow:hidden;border:2px solid rgba(212,166,90,.55);background:#f4efe6}
+.luogo .tondo{flex:none;width:118px;height:92px;border-radius:16px;overflow:hidden;border:2px solid rgba(212,166,90,.55);background:#f4efe6}
 .luogo .tondo img{width:100%;height:100%;object-fit:cover;display:block}
 .luogo .tondo.logo img{object-fit:contain;padding:8px}
 .luogo h4{margin:0 0 2px;font:500 18px 'Bodoni Moda',Georgia,serif;color:var(--crema)}
@@ -107,7 +108,7 @@ details p{margin-top:12px!important}
 .video{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid var(--riga);background:#000;margin:16px 0}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .piede{text-align:center;font-size:12px;color:rgba(239,232,220,.45);padding:30px 0 10px;letter-spacing:.08em}
-@media (min-width:640px){.griglia{grid-template-columns:repeat(4,1fr)}.luogo .tondo{width:120px;height:120px}}
+@media (min-width:640px){.griglia{grid-template-columns:repeat(4,1fr)}.luogo .tondo{width:160px;height:120px}}
 @media (prefers-reduced-motion:reduce){.vista{animation:none}}
 /* velluto: più presenza */
 body{background-image:linear-gradient(180deg,rgba(12,16,44,.78),rgba(15,17,26,.93) 35%,rgba(15,17,26,.96)),url(/img/velluto-largo.jpg);background-size:cover;background-attachment:fixed;background-position:center top}
@@ -119,6 +120,7 @@ body{background-image:linear-gradient(180deg,rgba(12,16,44,.78),rgba(15,17,26,.9
 .scheda{box-shadow:inset 0 1px 0 rgba(255,236,190,.07),0 14px 40px rgba(0,0,0,.3)}
 .vista>h1:first-child{margin:18px -20px 26px;padding:44px 22px 40px;text-align:center;font-style:italic;font-weight:400;background:linear-gradient(rgba(18,27,82,.35),rgba(10,14,40,.75)),url(/img/velluto-largo.jpg) center/cover;border-top:1px solid rgba(212,166,90,.3);border-bottom:1px solid rgba(212,166,90,.3)}
 .luogo{padding:16px 14px;margin:12px 0;border:1px solid rgba(212,166,90,.25);border-radius:20px;background:linear-gradient(160deg,rgba(26,38,110,.5),rgba(10,14,40,.78)),url(/img/velluto.jpg) center/cover}
+.scheda .luogo .tondo{width:72px!important;height:72px!important}
 .scheda .luogo{background:transparent;border:0;border-bottom:1px solid var(--riga);border-radius:0;margin:0}
 .case button{background:rgba(10,14,40,.45)}
 details{padding:16px 14px;margin:10px 0;border:1px solid rgba(212,166,90,.22);border-radius:16px;background:linear-gradient(160deg,rgba(26,38,110,.45),rgba(10,14,40,.75)),url(/img/velluto.jpg) center/cover}
