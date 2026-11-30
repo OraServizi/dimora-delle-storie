@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guida per gli ospiti | Dimora delle Storie</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#121B52">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Dimora">
+<link rel="manifest" href="/guida/manifest.webmanifest">
+<link rel="icon" href="/img/logo-icona.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/guida/icona-180.png">
+<link rel="preload" href="/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Bodoni Moda';src:url(/fonts/bodoni-moda.woff2) format('woff2');font-weight:400 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Bodoni Moda';src:url(/fonts/bodoni-moda-italic.woff2) format('woff2');font-weight:400 900;font-style:italic;font-display:swap}
+@font-face{font-family:'Inter';src:url(/fonts/inter-latin-300-normal.woff2) format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:'Inter';src:url(/fonts/inter-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Inter';src:url(/fonts/inter-latin-500-normal.woff2) format('woff2');font-weight:500 700;font-display:swap}
+:root{--notte:#0F111A;--velluto:#121B52;--crema:#EFE8DC;--oro:#D4A65A;--oro2:#E2B76A;--fioco:rgba(239,232,220,.72);--riga:rgba(212,166,90,.22)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--notte);color:var(--crema);font:400 16px/1.65 'Inter',system-ui,sans-serif;min-height:100vh;-webkit-font-smoothing:antialiased}
+a{color:var(--oro2)}
+h1,h2,h3,.serif{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;font-optical-sizing:none;font-variation-settings:'opsz' 11;letter-spacing:.01em}
+.velluto{background-color:#121B52;background-image:linear-gradient(rgba(18,27,82,.55),rgba(15,17,26,.9)),url(/img/velluto.jpg);background-size:cover;background-position:center}
+.velluto-chiaro{background-color:#121B52;background-image:radial-gradient(60% 55% at 22% 28%,rgba(64,88,186,.55),rgba(18,27,82,0) 70%),radial-gradient(55% 60% at 78% 72%,rgba(44,64,156,.45),rgba(18,27,82,0) 70%),radial-gradient(80% 60% at 62% 8%,rgba(5,8,32,.65),rgba(5,8,32,0) 70%),radial-gradient(70% 55% at 8% 92%,rgba(5,8,32,.75),rgba(5,8,32,0) 70%)}
+/* testata */
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;background:rgba(15,17,26,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--riga)}
+.top .logo{height:40px;display:block}
+.btn-ic{appearance:none;border:1px solid var(--riga);background:transparent;color:var(--oro2);width:42px;height:42px;border-radius:50%;display:grid;place-items:center;cursor:pointer}
+.btn-ic svg{width:20px;height:20px}
+.lingue{position:relative}
+.lingue select{appearance:none;background:transparent;border:1px solid var(--riga);color:var(--crema);border-radius:999px;padding:9px 30px 9px 14px;font:500 13px 'Inter';letter-spacing:.08em;cursor:pointer}
+.lingue::after{content:"▾";position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--oro);pointer-events:none;font-size:12px}
+.lingue option{color:#111}
+/* struttura */
+main{max-width:760px;margin:0 auto;padding:0 20px 80px}
+.hero{margin:0 -20px;padding:64px 24px 56px;text-align:center;position:relative;overflow:hidden}
+.hero .caro{font:500 12px 'Inter';letter-spacing:.32em;text-transform:uppercase;color:var(--oro2)}
+.hero h1{font-size:clamp(54px,14vw,96px);line-height:1;margin:14px 0 18px;font-style:italic;font-weight:400}
+.hero p{margin:0;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--fioco)}
+.casa-tag{display:inline-block;margin-top:22px;padding:8px 18px;border:1px solid var(--oro);border-radius:999px;color:var(--oro2);font:500 13px 'Inter';letter-spacing:.08em}
+.griglia{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:36px 0 40px}
+.voce{appearance:none;border:1px solid var(--riga);background:linear-gradient(180deg,rgba(18,27,82,.35),rgba(15,17,26,.2));color:var(--crema);border-radius:18px;padding:20px 8px 16px;display:flex;flex-direction:column;align-items:center;gap:10px;cursor:pointer;transition:border-color .3s,transform .3s}
+.voce:hover,.voce:focus-visible{border-color:var(--oro);transform:translateY(-2px)}
+.voce svg{width:30px;height:30px;color:var(--oro2)}
+.voce span{font:500 10.5px/1.35 'Inter';letter-spacing:.12em;text-transform:uppercase;text-align:center}
+.azioni{display:flex;flex-direction:column;align-items:center;gap:14px}
+.btn{appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;padding:15px 30px;background:linear-gradient(180deg,#E2B76A,#C9974B);color:#1A1406;font:600 13px 'Inter';letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:pointer;box-shadow:0 8px 24px rgba(212,166,90,.18)}
+.btn svg{width:18px;height:18px}
+.btn.vuoto{background:transparent;color:var(--oro2);border:1px solid var(--oro);box-shadow:none}
+.btn.wa{background:#1F8F55;color:#fff;box-shadow:none}
+/* navigazione interna */
+.chips{display:flex;gap:8px;overflow-x:auto;padding:18px 2px 6px;margin:0 -20px 0;padding-left:20px;padding-right:20px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;appearance:none;border:1px solid var(--riga);background:transparent;color:var(--oro2);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;cursor:pointer}
+.chip svg{width:20px;height:20px}
+.chip.on{background:var(--oro);color:#1A1406;border-color:var(--oro)}
+.vista{animation:entra .5s cubic-bezier(.2,.7,.1,1) both}
+@keyframes entra{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.vista h1{font-size:clamp(36px,8vw,54px);line-height:1.08;margin:28px 0 18px;white-space:pre-line}
+.vista h2{font-size:30px;margin:44px 0 12px;color:var(--crema)}
+.vista h3{font-size:24px;margin:0 0 8px;color:var(--oro2)}
+.vista p{color:var(--fioco);margin:0 0 14px}
+.sotto{font:500 13px 'Inter';letter-spacing:.22em;text-transform:uppercase;color:var(--oro2);margin:-8px 0 18px}
+.lead{font-family:'Bodoni Moda',Georgia,serif;font-style:italic;font-size:21px;line-height:1.55;color:var(--crema)!important}
+.pre{white-space:pre-line}
+.foto{border-radius:20px;overflow:hidden;border:1px solid var(--riga);background:#151827;margin:20px 0}
+.foto img{display:block;width:100%;height:100%;object-fit:cover}
+.r43{aspect-ratio:4/3}.r34{aspect-ratio:3/4}.r169{aspect-ratio:16/9}
+.scheda{border:1px solid var(--riga);border-radius:22px;padding:26px 22px;margin:20px 0;background:rgba(18,27,82,.18)}
+.scheda.vel{border-color:rgba(212,166,90,.35)}
+.filo{height:1px;background:linear-gradient(90deg,transparent,var(--oro),transparent);opacity:.5;margin:44px 0}
+.case{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.case button{appearance:none;border:1px solid var(--riga);background:transparent;color:var(--crema);border-radius:16px;padding:16px 8px;font:500 13px/1.3 'Inter';cursor:pointer}
+.case button.on{border-color:var(--oro);background:rgba(212,166,90,.12);color:var(--oro2)}
+ol.passi{padding-left:0;list-style:none;counter-reset:p;margin:14px 0}
+ol.passi li{counter-increment:p;display:flex;gap:12px;margin:0 0 10px;color:var(--fioco)}
+ol.passi li::before{content:counter(p);flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--oro);color:var(--oro2);display:grid;place-items:center;font:600 12px 'Inter'}
+.luogo{display:flex;align-items:center;gap:18px;padding:18px 0;border-bottom:1px solid var(--riga)}
+.luogo:last-child{border-bottom:0}
+.luogo .tondo{flex:none;width:96px;height:96px;border-radius:50%;overflow:hidden;border:2px solid rgba(212,166,90,.55);background:#f4efe6}
+.luogo .tondo img{width:100%;height:100%;object-fit:cover;display:block}
+.luogo .tondo.logo img{object-fit:contain;padding:8px}
+.luogo h4{margin:0 0 2px;font:500 18px 'Bodoni Moda',Georgia,serif;color:var(--crema)}
+.luogo .ind{font-size:13px;color:var(--fioco);margin:0}
+.luogo .dist{font-size:13px;color:var(--oro2);margin:2px 0 8px}
+.link-mini{display:inline-flex;align-items:center;gap:6px;color:var(--oro2);font:600 11px 'Inter';letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--riga);padding-bottom:2px;margin-right:14px}
+.link-mini svg{width:14px;height:14px}
+.wifi-campo{font:500 22px 'Inter';letter-spacing:.06em;color:var(--crema);background:rgba(15,17,26,.55);border:1px solid var(--riga);border-radius:14px;padding:14px;text-align:center;margin:6px 0 18px;word-break:break-all}
+.etic{font:600 11px 'Inter';letter-spacing:.24em;text-transform:uppercase;color:var(--oro2);text-align:center}
+details{border-bottom:1px solid var(--riga);padding:16px 0}
+details summary{cursor:pointer;list-style:none;font:500 18px/1.4 'Bodoni Moda',Georgia,serif;color:var(--crema);display:flex;justify-content:space-between;gap:16px}
+details summary::after{content:"+";color:var(--oro2);font:300 24px 'Inter'}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px!important}
+.stelle{display:flex;gap:6px;color:var(--oro2);margin:10px 0 22px}
+.stelle svg{width:34px;height:34px;fill:currentColor}
+.firma{font-family:'Bodoni Moda',Georgia,serif;font-style:italic;font-size:34px;color:var(--oro2);text-align:center;margin:28px 0 0}
+.contatti a{display:flex;align-items:center;gap:12px;color:var(--crema);text-decoration:none;font-size:18px;margin:10px 0}
+.contatti svg{width:20px;height:20px;color:var(--oro2)}
+.installa{text-align:center}
+.indietro{display:flex;justify-content:center;margin-top:56px}
+.video{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid var(--riga);background:#000;margin:16px 0}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.piede{text-align:center;font-size:12px;color:rgba(239,232,220,.45);padding:30px 0 10px;letter-spacing:.08em}
+@media (min-width:640px){.griglia{grid-template-columns:repeat(4,1fr)}.luogo .tondo{width:120px;height:120px}}
+@media (prefers-reduced-motion:reduce){.vista{animation:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <button class="btn-ic" id="home" aria-label="Home" hidden></button>
+  <a href="/guida" id="logoLink" aria-label="Dimora delle Storie"><img class="logo" src="/img/logo-chiaro.svg" alt="Dimora delle Storie"></a>
+  <label class="lingue"><select id="lingua" aria-label="Lingua">
+    <option value="it">IT</option><option value="en">EN</option><option value="de">DE</option><option value="fr">FR</option><option value="es">ES</option>
+  </select></label>
+</header>
+<main id="app"></main>
+<script src="/guida/testi.js"></script>
+<script src="/guida/app.js"></script>
+</body>
+</html>

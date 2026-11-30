@@ -1,0 +1,15 @@
+{
+  "name": "Dimora delle Storie — Guida per gli ospiti",
+  "short_name": "Dimora",
+  "description": "La guida della vostra casa a Tempio Pausania: check-in, Wi-Fi, regole, consigli e contatti.",
+  "start_url": "/guida",
+  "scope": "/guida",
+  "display": "standalone",
+  "background_color": "#0F111A",
+  "theme_color": "#121B52",
+  "lang": "it",
+  "icons": [
+    { "src": "/guida/icona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/guida/icona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
