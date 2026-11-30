@@ -1,8 +1,8 @@
 // Guida ospiti: funziona anche senza connessione.
 // Le pagine si aggiornano dalla rete quando c'è; altrimenti si usa la copia salvata.
-const CACHE = "guida-v3";
+const CACHE = "guida-v4";
 const BASE = ["/guida", "/guida/app.js", "/guida/testi.js", "/guida/manifest.webmanifest",
-  "/img/logo-chiaro.svg", "/img/velluto.jpg", "/img/velluto-largo.jpg", "/fonts/bodoni-moda.woff2", "/fonts/bodoni-moda-italic.woff2",
+  "/img/logo-chiaro.svg", "/img/velluto.jpg", "/img/velluto-largo.jpg", "/img/peonia-base.jpg", "/img/peonia-esterni.webp", "/img/peonia-centrali.webp", "/img/peonia-cuore.webp", "/fonts/bodoni-moda.woff2", "/fonts/bodoni-moda-italic.woff2",
   "/fonts/inter-latin-300-normal.woff2", "/fonts/inter-latin-400-normal.woff2", "/fonts/inter-latin-500-normal.woff2"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(BASE)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => {
