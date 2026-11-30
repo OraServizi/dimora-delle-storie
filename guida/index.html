@@ -22,14 +22,14 @@
 :root{--notte:#0F111A;--velluto:#121B52;--crema:#EFE8DC;--oro:#D4A65A;--oro2:#E2B76A;--fioco:rgba(239,232,220,.72);--riga:rgba(212,166,90,.22)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--notte);color:var(--crema);font:400 16px/1.65 'Inter',system-ui,sans-serif;min-height:100vh;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--notte) linear-gradient(180deg,rgba(15,17,26,.86),rgba(15,17,26,.95) 40%,rgba(15,17,26,.97)) ;color:var(--crema);font:400 16px/1.65 'Inter',system-ui,sans-serif;min-height:100vh;-webkit-font-smoothing:antialiased}
 a{color:var(--oro2)}
 h1,h2,h3,.serif{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;font-optical-sizing:none;font-variation-settings:'opsz' 11;letter-spacing:.01em}
 .velluto{background-color:#121B52;background-image:linear-gradient(rgba(18,27,82,.55),rgba(15,17,26,.9)),url(/img/velluto.jpg);background-size:cover;background-position:center}
 .velluto-chiaro{background-color:#121B52;background-image:radial-gradient(60% 55% at 22% 28%,rgba(64,88,186,.55),rgba(18,27,82,0) 70%),radial-gradient(55% 60% at 78% 72%,rgba(44,64,156,.45),rgba(18,27,82,0) 70%),radial-gradient(80% 60% at 62% 8%,rgba(5,8,32,.65),rgba(5,8,32,0) 70%),radial-gradient(70% 55% at 8% 92%,rgba(5,8,32,.75),rgba(5,8,32,0) 70%)}
 /* testata */
 .top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;background:rgba(15,17,26,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--riga)}
-.top .logo{height:40px;display:block}
+.top .logo{height:52px;display:block}
 .btn-ic{appearance:none;border:1px solid var(--riga);background:transparent;color:var(--oro2);width:42px;height:42px;border-radius:50%;display:grid;place-items:center;cursor:pointer}
 .btn-ic svg{width:20px;height:20px}
 .lingue{position:relative}
@@ -109,6 +109,21 @@ details p{margin-top:12px!important}
 .piede{text-align:center;font-size:12px;color:rgba(239,232,220,.45);padding:30px 0 10px;letter-spacing:.08em}
 @media (min-width:640px){.griglia{grid-template-columns:repeat(4,1fr)}.luogo .tondo{width:120px;height:120px}}
 @media (prefers-reduced-motion:reduce){.vista{animation:none}}
+/* velluto: più presenza */
+body{background-image:linear-gradient(180deg,rgba(12,16,44,.78),rgba(15,17,26,.93) 35%,rgba(15,17,26,.96)),url(/img/velluto-largo.jpg);background-size:cover;background-attachment:fixed;background-position:center top}
+.top{background:linear-gradient(rgba(18,27,82,.82),rgba(12,16,44,.9)),url(/img/velluto-largo.jpg) center/cover}
+.voce,.scheda,.chip,.luogo-box{background:linear-gradient(160deg,rgba(26,38,110,.62),rgba(10,14,40,.82)),url(/img/velluto.jpg) center/cover;border-color:rgba(212,166,90,.3)}
+.voce{box-shadow:inset 0 1px 0 rgba(255,236,190,.08),0 10px 30px rgba(0,0,0,.35)}
+.voce:hover,.voce:focus-visible{box-shadow:inset 0 1px 0 rgba(255,236,190,.12),0 14px 36px rgba(18,27,82,.6)}
+.chip.on{background:linear-gradient(180deg,#E2B76A,#C9974B)}
+.scheda{box-shadow:inset 0 1px 0 rgba(255,236,190,.07),0 14px 40px rgba(0,0,0,.3)}
+.vista>h1:first-child{margin:18px -20px 26px;padding:44px 22px 40px;text-align:center;font-style:italic;font-weight:400;background:linear-gradient(rgba(18,27,82,.35),rgba(10,14,40,.75)),url(/img/velluto-largo.jpg) center/cover;border-top:1px solid rgba(212,166,90,.3);border-bottom:1px solid rgba(212,166,90,.3)}
+.luogo{padding:16px 14px;margin:12px 0;border:1px solid rgba(212,166,90,.25);border-radius:20px;background:linear-gradient(160deg,rgba(26,38,110,.5),rgba(10,14,40,.78)),url(/img/velluto.jpg) center/cover}
+.scheda .luogo{background:transparent;border:0;border-bottom:1px solid var(--riga);border-radius:0;margin:0}
+.case button{background:rgba(10,14,40,.45)}
+details{padding:16px 14px;margin:10px 0;border:1px solid rgba(212,166,90,.22);border-radius:16px;background:linear-gradient(160deg,rgba(26,38,110,.45),rgba(10,14,40,.75)),url(/img/velluto.jpg) center/cover}
+@media (max-width:640px){body{background-attachment:scroll}}
+
 </style>
 </head>
 <body>
