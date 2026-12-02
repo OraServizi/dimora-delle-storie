@@ -96,6 +96,24 @@ def locale(s):
         s = s.replace('CIN IT090070C2000S8992</span></div>', f'CIN IT090070C2000S8992</span><span>{LEGALI}</span></div>', 1)
     return s
 
+def og_jpg(s):
+    """Facebook non mostra le anteprime .webp: per og:image usa una copia .jpg 1200 px in /img/og/."""
+    def rep(m):
+        rel = m.group(1)
+        nome = os.path.splitext(os.path.basename(rel))[0] + ".jpg"
+        dest = os.path.join(SITE, "img", "og", nome)
+        if not os.path.exists(dest):
+            try:
+                from PIL import Image
+                os.makedirs(os.path.dirname(dest), exist_ok=True)
+                im = Image.open(os.path.join(SITE, rel.lstrip("/"))).convert("RGB")
+                im.thumbnail((1200, 1200))
+                im.save(dest, "JPEG", quality=85, optimize=True)
+            except Exception:
+                return f'<meta property="og:image" content="{BASE}/img/loft.jpg">'
+        return f'<meta property="og:image" content="{BASE}/img/og/{nome}">'
+    return re.sub(r'<meta property="og:image" content="' + re.escape(BASE) + r'(/[^"]+\.webp)">', rep, s)
+
 def home_jsonld(s):
     m = re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', s, flags=re.S)
     if not m: return s
@@ -127,7 +145,7 @@ def sitemap(tutte):
 def main():
     tutte = pagine()
     for p in tutte:
-        s = locale(meta(rd(p), p))
+        s = og_jpg(locale(meta(rd(p), p)))
         if p == "index.html":
             s = home_jsonld(s)
             if GSC not in s: s = re.sub(r'(<meta name="description"[^>]*>)', lambda m: m.group(1) + "\n" + GSC, s, count=1)
