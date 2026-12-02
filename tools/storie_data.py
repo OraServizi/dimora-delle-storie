@@ -146,14 +146,24 @@ ARTICOLI = [
         "sottotitolo": "Cosa fare a Tempio Pausania a dicembre",
         "data": "2026-12-03",
         "data_it": "3 dicembre 2026",
-        "descrizione": "Natale a Tempio Pausania: le luci sul granito del centro storico, i papassini, i presepi della Gallura, il Limbara d'inverno e le serate nella sala da tè della Dimora.",
+        "descrizione": "Natale a Tempio Pausania 2026: il programma di Incanti di Natale, le luci sul granito, i papassini, i presepi della Gallura e il Limbara d'inverno.",
         "img": "/img/foto/g-te-01.webp",
         "estratto": "Le luci sulle facciate di granito, il profumo dei papassini, i presepi dei paesi vicini e il Limbara che a volte si imbianca: dicembre a Tempio, raccontato dalla Dimora.",
         "corpo": """
 <p class="lead">A dicembre Tempio Pausania cambia passo. Le facciate di granito del centro storico si accendono di luci, le piazze si riempiono di bancarelle e, la sera, l'aria fredda che scende dal Limbara profuma di legna e di dolci. È il mese in cui la «Città di pietra» si gira meglio a piedi, con calma, magari dopo una tazza di tè.</p>
 
 <h2>Le luci del centro</h2>
-<p>Ogni anno il Comune e la Pro Loco preparano il Natale in centro: un grande albero in piazza Gallura, le vie addobbate, i mercatini con l'artigianato e i prodotti della Gallura, musica e giochi per i bambini fino all'Epifania. Il programma cambia di anno in anno: lo trovate sui canali del Comune di Tempio Pausania e della Pro Loco, e se ci scrivete vi diciamo noi cosa c'è in città durante il vostro soggiorno.</p>
+<p>Quest'anno il programma del Comune si chiama <em>Incanti di Natale – Luce, Musica e Arte nella Città di Pietra</em> e va dal 29 novembre al 6 gennaio, tra il centro storico e le frazioni di Nuchis, Bassacutena e San Pasquale. Gli appuntamenti da segnare:</p>
+<ul>
+<li><strong>Sabato 5 dicembre:</strong> la XXXVI Rassegna dedicata a Gavino Gabriel, con il concerto finale la sera allo Spazio Faber.</li>
+<li><strong>Martedì 8 dicembre:</strong> alle 18 si apre il mercatino di Natale in piazza XXV Aprile (fino al 24), con un corteo nel centro storico, un concerto in piazza Gallura e l'accensione dell'albero.</li>
+<li><strong>Sabato 12 dicembre:</strong> il primo Festival delle Marching Bands per le vie del centro e, al Palazzo degli Scolopi, l'apertura del «Giardino Incantato» (fino al 24).</li>
+<li><strong>Sabato 19 dicembre:</strong> il presepe vivente in piazza San Pietro e, la sera, il videomapping di Luca Agnani sulla chiesa di Santa Croce, che si ripete ogni sera fino alla Vigilia.</li>
+<li><strong>Domenica 20 dicembre:</strong> la mattina «La Strada del Vermentino» in piazza Don Minzoni, la sera l'arrivo di Babbo Natale in piazza XXV Aprile.</li>
+<li><strong>Lunedì 28 dicembre:</strong> il concerto gospel di fine anno al Teatro del Carmine.</li>
+<li><strong>Mercoledì 6 gennaio:</strong> l'arrivo della Befana per i bambini, a cura dei Vigili del Fuoco.</li>
+</ul>
+<p>Il calendario completo, con orari e luoghi, è sul sito del Comune di Tempio Pausania. Se ci scrivete, vi diciamo noi cosa c'è in città durante il vostro soggiorno.</p>
 <p>Il percorso più bello parte dalla Dimora, in piazza Eleonora d'Arborea: si sale verso piazza San Pietro, con la Cattedrale e gli oratori, si attraversa piazza Gallura e si scende lungo le vie lastricate di granito. Al tramonto, con i lampioni accesi, la pietra prende un colore caldo che d'estate non si vede.</p>
 
 <h2>I papassini e la tavola delle feste</h2>
@@ -170,6 +180,8 @@ ARTICOLI = [
 <p>Le nostre tre dimore sono pronte anche per l'inverno, con climatizzazione e piumini caldi: il <a href="/loft-dell-antiquario">Loft dell'Antiquario</a>, la <a href="/suite-del-viaggiatore">Suite del Viaggiatore</a> e l'<a href="/antica-latteria-1930">Antica Latteria 1930</a>. Per le feste i posti sono pochi: <a href="/prenota">verificate le date</a> o scriveteci su <a href="https://wa.me/393791656864">WhatsApp</a>.</p>
 """,
         "fonti": [
+            ("Comune di Tempio Pausania — Incanti di Natale 2026", "https://comune.tempiopausania.ss.it/notizie/3690078/incanti-natale-2026-tempio-pausania-calendario"),
+            ("Olbia.it — Il calendario di Incanti di Natale 2026", "https://www.olbia.it/tempio-pausania-pubblicato-il-calendario-di-incanti-di-natale-2026"),
             ("Sardegna Turismo — Mercatini, presepi e delizie: il Natale in Sardegna", "https://www.sardegnaturismo.it/it/node/257916"),
             ("Sardegna Turismo — Tempio Pausania", "https://www.sardegnaturismo.it/it/esplora/tempio-pausania"),
             ("Italia.it — Tempio Pausania", "https://www.italia.it/it/sardegna/tempio-pausania"),
