@@ -45,6 +45,8 @@ META = {
                    "Dove dormire a Tempio Pausania: perché scegliere il centro storico in granito, cosa vedere a piedi e come arrivare da Olbia."),
     "storie/natale-a-tempio-pausania.html": ("Natale a Tempio Pausania: cosa fare a dicembre",
                    "Natale a Tempio Pausania: le luci sul granito del centro storico, i papassini, i presepi della Gallura e il Limbara d'inverno."),
+    "storie/gavino-gabriel-musicista-di-tempio.html": ("Gavino Gabriel, il musicista di Tempio Pausania",
+                   "Gavino Gabriel, nato a Tempio nel 1881: i canti a tasgia della Gallura, l'opera La Jura, i primi dischi di musica popolare e la Rassegna del 5 dicembre."),
     "storie/leggenda-dell-antiquario.html": ("La leggenda dell'Antiquario | Dimora delle Storie",
                    "Vittorio Sanna, l'antiquario di Tempio Pausania che si innamorò del palazzetto di granito oggi Dimora delle Storie, e del suo loft di velluto blu."),
     "storie/leggenda-del-viaggiatore.html": ("La leggenda del Viaggiatore, esploratore del Limbara",

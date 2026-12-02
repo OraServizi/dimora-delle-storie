@@ -188,6 +188,41 @@ ARTICOLI = [
             ("L'Unione Sarda — Pasca di Natali in Carrera a Calangianus", "https://www.unionesarda.it/news-sardegna/gallura/tradizioni-fede-musica-e-sapori-a-calangianus-torna-la-pasca-di-natali-in-carrera-xir9kwmj"),
         ],
     },
+    {
+        "slug": "gavino-gabriel-musicista-di-tempio",
+        "cap": "tempio",
+        "titolo": "Gavino Gabriel, la voce della Gallura",
+        "sottotitolo": "Il musicista di Tempio che portò i canti galluresi nel mondo",
+        "data": "2026-12-03",
+        "data_it": "3 dicembre 2026",
+        "descrizione": "Gavino Gabriel, compositore ed etnomusicologo nato a Tempio Pausania nel 1881: i canti a tasgia, l'opera La Jura, i primi dischi di musica popolare e la Rassegna a lui dedicata.",
+        "img": "/img/foto/g-te-02.webp",
+        "estratto": "Nato a Tempio nel 1881, Gavino Gabriel passò quasi un secolo ad ascoltare, studiare e registrare i canti della Gallura. Il 5 dicembre la città lo ricorda con la sua Rassegna.",
+        "corpo": """
+<p class="lead">Gavino Gabriel nacque a Tempio Pausania il 15 agosto 1881 e morì a Roma il 28 novembre 1980, a un passo dai cent'anni. Compositore, studioso e pioniere della registrazione, passò quasi un secolo ad ascoltare i canti della sua terra e a farli conoscere fuori dalla Sardegna.</p>
+
+<h2>Dalla Gallura a Firenze e ritorno</h2>
+<p>Si laureò in lettere a Pisa nel 1905 e visse qualche anno a Firenze, dove scrisse per la rivista <em>La Voce</em>. Ma il suo interesse tornava sempre a casa: nel 1910 pubblicò il suo primo studio sulla musica popolare, dedicato ai <em>canti e cantadori della Gallura</em>.</p>
+
+<h2>I cantori a tasgia</h2>
+<p>A Tempio e nei paesi intorno si canta «a tasgia»: un piccolo gruppo di voci maschili, quattro o cinque, che intreccia le parti come un unico strumento. Gabriel fu tra i primi a capirne il valore. Nel 1921 portò i cantori di Aggius sul palco del Teatro Quirino di Roma, e negli anni seguenti li registrò su disco.</p>
+
+<h2>I primi dischi di musica popolare</h2>
+<p>Gabriel credeva nelle nuove tecnologie. Tra il 1922 e il 1929 incise dischi a 78 giri di musica popolare, tra i primi del genere pubblicati in Italia, e nel 1932 fu chiamato a dirigere la Discoteca di Stato a Roma, l'archivio nazionale dei suoni. Più tardi realizzò anche documentari sulle voci e gli strumenti della Sardegna.</p>
+
+<h2>La Jura, l'opera della Gallura</h2>
+<p>Il suo lavoro più noto è <em>La Jura</em>, un'opera ambientata nella vita gallurese, nata negli anni dieci del Novecento. Fu ripresa a Cagliari nel 1928 e al Teatro San Carlo di Napoli nel 1958, con grande successo.</p>
+
+<h2>Il coro e la Rassegna</h2>
+<p>A Tempio la sua eredità è viva. Il coro della città porta il suo nome dal 1981, con il consenso della famiglia, e custodisce i canti tramandati di padre in figlio. Ogni anno la città gli dedica una Rassegna: la XXXVI edizione è <strong>sabato 5 dicembre 2026</strong>, con un convegno al mattino alla Palazzina Comando e il concerto finale la sera allo Spazio Faber, con diversi cori e Beppe Dettori. Fa parte del programma di <a href="/storie/natale-a-tempio-pausania">Incanti di Natale</a>.</p>
+<p>Se siete in città quel giorno, vale la pena ascoltare dal vivo un canto a tasgia. E la sera, tornati alla Dimora, il pianoforte della <a href="/storie/leggenda-della-sala-da-te">sala da tè</a> vi aspetta.</p>
+""",
+        "fonti": [
+            ("Treccani, Dizionario Biografico — Gavino Gabriel", "https://www.treccani.it/enciclopedia/gavino-gabriel_%28Dizionario-Biografico%29/"),
+            ("Teatro Lirico di Cagliari — Coro dell'Accademia Popolare Gallurese «Gavino Gabriel»", "https://www.teatroliricodicagliari.it/media/3/36332151750490/curriculum_coro_gabriel.pdf"),
+            ("Olbia.it — Il calendario di Incanti di Natale 2026", "https://www.olbia.it/tempio-pausania-pubblicato-il-calendario-di-incanti-di-natale-2026"),
+        ],
+    },
 ]
 
 # Pagine «in arrivo» (dal piano editoriale)
