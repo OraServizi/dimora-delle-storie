@@ -6,7 +6,7 @@ with contextlib.redirect_stdout(io.StringIO()):
     import storie as S  # riusa testa, menu, piede e stili
 
 SITE, BASE, e, SERIF = S.SITE, S.BASE, S.e, S.SERIF
-AGGIORNATA = "25 novembre 2026"
+AGGIORNATA = "2 dicembre 2026"
 TITOLARE = "Luca Cossu, titolare di Dimora delle Storie"
 SEDE = "Piazza Eleonora d'Arborea 6, 07029 Tempio Pausania (SS)"
 EMAIL = "info@dimoradellestorie.com"
@@ -27,6 +27,7 @@ PRIVACY = [
         f"Titolare del trattamento è {TITOLARE}, {SEDE}. Per qualsiasi domanda sui vostri dati potete scrivere a <a href=\"mailto:{EMAIL}\">{EMAIL}</a>."]),
     ("Quali dati e perché", [
         "<strong>Navigazione.</strong> Il server che ospita il sito registra in modo automatico dati tecnici (indirizzo IP, data e ora, pagina richiesta, tipo di browser) necessari a far funzionare il sito e a proteggerlo da abusi. Base giuridica: legittimo interesse (art. 6.1.f GDPR).",
+        "<strong>Statistiche di visita.</strong> Usiamo Vercel Web Analytics per contare in forma aggregata le pagine viste, il paese, il tipo di dispositivo e il sito di provenienza. Non usa cookie né memorizza l'indirizzo IP: ogni visita è riconosciuta solo con un codice anonimo che si azzera ogni giorno, e non possiamo risalire a chi siete. Base giuridica: legittimo interesse a capire quali contenuti sono utili (art. 6.1.f).",
         "<strong>Richieste di informazioni.</strong> Se ci scrivete per email, WhatsApp o ci telefonate, usiamo i dati che ci date (nome, contatti, date del soggiorno) solo per rispondervi. Base giuridica: misure precontrattuali richieste da voi (art. 6.1.b).",
         "<strong>Verifica disponibilità e prenotazioni.</strong> Quando cercate le date sul sito, inviamo al nostro sistema di prenotazione solo le date e il numero di ospiti, senza dati personali. La prenotazione si completa sulle pagine del gestionale Magellano, che tratta i dati per nostro conto. Base giuridica: esecuzione del contratto (art. 6.1.b).",
         "<strong>Il Libro delle Storie.</strong> Se ci mandate una storia, riceviamo nome, email, la dimora in cui avete soggiornato, il testo, la firma ed eventualmente una foto. Li usiamo per valutare la storia e, se la pubblichiamo, per pubblicarla con la firma che avete scelto. Base giuridica: il vostro consenso (art. 6.1.a), che potete revocare in ogni momento chiedendoci di togliere la storia.",
@@ -44,9 +45,9 @@ PRIVACY = [
 
 COOKIE = [
     ("In breve", [
-        "Questo sito non usa cookie di profilazione né strumenti di statistica o pubblicità, e non mostra il banner dei cookie perché non serve: usa solo strumenti tecnici, che non richiedono consenso (art. 122 Codice privacy e Linee guida del Garante del 10 giugno 2021)."]),
+        "Questo sito non usa cookie: niente profilazione, niente pubblicità. Le statistiche di visita sono anonime e aggregate e non usano cookie. Per questo non mostriamo il banner: il sito usa solo strumenti tecnici e statistiche anonime, che non richiedono consenso (art. 122 Codice privacy e Linee guida del Garante del 10 giugno 2021)."]),
     ("Cosa usiamo", [
-        "<ul><li><strong>Memoria del browser (localStorage)</strong>: il Libro delle Storie ricorda l'ultima pagina che avete sfogliato, solo sul vostro dispositivo. Nessun dato viene inviato a noi.</li><li><strong>Caratteri tipografici</strong>: sono ospitati sul nostro sito, senza collegamenti a servizi esterni.</li></ul>"]),
+        "<ul><li><strong>Memoria del browser (localStorage)</strong>: il Libro delle Storie ricorda l'ultima pagina che avete sfogliato, solo sul vostro dispositivo. Nessun dato viene inviato a noi.</li><li><strong>Statistiche anonime (Vercel Web Analytics)</strong>: contano le pagine viste e la provenienza delle visite in forma aggregata, senza cookie e senza conservare l'indirizzo IP.</li><li><strong>Caratteri tipografici</strong>: sono ospitati sul nostro sito, senza collegamenti a servizi esterni.</li></ul>"]),
     ("Siti esterni", [
         "I collegamenti a WhatsApp, Instagram e alle pagine di prenotazione di Magellano portano su siti di terzi, che possono usare cookie propri secondo le loro informative."]),
     ("Come gestirli", [
@@ -71,7 +72,7 @@ open(f"{SITE}/privacy.html", "w", encoding="utf-8").write(page(
     "Come Dimora delle Storie, a Tempio Pausania, tratta i dati di chi visita il sito, chiede informazioni, prenota o scrive una storia.", PRIVACY))
 open(f"{SITE}/cookie.html", "w", encoding="utf-8").write(page(
     "cookie", "Cookie policy | Dimora delle Storie", "Cookie policy",
-    "Il sito della Dimora delle Storie usa solo strumenti tecnici: nessun cookie di profilazione, statistica o pubblicità.", COOKIE))
+    "Il sito della Dimora delle Storie non usa cookie: solo strumenti tecnici e statistiche anonime, senza profilazione né pubblicità.", COOKIE))
 print("privacy.html, cookie.html")
 
 import subprocess as _sp; _sp.run([sys.executable, "-B", os.path.join(SITE, "tools", "seo.py")], check=True, stdout=_sp.DEVNULL)  # ultimo passaggio SEO

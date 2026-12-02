@@ -396,5 +396,6 @@ ls.forEach(function(l){io.observe(l)});})();</script>
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');a.min=iso(new Date());
 a.addEventListener('change',()=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(a.value))return;const[y,m,d]=a.value.split('-').map(Number),n=new Date(y,m-1,d+1);b.type='date';b.min=iso(n);if(!b.value||b.value<=a.value){n.setDate(n.getDate()+1);b.value=iso(n)}});
 f.addEventListener('submit',ev=>{if(!a.value||!b.value){ev.preventDefault();(a.value?b:a).focus()}})})();</script><!--/bbjs-->
+<script id="va">window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

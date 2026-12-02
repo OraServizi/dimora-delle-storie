@@ -406,7 +406,41 @@ ARTICLE_CSS = '''
 .art-nav{display:flex;flex-wrap:wrap;gap:12px;margin-top:48px}
 .art-nav a{min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;padding:0 24px;border-radius:999px;border:1px solid rgba(255,255,255,.2);font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:#EFE8DC}
 .art-nav a.gold{background:#D4A65A;color:#0F111A;border-color:#D4A65A}
+.cv{margin-top:64px}
+.art .cv h2{margin:0 0 20px}
+.cv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:12px}
+.art .cv-card{display:flex;flex-direction:column;gap:6px;padding:20px 22px;border:1px solid rgba(226,183,106,.3);border-radius:3px;background:rgba(9,12,32,.55);text-decoration:none;color:#EFE8DC;transition:border-color .3s,background .3s}
+.art .cv-card:hover{border-color:#E2B76A;background:rgba(18,27,82,.6)}
+.cv-card span{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:#8FA2E6}
+.cv-card strong{font-family:'Bodoni Moda',Georgia,serif;font-variation-settings:'opsz' 11;font-weight:400;font-size:16px;line-height:1.35;letter-spacing:.07em;text-transform:uppercase;color:#EFE8DC}
+.cv-card em{font-style:normal;font-size:14px;line-height:1.5;color:rgba(239,232,220,.65)}
 '''
+
+# dimora legata a ogni storia (le altre storie rimandano a tutte e tre)
+DIMORA_DI = {
+    "leggenda-dell-antiquario": [("/loft-dell-antiquario", "Loft dell'Antiquario", "Il loft di velluto blu all'ultimo piano")],
+    "leggenda-del-viaggiatore": [("/suite-del-viaggiatore", "Suite del Viaggiatore", "Sabbia e oro, affacciata sulla sala da tè")],
+    "leggenda-della-latteria": [("/antica-latteria-1930", "Antica Latteria 1930", "Granito a vista e la vasca con i piedini")],
+    "leggenda-della-sala-da-te": [("/la-dimora", "La casa", "Il palazzetto del 1930, la sala da tè e il pianoforte")],
+}
+TRE_DIMORE = [("/loft-dell-antiquario", "Loft dell'Antiquario", "Velluto blu all'ultimo piano"),
+              ("/suite-del-viaggiatore", "Suite del Viaggiatore", "Sabbia e oro, sulla sala da tè"),
+              ("/antica-latteria-1930", "Antica Latteria 1930", "Granito a vista, dal 1930")]
+
+def continua(a):
+    """Fine storia: dove dormire, altre due storie e la guida di Tempio, per non lasciare il lettore senza strada."""
+    dim = DIMORA_DI.get(a["slug"], TRE_DIMORE)
+    altre = [x for x in sorted(ARTICOLI, key=lambda x: x["data"], reverse=True) if x["slug"] != a["slug"]]
+    # prima una storia di un altro capitolo (più varietà), poi la più recente rimasta
+    scelte = [x for x in altre if x["cap"] != a["cap"]][:1]
+    scelte += [x for x in altre if x not in scelte][:2 - len(scelte)]
+    def card(href, k, t, d):
+        return f'<a class="cv-card" href="{href}"><span>{e(k)}</span><strong>{e(t)}</strong><em>{e(d)}</em></a>'
+    dimore = "".join(card(h, "Dormire qui", t, d) for h, t, d in dim)
+    storie = "".join(card("/storie/" + x["slug"], "Leggi anche", x["titolo"], x["sottotitolo"]) for x in scelte)
+    guida = card("/tempio-pausania", "Tempio Pausania", "Cosa vedere in città", "Il centro di granito e i dintorni")
+    return ('    <nav class="cv" aria-label="Continua il viaggio"><h2>Continua il viaggio</h2>\n'
+            f'      <div class="cv-grid">{dimore}{storie}{guida}</div></nav>')
 
 def article_page(a):
     c = cap(a["cap"])
@@ -435,7 +469,8 @@ def article_page(a):
   </section>
   <main class="art">
 {a["corpo"]}
-    <div class="art-nav"><a class="gold" href="https://wa.me/393791656864">Verifica disponibilità</a><a href="/storie#p{pnum}">Torna al libro</a></div>
+{continua(a)}
+    <div class="art-nav"><a class="gold" href="/prenota">Verifica disponibilità</a><a href="https://wa.me/393791656864">Scrivici su WhatsApp</a><a href="/storie#p{pnum}">Torna al libro</a></div>
     {('<aside class="fonti"><h3>Fonti</h3><ul>' + fonti + '</ul></aside>') if fonti else ''}
   </main>
 '''

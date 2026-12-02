@@ -39,12 +39,12 @@ META = {
                    "Avete soggiornato alla Dimora delle Storie a Tempio Pausania? Scrivete la vostra storia: le più belle entrano nel Libro delle Storie."),
     "storie.html": ("Il Libro delle Storie — Tempio Pausania e Gallura",
                    "Storie di Tempio Pausania e della Gallura, poesia e lingua gallurese: il Libro delle Storie della Dimora, da sfogliare come un libro."),
-    "tempio-pausania.html": ("Tempio Pausania: cosa vedere nella Città di pietra",
-                   "Tempio Pausania, la Città di pietra ai piedi del Limbara: cosa vedere a piedi nel centro storico, i dintorni, come arrivare da Olbia."),
-    "storie/dove-dormire-a-tempio-pausania.html": ("Dove dormire a Tempio Pausania: il centro storico",
-                   "Dove dormire a Tempio Pausania: perché scegliere il centro storico in granito, cosa vedere a piedi e come arrivare da Olbia."),
-    "storie/natale-a-tempio-pausania.html": ("Natale a Tempio Pausania: cosa fare a dicembre",
-                   "Natale a Tempio Pausania: le luci sul granito del centro storico, i papassini, i presepi della Gallura e il Limbara d'inverno."),
+    "tempio-pausania.html": ("Cosa vedere a Tempio Pausania: centro storico e dintorni",
+                   "Cosa vedere a Tempio Pausania: cattedrale, oratori e palazzi di granito, le fonti di Rinaggiu, il Nuraghe Majori e il Limbara. Itinerario a piedi."),
+    "storie/dove-dormire-a-tempio-pausania.html": ("Dove dormire a Tempio Pausania: case nel centro storico",
+                   "Hotel, B&B o casa vacanze? A Tempio conviene il centro storico: tutto a piedi, il Limbara alle spalle, Olbia a 50 km. Consigli e come arrivare."),
+    "storie/natale-a-tempio-pausania.html": ("Natale a Tempio Pausania 2026: programma ed eventi",
+                   "Incanti di Natale 2026 a Tempio Pausania: mercatino dall'8 dicembre, presepe vivente, videomapping e concerti fino al 6 gennaio. Date e consigli."),
     "storie/leggenda-dell-antiquario.html": ("La leggenda dell'Antiquario | Dimora delle Storie",
                    "Vittorio Sanna, l'antiquario di Tempio Pausania che si innamorò del palazzetto di granito oggi Dimora delle Storie, e del suo loft di velluto blu."),
     "storie/leggenda-del-viaggiatore.html": ("La leggenda del Viaggiatore, esploratore del Limbara",
@@ -96,6 +96,14 @@ def locale(s):
         s = s.replace('CIN IT090070C2000S8992</span></div>', f'CIN IT090070C2000S8992</span><span>{LEGALI}</span></div>', 1)
     return s
 
+VA = ('<script id="va">window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>'
+      '<script defer src="/_vercel/insights/script.js"></script>')
+
+def analytics(s):
+    """Vercel Web Analytics: visite e provenienze in forma aggregata, senza cookie."""
+    s = re.sub(r'<script id="va">.*?</script><script defer src="/_vercel/insights/script\.js"></script>\n?', '', s, flags=re.S)
+    return s.replace('</body>', VA + '\n</body>', 1)
+
 def og_jpg(s):
     """Facebook non mostra le anteprime .webp: per og:image usa una copia .jpg 1200 px in /img/og/."""
     def rep(m):
@@ -145,7 +153,7 @@ def sitemap(tutte):
 def main():
     tutte = pagine()
     for p in tutte:
-        s = og_jpg(locale(meta(rd(p), p)))
+        s = analytics(og_jpg(locale(meta(rd(p), p))))
         if p == "index.html":
             s = home_jsonld(s)
             if GSC not in s: s = re.sub(r'(<meta name="description"[^>]*>)', lambda m: m.group(1) + "\n" + GSC, s, count=1)

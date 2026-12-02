@@ -618,5 +618,6 @@ const open=a=>{last=a;m.classList.add('on');document.documentElement.style.overf
 const close=()=>{m.classList.remove('on');document.documentElement.style.overflow='';last&&last.focus()};
 document.querySelectorAll('[data-foglio]').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();open(a)}));
 x.onclick=close;m.addEventListener('click',ev=>{if(ev.target===m)close()});addEventListener('keydown',ev=>{if(ev.key==='Escape'&&m.classList.contains('on'))close()});})();</script><!--/foglio-->
+<script id="va">window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

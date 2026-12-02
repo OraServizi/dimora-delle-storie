@@ -10,17 +10,44 @@ VIDEO = "/img/tempio-drone.mp4"           # da caricare quando arriva il file
 HAS_VIDEO = os.path.exists(SITE + VIDEO)
 
 VEDERE = [
-    ("Piazza San Pietro", "La Cattedrale, nata all'inizio del Duecento e riconsacrata nel 1839, l'Oratorio di Santa Croce e quello del Rosario: il cuore religioso della città."),
-    ("Teatro del Carmine", "Il piccolo, elegante teatro cittadino, affacciato sulla stessa piazza."),
-    ("Piazza Faber", "Dedicata a Fabrizio De André, con l'installazione progettata da Renzo Piano."),
-    ("Fonti di Rinaggiu", "In fondo al viale alberato di Fonte Nuova, sorgenti note fin dall'epoca romana."),
-    ("I palazzi di granito", "Facciate in blocchi di pietra grigia, in gran parte settecentesche: per questo Tempio è la «Città di pietra»."),
-    ("La suppa cuata", "Il piatto simbolo della cucina gallurese, da assaggiare nei locali del centro."),
+    ("La Cattedrale di San Pietro", "Interamente in blocchi di granito, è il cuore religioso della città. Nata all'inizio del Duecento, fu rifatta tra il 1832 e il 1839 e riconsacrata cattedrale: dentro, altari e pulpito in marmo in stile barocco genovese."),
+    ("L'Oratorio del Rosario", "Di fronte alla Cattedrale, eretto probabilmente tra il XIII e il XIV secolo. Secondo la tradizione sorge dove in età romana c'era un tempio dedicato a Castore e Polluce."),
+    ("La chiesa di Santa Croce", "Accanto alla Cattedrale, di origine duecentesca: con lei e con l'Oratorio forma il principale complesso religioso di Tempio. A dicembre la sua facciata si accende con il videomapping di Natale."),
+    ("La chiesa del Purgatorio", "Nella piccola piazza omonima, è legata a una storia di sangue e di penitenza: secondo la tradizione la fece costruire un nobile della famiglia Misorro per espiare le sue colpe."),
+    ("San Francesco e Nostra Signora del Pilar", "La chiesa e il convento di San Francesco (1543-48) sono considerati la prima testimonianza rinascimentale della Sardegna; il Pilar ha invece un'aria tutta spagnola."),
+    ("Il Teatro del Carmine", "Il piccolo, elegante teatro cittadino in stile liberty. Sulla stessa piazza, nell'ex collegio degli Scolopi, il museo dedicato al tenore tempiese Bernardo De Muro (1881-1955), a ingresso libero."),
+    ("Piazza Faber", "Dedicata a Fabrizio De André, che in Gallura visse a lungo, con un'installazione progettata insieme a Renzo Piano."),
+    ("Le Fonti di Rinaggiu", "In fondo al viale alberato di Fonte Nuova, una passeggiata di pochi minuti: le sorgenti di acqua oligominerale hanno reso Tempio famosa per le sue acque."),
+    ("I palazzi di granito", "Facciate in blocchi di pietra grigia e strade lastricate: per questo Tempio è la «Città di pietra». Al tramonto, con i lampioni accesi, la pietra prende un colore caldo."),
+    ("La suppa cuata", "Il piatto simbolo della cucina gallurese, da assaggiare nei locali del centro con un bicchiere di Vermentino di Gallura."),
 ]
 DINTORNI = [
-    ("Monte Limbara", "Alle spalle della città. La cima di Punta Balistreri arriva a 1.359 metri; il sentiero «la sommità», lungo 12 km, attraversa i boschi e il giardino del Pavari."),
+    ("Il Nuraghe Majori", "A circa 2 km dalla città, lungo la statale per Palau, in mezzo a un bosco di sughere e lecci: è il nuraghe meglio conservato di Tempio, abitato tra il 1400 e il 900 a.C. (ingresso a pagamento)."),
+    ("Monte Limbara", "Alle spalle della città. La cima di Punta Balistreri arriva a 1.359 metri; il sentiero «la sommità», lungo 12 km, attraversa i boschi e il giardino del Pavari. D'estate, lungo il Rio Pisciaroni, ci sono le piscine naturali."),
+    ("Monte Pulchiana", "Un grande inselberg di granito che si alza isolato nella campagna: monumento naturale, uno dei paesaggi più fotografati della Gallura."),
     ("Il mare della Gallura", "Le spiagge del nord Sardegna sono in media a una cinquantina di chilometri: si raggiungono in giornata."),
-    ("Carrasciali Timpiesu", "A febbraio il Carnevale storico tempiese riempie le piazze del centro."),
+    ("Carrasciali Timpiesu", "A febbraio il Carnevale storico tempiese, con i carri allegorici e il processo a Re Giorgio, riempie le piazze del centro."),
+]
+GIRO = [
+    ("Mattina", "Dalla Dimora, in piazza Eleonora d'Arborea, si sale a piazza San Pietro: Cattedrale, Oratorio del Rosario e Santa Croce. Poi la chiesa del Purgatorio e le vie lastricate fino a piazza Gallura."),
+    ("Pranzo", "Suppa cuata e Vermentino in uno dei locali del centro."),
+    ("Pomeriggio", "Teatro del Carmine e museo Bernardo De Muro, poi piazza Faber e la passeggiata nel viale di Fonte Nuova fino alle Fonti di Rinaggiu."),
+    ("Sera", "Il centro con le luci sul granito e, per chiudere, una tazza di tè nella sala del pianoforte della Dimora."),
+]
+FAQ = [
+    ("Quanto tempo serve per visitare Tempio Pausania?", "Il centro storico si vede bene in una giornata a piedi. Con due o tre notti si aggiungono il Nuraghe Majori, il Monte Limbara e una giornata al mare."),
+    ("Il centro storico si gira a piedi?", "Sì: le chiese, i palazzi di granito, il Teatro del Carmine e piazza Faber sono a pochi minuti l'uno dall'altro. Anche le Fonti di Rinaggiu si raggiungono a piedi lungo il viale di Fonte Nuova."),
+    ("Quanto dista il mare da Tempio Pausania?", "Le spiagge del nord Sardegna sono in media a una cinquantina di chilometri: Tempio è una base tranquilla tra montagna e mare."),
+    ("Dove dormire per visitare Tempio?", "Nel centro storico, per avere tutto a piedi. La Dimora delle Storie è in piazza Eleonora d'Arborea, con tre dimore per due persone ciascuna, o quattro con la Dimora intera."),
+]
+FONTI = [
+    ("Sardegna Turismo — Tempio Pausania", "https://www.sardegnaturismo.it/it/esplora/tempio-pausania"),
+    ("Sardegna Turismo — Cattedrale di San Pietro", "https://sardegnaturismo.it/en/node/14982"),
+    ("Sardegna Turismo — Nuraghe Majori", "https://sardegnaturismo.it/en/explore/nuraghe-majori"),
+    ("Sardegna Cultura — Museo Bernardo De Muro", "https://www.sardegnacultura.it/en/articles/tempio-pausania-museo-bernardo-de-muro"),
+    ("Italia.it — Tempio Pausania", "https://www.italia.it/it/sardegna/tempio-pausania"),
+    ("Idese, Ministero della Cultura — Tempio Pausania", "https://idese.cultura.gov.it/en/comune/tempio-pausania/"),
+    ("Wikivoyage — Tempio Pausania", "https://it.wikivoyage.org/wiki/Tempio_Pausania"),
 ]
 ARRIVO = [
     ("In aereo", "Olbia Costa Smeralda è l'aeroporto più vicino, a circa 50 km (poco meno di un'ora in auto). Alghero è a circa 100 km."),
@@ -63,6 +90,14 @@ CSS = '''
 .t-story a.card span{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#8FA2E6}
 .t-story a.card strong{display:block;margin:12px 0;'''+SERIF+''';font-weight:400;font-size:22px;letter-spacing:.08em;text-transform:uppercase;font-variation-settings:'opsz' 11}
 .t-story a.card em{font-style:normal;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#E2B76A}
+.t-cards{display:flex;flex-direction:column;gap:14px}
+.t-faqs{display:flex;flex-direction:column;border-top:1px solid rgba(239,232,220,.14)}
+.t-faq{border-bottom:1px solid rgba(239,232,220,.14);padding:4px 0}
+.t-faq summary{cursor:pointer;list-style:none;padding:20px 32px 20px 0;position:relative;'''+SERIF+''';font-size:16px;letter-spacing:.08em;text-transform:uppercase;font-variation-settings:'opsz' 11;min-height:44px;box-sizing:border-box}
+.t-faq summary::-webkit-details-marker{display:none}
+.t-faq summary::after{content:"+";position:absolute;right:4px;top:16px;color:#E2B76A;font-size:22px}
+.t-faq[open] summary::after{content:"–"}
+.t-faq p{margin:0 0 22px;max-width:70ch;font-size:16px;line-height:1.75;color:rgba(239,232,220,.8)}
 .t-final{text-align:center;display:flex;flex-direction:column;align-items:center;gap:22px}
 .t-final .frame{width:min(860px,100%);aspect-ratio:16/9;border:1px solid rgba(226,183,106,.4);outline:1px solid rgba(226,183,106,.15);outline-offset:8px;display:grid;place-items:center;
  background:linear-gradient(rgba(6,8,22,.55),rgba(6,8,22,.55)),url(/img/loft.jpg) center/cover}
@@ -74,12 +109,14 @@ CSS = '''
 '''
 
 def page():
-    title = "Tempio Pausania: cosa vedere nella Città di pietra | Dimora delle Storie"
+    title = "Cosa vedere a Tempio Pausania: centro storico e dintorni"
     desc = "Tempio Pausania, la Città di pietra ai piedi del Limbara: cosa vedere a piedi nel centro storico, i dintorni, come arrivare da Olbia e dove dormire."
     ld = {"@context": "https://schema.org", "@type": "TouristDestination", "name": "Tempio Pausania",
           "url": f"{BASE}/tempio-pausania", "description": desc,
           "touristType": ["Cultura", "Natura", "Enogastronomia"],
-          "includesAttraction": [{"@type": "TouristAttraction", "name": n} for n, _ in VEDERE[:4]] + [{"@type": "TouristAttraction", "name": "Monte Limbara"}]}
+          "includesAttraction": [{"@type": "TouristAttraction", "name": n} for n, _ in VEDERE[:8]] + [{"@type": "TouristAttraction", "name": n} for n, _ in DINTORNI[:3]]}
+    ld = [ld, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+          {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in FAQ]}]
     h = S.head(title, desc, f"{BASE}/tempio-pausania", "/img/loft.jpg", ld)
     h += f"<style>{CSS}</style>\n"
     if HAS_VIDEO:
@@ -91,8 +128,11 @@ def page():
     cards = "".join(f'<article class="t-card"><span class="n">{i+1:02d}</span><h3>{e(t)}</h3><p>{e(d)}</p></article>' for i, (t, d) in enumerate(VEDERE))
     dint = "".join(f'<article class="t-card"><h3>{e(t)}</h3><p>{e(d)}</p></article>' for t, d in DINTORNI)
     arr = "".join(f'<div class="t-row"><h3>{e(t)}</h3><p>{e(d)}</p></div>' for t, d in ARRIVO)
-    art = S.ARTICOLI[0]
-    fonti = " · ".join(f'<a href="{u}" rel="noopener">{e(t)}</a>' for t, u in art["fonti"])
+    giro = "".join(f'<div class="t-row"><h3>{e(t)}</h3><p>{e(d)}</p></div>' for t, d in GIRO)
+    faq = "".join(f'<details class="t-faq"><summary>{e(q)}</summary><p>{e(r)}</p></details>' for q, r in FAQ)
+    leggi = [a for a in S.ARTICOLI if a["slug"] in ("dove-dormire-a-tempio-pausania", "natale-a-tempio-pausania", "leggenda-del-viaggiatore")]
+    storie = "".join(f'<a class="card" href="/storie/{a["slug"]}"><span>Il Libro delle Storie</span><strong>{e(a["titolo"])}</strong><em>Leggi la storia →</em></a>' for a in leggi)
+    fonti = " · ".join(f'<a href="{u}" rel="noopener">{e(t)}</a>' for t, u in FONTI)
     body = f'''  <section class="t-hero">
     {media}
 {S.header_html()}
@@ -105,22 +145,31 @@ def page():
     </div>
   </section>
   <section class="t-sec">
-    <h2>Cosa vedere a piedi</h2>
-    <p class="lead">Tempio sorge su un altopiano di granito a circa 566 metri, e conta circa 14 mila abitanti. Il centro storico si gira tutto a piedi partendo dalla Dimora, in piazza Eleonora d'Arborea: la sera, con la luce dei lampioni sulle facciate di pietra, è il momento più bello.</p>
+    <h2>Cosa vedere a Tempio Pausania</h2>
+    <p class="lead">Tempio sorge su un altopiano di granito a circa 566 metri, ai piedi del Monte Limbara, e conta circa 14 mila abitanti. Il centro storico si gira tutto a piedi partendo dalla Dimora, in piazza Eleonora d'Arborea: ecco i luoghi da non perdere.</p>
     <div class="t-grid">{cards}</div>
   </section>
   <div class="t-band"><section class="t-sec">
-    <h2>Il Limbara e i dintorni</h2>
+    <h2>Nei dintorni: nuraghi, Limbara e mare</h2>
     <p class="lead">Tra montagna e mare: una base tranquilla per scoprire tutta la Gallura.</p>
     <div class="t-grid">{dint}</div>
   </section></div>
+  <section class="t-sec">
+    <h2>Un giorno a piedi nel centro</h2>
+    <p class="lead">Un itinerario semplice per vedere il meglio della Città di pietra senza mai prendere l'auto.</p>
+    <div class="t-rows">{giro}</div>
+  </section>
   <section class="t-sec">
     <h2>Come arrivare</h2>
     <div class="t-rows">{arr}</div>
   </section>
   <section class="t-sec t-story">
     <div><h2>Dal Libro delle Storie</h2><p class="lead" style="margin:0">Le storie di Tempio, dei suoi personaggi e della Gallura, da sfogliare come un libro antico.</p></div>
-    <a class="card" href="/storie/{art["slug"]}"><span>Capitolo II · Storie di Tempio</span><strong>{e(art["titolo"])}</strong><em>Leggi la storia →</em></a>
+    <div class="t-cards">{storie}</div>
+  </section>
+  <section class="t-sec">
+    <h2>Domande frequenti</h2>
+    <div class="t-faqs">{faq}</div>
   </section>
   <section class="t-sec t-final">
     <h2>Dalla città alla Dimora</h2>

@@ -154,6 +154,14 @@ input::placeholder{text-transform:uppercase}
 .art-nav{display:flex;flex-wrap:wrap;gap:12px;margin-top:48px}
 .art-nav a{min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;padding:0 24px;border-radius:999px;border:1px solid rgba(255,255,255,.2);font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:#EFE8DC}
 .art-nav a.gold{background:#D4A65A;color:#0F111A;border-color:#D4A65A}
+.cv{margin-top:64px}
+.art .cv h2{margin:0 0 20px}
+.cv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:12px}
+.art .cv-card{display:flex;flex-direction:column;gap:6px;padding:20px 22px;border:1px solid rgba(226,183,106,.3);border-radius:3px;background:rgba(9,12,32,.55);text-decoration:none;color:#EFE8DC;transition:border-color .3s,background .3s}
+.art .cv-card:hover{border-color:#E2B76A;background:rgba(18,27,82,.6)}
+.cv-card span{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:#8FA2E6}
+.cv-card strong{font-family:'Bodoni Moda',Georgia,serif;font-variation-settings:'opsz' 11;font-weight:400;font-size:16px;line-height:1.35;letter-spacing:.07em;text-transform:uppercase;color:#EFE8DC}
+.cv-card em{font-style:normal;font-size:14px;line-height:1.5;color:rgba(239,232,220,.65)}
 </style>
 <style id="nav-chiara">
 .brand{display:inline-flex;align-items:center;gap:14px;min-height:44px;text-decoration:none}
@@ -232,7 +240,9 @@ input::placeholder{text-transform:uppercase}
 <p>La dimora divenne presto un luogo d'incontro per artisti, scrittori e collezionisti. Si diceva che, tra un bicchiere di vino e una conversazione, Vittorio raccontasse la storia di ogni oggetto, portando i suoi ospiti in un viaggio attraverso il tempo.</p>
 <p>Soggiornare oggi alla Dimora delle Storie significa sentire l'eco di quei racconti: ogni stanza custodisce una storia, e la vostra è la prossima.</p>
 <p><em>Una leggenda della Dimora: un racconto nato tra queste mura, da leggere la sera.</em> <a href="/loft-dell-antiquario">Scopri il Loft dell'Antiquario →</a></p>
-    <div class="art-nav"><a class="gold" href="https://wa.me/393791656864">Verifica disponibilità</a><a href="/storie#p5">Torna al libro</a></div>
+    <nav class="cv" aria-label="Continua il viaggio"><h2>Continua il viaggio</h2>
+      <div class="cv-grid"><a class="cv-card" href="/loft-dell-antiquario"><span>Dormire qui</span><strong>Loft dell&#x27;Antiquario</strong><em>Il loft di velluto blu all&#x27;ultimo piano</em></a><a class="cv-card" href="/storie/natale-a-tempio-pausania"><span>Leggi anche</span><strong>Natale nella Città di pietra</strong><em>Cosa fare a Tempio Pausania a dicembre</em></a><a class="cv-card" href="/storie/leggenda-del-viaggiatore"><span>Leggi anche</span><strong>La leggenda del Viaggiatore</strong><em>Elia, l&#x27;esploratore del Limbara</em></a><a class="cv-card" href="/tempio-pausania"><span>Tempio Pausania</span><strong>Cosa vedere in città</strong><em>Il centro di granito e i dintorni</em></a></div></nav>
+    <div class="art-nav"><a class="gold" href="/prenota">Verifica disponibilità</a><a href="https://wa.me/393791656864">Scrivici su WhatsApp</a><a href="/storie#p5">Torna al libro</a></div>
     
   </main>
   <footer style="border-top:1px solid rgba(239,232,220,.12);padding:56px clamp(20px,4.5vw,64px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:32px;font-size:14px;line-height:1.8;color:rgba(239,232,220,.74)">
@@ -240,5 +250,6 @@ input::placeholder{text-transform:uppercase}
     <div style="display:flex;flex-direction:column;gap:4px"><a href="tel:+393791656864" style="text-decoration:none">+39 379 165 6864</a><a href="mailto:info@dimoradellestorie.com" style="text-decoration:none">info@dimoradellestorie.com</a><a href="https://www.instagram.com/dimoradellestorie" style="text-decoration:none">Instagram · @dimoradellestorie</a></div>
   </footer>
 </div>
+<script id="va">window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
