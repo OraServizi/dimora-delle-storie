@@ -45,6 +45,8 @@ META = {
                    "Hotel, B&B o casa vacanze? A Tempio conviene il centro storico: tutto a piedi, il Limbara alle spalle, Olbia a 50 km. Consigli e come arrivare."),
     "storie/natale-a-tempio-pausania.html": ("Natale a Tempio Pausania 2026: programma ed eventi",
                    "Incanti di Natale 2026 a Tempio Pausania: mercatino dall'8 dicembre, presepe vivente, videomapping e concerti fino al 6 gennaio. Date e consigli."),
+    "storie/gavino-gabriel-musicista-di-tempio.html": ("Gavino Gabriel, il musicista di Tempio Pausania",
+                   "Gavino Gabriel, nato a Tempio nel 1881: i canti a tasgia della Gallura, l'opera La Jura, i primi dischi di musica popolare e la Rassegna del 5 dicembre."),
     "storie/leggenda-dell-antiquario.html": ("La leggenda dell'Antiquario | Dimora delle Storie",
                    "Vittorio Sanna, l'antiquario di Tempio Pausania che si innamorò del palazzetto di granito oggi Dimora delle Storie, e del suo loft di velluto blu."),
     "storie/leggenda-del-viaggiatore.html": ("La leggenda del Viaggiatore, esploratore del Limbara",
