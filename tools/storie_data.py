@@ -223,6 +223,44 @@ ARTICOLI = [
             ("Olbia.it — Il calendario di Incanti di Natale 2026", "https://www.olbia.it/tempio-pausania-pubblicato-il-calendario-di-incanti-di-natale-2026"),
         ],
     },
+    {
+        "slug": "tempio-in-un-weekend",
+        "cap": "tempio",
+        "titolo": "Tempio in un weekend",
+        "sottotitolo": "Due giorni a piedi nella Città di pietra, e qualche passo fuori",
+        "data": "2026-12-10",
+        "data_it": "10 dicembre 2026",
+        "descrizione": "Tempio Pausania in un weekend: il sabato a piedi nel centro storico di granito, la domenica alle Fonti di Rinaggiu, al Nuraghe Majori e sul Limbara.",
+        "img": "/img/foto/est-01.webp",
+        "estratto": "Il centro storico di Tempio si gira a piedi: un giorno per la Città di pietra, uno per le sorgenti, un nuraghe e la montagna. Il nostro itinerario di due giorni.",
+        "corpo": """
+<p class="lead">Tempio Pausania si gira a piedi. Il centro storico è piccolo, lastricato di granito e tutto in salita e discesa, così in due giorni si vede bene: il primo per la città, il secondo per le sorgenti, un nuraghe e la montagna. Lasciate l'auto davanti alla Dimora e mettete scarpe comode.</p>
+
+<h2>Sabato: il centro storico</h2>
+<p><strong>Mattina, piazza San Pietro.</strong> Si comincia dal cuore della città. La Cattedrale di San Pietro Apostolo fu consacrata nel 1219. Tra il 1832 e il 1839 fu ampliata e ricostruita in granito, in stile barocco genovese, e alla fine dei lavori diventò cattedrale. Dentro guardate l'organo a canne, gli altari di legno dorato e l'affresco dell'abside, con San Pietro che regge le chiavi. Davanti alla facciata c'è il piccolo Oratorio del Rosario, del Duecento o del Trecento: secondo una tradizione sorge dove i Romani avevano un tempio dedicato a Castore e Polluce. Accanto c'è la chiesa di Santa Croce, e sulla stessa piazza si affaccia il Teatro del Carmine.</p>
+<p><strong>A mezzogiorno, piazza Faber.</strong> Scendendo per via Battisti si arriva alla piazza dedicata a Fabrizio De André, con l'installazione progettata da Renzo Piano. È il posto giusto per un caffè e per assaggiare un dolce tipico prima di pranzo.</p>
+<p><strong>Pomeriggio, le vie in granito e il Museo De Muro.</strong> Perdetevi tra le vie del centro, tra palazzi del Seicento e del Settecento e botteghe di prodotti tipici e di sughero. Poi salite al compendio degli Scolopi, nell'ex collegio dei Padri Scolopi, dove c'è il piccolo museo dedicato a Bernardo De Muro, il tenore di Tempio (1881–1955): dischi, costumi di scena, fotografie e spartiti. L'ingresso è gratuito.</p>
+<p><strong>Sera, la Dimora.</strong> Tornate per un tè nella <a href="/la-dimora#sala-da-te">sala con il pianoforte e la libreria</a>, prima di cena. Per la cena chiedeteci un indirizzo: la suppa cuata va provata almeno una volta.</p>
+
+<h2>Domenica: acqua, pietra e montagna</h2>
+<p><strong>Mattina, le Fonti di Rinaggiu.</strong> A un chilometro dal centro, scendendo per il viale alberato di San Lorenzo, ci sono le sorgenti per cui Tempio è famosa dai tempi dei Romani. I tempiesi vengono ancora a riempire le bottiglie.</p>
+<p><strong>Tarda mattina, il Nuraghe Majori.</strong> È a pochi minuti d'auto, verso Palau, ed è il nuraghe meglio conservato del territorio. Si visita all'interno, con le guide e gli archeologi che curano il sito.</p>
+<p><strong>Pomeriggio, il Limbara.</strong> Salite sul Monte Limbara per il panorama su tutta la Gallura, e d'inverno a volte per la neve. Prima di ripartire, se avete tempo, passate dalla vecchia stazione degli anni Trenta, con i dipinti di Giuseppe Biasi.</p>
+
+<h2>Prima di partire</h2>
+<p>Orari di musei e chiese cambiano con le stagioni e le funzioni religiose: controllateli il giorno prima, oppure chiedeteci e ve li verifichiamo noi. Il Museum Templense, il museo diocesano, si visita solo su appuntamento. Per una guida più completa, con i dintorni e come arrivare da Olbia, c'è la nostra pagina <a href="/tempio-pausania">Cosa vedere a Tempio Pausania</a>.</p>
+<p>Per dormire nel centro, a due passi da piazza San Pietro: il <a href="/loft-dell-antiquario">Loft dell'Antiquario</a>, la <a href="/suite-del-viaggiatore">Suite del Viaggiatore</a> e l'<a href="/antica-latteria-1930">Antica Latteria 1930</a>.</p>
+""",
+        "fonti": [
+            ("Sardegna Turismo — Tempio Pausania", "https://www.sardegnaturismo.it/it/esplora/tempio-pausania"),
+            ("Sardegna Turismo — Cattedrale di San Pietro", "https://www.sardegnaturismo.it/it/esplora/chiesa-di-san-pietro-6"),
+            ("Sardegna Turismo — Nuraghe Majori", "https://www.sardegnaturismo.it/it/node/257841"),
+            ("Sardegna Cultura — Museo Bernardo De Muro", "https://www.sardegnacultura.it/en/articles/tempio-pausania-museo-bernardo-de-muro"),
+            ("Sardegna Cultura — Organica e la stazione di Tempio", "https://www.sardegnacultura.it/en/articles/tempio-pausania-organica-museo-di-arte-ambientale-nel-parco-del-limbara"),
+            ("Italia.it — Tempio Pausania", "https://www.italia.it/en/sardinia/tempio-pausania"),
+            ("Museionline — Museum Templense", "https://www.museionline.info/sardegna-musei-monumenti/museum-templense"),
+        ],
+    },
 ]
 
 # Pagine «in arrivo» (dal piano editoriale)
