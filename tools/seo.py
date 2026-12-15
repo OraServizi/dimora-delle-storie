@@ -49,6 +49,8 @@ META = {
                    "Gavino Gabriel, nato a Tempio nel 1881: i canti a tasgia della Gallura, l'opera La Jura, i primi dischi di musica popolare e la Rassegna del 5 dicembre."),
     "storie/tempio-in-un-weekend.html": ("Tempio Pausania in un weekend: itinerario di 2 giorni",
                    "Tempio Pausania in un weekend: sabato a piedi nel centro storico di granito, domenica Fonti di Rinaggiu, Nuraghe Majori e Monte Limbara."),
+    "storie/suppa-cuata-zuppa-gallurese.html": ("Suppa cuata: storia e ricetta della zuppa gallurese",
+                   "La suppa cuata, zuppa gallurese: pane raffermo, formaggio e brodo di pecora cotti al forno. Storia del piatto delle feste negli stazzi e ricetta."),
     "storie/leggenda-dell-antiquario.html": ("La leggenda dell'Antiquario | Dimora delle Storie",
                    "Vittorio Sanna, l'antiquario di Tempio Pausania che si innamorò del palazzetto di granito oggi Dimora delle Storie, e del suo loft di velluto blu."),
     "storie/leggenda-del-viaggiatore.html": ("La leggenda del Viaggiatore, esploratore del Limbara",
