@@ -266,11 +266,11 @@ ARTICOLI = [
         "cap": "tempio",
         "titolo": "La suppa cuata",
         "sottotitolo": "Storia e ricetta della zuppa gallurese, il piatto delle feste negli stazzi",
-        "data": "2026-12-17",
-        "data_it": "17 dicembre 2026",
+        "data": "2026-12-16",
+        "data_it": "16 dicembre 2026",
         "descrizione": "La suppa cuata, o zuppa gallurese: pane raffermo, formaggio e brodo di pecora cotti al forno. La storia del piatto delle nozze negli stazzi e la ricetta.",
         "img": "/img/foto/lat-02.webp",
-        "estratto": "Pane raffermo, formaggio e brodo di pecora, a strati e poi in forno: la suppa cuata è il piatto delle feste della Gallura. La sua storia e la ricetta per farla a casa.",
+        "estratto": "Pane raffermo, formaggio e brodo di pecora, a strati e poi in forno: la suppa cuata è il piatto delle feste della Gallura. La sua storia e come si prepara nelle case di Tempio.",
         "corpo": """
 <p class="lead">Si chiama zuppa, ma di zuppa ha poco: la suppa cuata è un tortino di pane raffermo e formaggio, bagnato con il brodo di pecora e cotto in forno finché sopra si forma la crosta. È il piatto della Gallura per eccellenza, quello che a Tempio si cucina nei giorni di festa e che, d'inverno, profuma le case del centro storico.</p>
 
@@ -281,15 +281,10 @@ ARTICOLI = [
 <h2>Perché «cuata»</h2>
 <p><em>Cuata</em> in gallurese vuol dire «nascosta». Sul perché del nome le versioni sono diverse. Secondo uno studio dell'Università di Sassari si chiamava così perché era coperta e cotta con il fuoco sotto e sopra. Altri dicono che il nome venga dal formaggio filante nascosto tra gli strati di pane, che si scopre solo quando si taglia la prima porzione.</p>
 
-<h2>La ricetta</h2>
-<p>Questa è una versione di casa, per 4–6 persone. Il segreto è il brodo: va preparato con calma, anche il giorno prima.</p>
-<ul>
-<li><strong>Brodo:</strong> circa 1,5 litri di brodo di pecora, fatto cuocere a fuoco lento per 3–4 ore con cipolla, carota, sedano e un pomodoro secco, poi filtrato. Chi lo vuole più leggero usa un brodo di carne mista.</li>
-<li><strong>Pane:</strong> 400–500 g di pane di semola raffermo, tagliato a fette non troppo sottili.</li>
-<li><strong>Formaggio:</strong> 300–400 g di formaggio vaccino fresco a fette (casizolu o una peretta sarda) e 150 g di pecorino sardo grattugiato.</li>
-<li><strong>Per profumare:</strong> prezzemolo o menta tritati, pepe nero e, se piace, un pizzico di cannella.</li>
-</ul>
-<p>In una teglia da forno fate uno strato di pane, poi uno di formaggio fresco, una spolverata di pecorino ed erbe. Ripetete per due o tre strati, finendo con il pane. Versate il brodo caldo a mestoli, lentamente, finché il pane è ben inzuppato: deve essere morbido ma non annegato. Coprite con l'ultimo pecorino e infornate a 180 °C per 30–40 minuti, finché la superficie è dorata e croccante. Lasciate riposare qualche minuto prima di tagliarla: si serve calda o tiepida.</p>
+<h2>Come si prepara</h2>
+<p>Nelle case di Tempio la suppa cuata si comincia la sera prima. Il brodo di pecora sobbolle per ore, a fuoco lento, finché diventa ricco e profumato; poi si filtra e si lascia riposare.</p>
+<p>Il giorno dopo si prende il pane di semola raffermo, tagliato a fette, e lo si dispone in una teglia a strati, alternandolo al formaggio fresco vaccino a fette e a una pioggia di pecorino grattugiato, con un po' di prezzemolo o di menta e, in alcune case, un pizzico di cannella. Si va avanti così per due o tre strati, finendo con il pane.</p>
+<p>Poi viene il momento più delicato: il brodo caldo si versa a mestoli, piano, lasciando che il pane lo beva. Deve diventare morbido, mai annegato. Un'ultima spolverata di pecorino, e la teglia va in forno a 180 °C per una mezz'ora abbondante, finché in superficie si forma la crosta dorata. Si lascia riposare qualche minuto, si taglia la prima porzione e solo allora si scopre ciò che era «nascosto».</p>
 
 <h2>Dove assaggiarla</h2>
 <p>A Tempio la suppa cuata è in quasi tutti i ristoranti di cucina gallurese, soprattutto d'inverno e nei giorni di festa. Se soggiornate da noi, chiedeteci un indirizzo: vi diciamo dove la fanno come una volta. Per dormire a due passi dalle trattorie del centro ci sono il <a href="/loft-dell-antiquario">Loft dell'Antiquario</a>, la <a href="/suite-del-viaggiatore">Suite del Viaggiatore</a> e l'<a href="/antica-latteria-1930">Antica Latteria 1930</a>.</p>
