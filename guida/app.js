@@ -125,14 +125,24 @@
       '<a class="btn" target="_blank" rel="noopener" href="' + maps("Piazza Eleonora D'Arborea, 6, 07029 Tempio Pausania SS") + '">' + ic("map-pin") + esc(t("directionsBtn")) + "</a>" +
       img("indicazioni.webp", "", "r34");
   };
+  // QR per collegarsi: creato sul telefono dai dati riservati, mai salvato come file pubblico
+  function qrWifi() {
+    if (!window.qrcode || !wifi.password) return "";
+    function p(s) { return String(s).replace(/([\\;,:"])/g, "\\$1"); }
+    try {
+      var qr = window.qrcode(0, "M");
+      qr.addData("WIFI:T:WPA;S:" + p(wifi.rete) + ";P:" + p(wifi.password) + ";;"); qr.make();
+      return '<div class="filo"></div><div class="wifi-qr" role="img" aria-label="QR code Wi-Fi">' + qr.createSvgTag({ cellSize: 4, margin: 16, scalable: true }) + '</div><p style="text-align:center">' + esc(t("wifiQr")) + "</p>";
+    } catch (e) { return ""; }
+  }
   V.wifi = function () {
     var corpo;
     if (wifi) {
       corpo = '<p class="etic">' + esc(t("wifiNetwork")) + '</p><div class="wifi-campo">' + esc(wifi.rete) + "</div>" +
         '<p class="etic">' + esc(t("wifiPassword")) + '</p><div class="wifi-campo" id="pw">' + esc(wifi.password) + "</div>" +
-        '<div class="azioni"><button class="btn" id="copia">' + ic("copy") + esc(t("copyPassword")) + "</button></div>";
+        '<div class="azioni"><button class="btn" id="copia">' + ic("copy") + esc(t("copyPassword")) + "</button></div>" + qrWifi();
     } else {
-      corpo = '<p class="etic">' + esc(t("wifiNetwork")) + '</p><div class="wifi-campo">Dimora delle Storie</div><p style="text-align:center">' + esc(t("wifiLocked")) + "</p>" +
+      corpo = '<p class="etic">' + esc(t("wifiNetwork")) + '</p><div class="wifi-campo">EOLO_340440</div><p style="text-align:center">' + esc(t("wifiLocked")) + "</p>" +
         '<div class="azioni"><a class="btn wa" href="' + WA + '" target="_blank" rel="noopener">' + ic("message-circle") + esc(t("wifiAsk")) + "</a></div>";
     }
     return "<h1>" + esc(t("wifiTitle")) + '</h1><div class="scheda vel velluto-chiaro">' + corpo + "</div>";
@@ -199,7 +209,7 @@
 
   // ---------- Wi-Fi riservato ----------
   function caricaWifi() {
-    if (!chiave || wifi) return;
+    if (!chiave) return; // si aggiorna sempre: la password può cambiare
     fetch("/api/guida?k=" + encodeURIComponent(chiave)).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
       if (j && j.ok) { wifi = j.wifi; salva("wifi", JSON.stringify(wifi)); if (vista() === "wifi") disegna(); }
     }).catch(function () {

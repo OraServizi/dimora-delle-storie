@@ -9,6 +9,6 @@ module.exports = (req, res) => {
   if (!k || !chiavi.includes(k)) return res.status(403).json({ ok: false });
   return res.status(200).json({
     ok: true,
-    wifi: { rete: process.env.GUIDA_WIFI_RETE || "Dimora delle Storie", password: process.env.GUIDA_WIFI_PASSWORD || "" },
+    wifi: { rete: process.env.GUIDA_WIFI_RETE || "EOLO_340440", password: process.env.GUIDA_WIFI_PASSWORD || "" },
   });
 };
