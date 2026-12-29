@@ -297,13 +297,54 @@ ARTICOLI = [
             ("Il Sole 24 Ore — Tutta la tradizione in una zuppa", "https://en.ilsole24ore.com/art/tutta-tradizione-una-zuppa-AEeDLIJF"),
         ],
     },
+    {
+        "slug": "lu-tempu-gavino-pes-poesia-anno-nuovo",
+        "cap": "poesia",
+        "titolo": "Lu tempu",
+        "sottotitolo": "Una poesia gallurese per l'anno nuovo, di Gavino Pes",
+        "data": "2026-12-31",
+        "data_it": "31 dicembre 2026",
+        "descrizione": "«Lu tempu» di Gavino Pes, il poeta di Tempio del Settecento: i versi in gallurese con la traduzione, per salutare l'anno che finisce e quello che arriva.",
+        "img": "/img/foto/te-05.webp",
+        "estratto": "Alla fine dell'anno, i versi di Don Baignu Pes, il poeta di Tempio: «Lu tempu», una preghiera al tempo perché trasformi l'ultima stagione in primavera.",
+        "corpo": """
+<p class="lead">L'ultima sera dell'anno è quella in cui tutti, prima o poi, si fermano a pensare al tempo: quello passato, quello perduto, quello che verrà. Più di due secoli fa un poeta di Tempio lo fece in versi, in gallurese, e quei versi si leggono ancora.</p>
+
+<h2>Don Baignu, il poeta di Tempio</h2>
+<p>Gavino Pes nacque a Tempio Pausania nel 1724 e qui visse quasi tutta la vita, salvo un periodo a Cagliari. Era sacerdote, ma in città lo conoscevano tutti come Don Baignu, e per le sue poesie d'amore lo chiamarono il «Catullo gallurese». Morì a Tempio nel 1795.</p>
+<p>Le sue poesie più celebri appartengono agli ultimi anni, quelli della vecchiaia. Tra queste c'è <em>Lu tempu</em>, «Il tempo»: un lungo dialogo con il tempo che fugge, a cui il poeta chiede di tornare indietro.</p>
+
+<h2>I versi</h2>
+<p>La poesia si apre con una domanda che, l'ultima sera di dicembre, sembra scritta per tutti noi:</p>
+<blockquote class="versi">
+<p><em>Palchì no torri, di', tempu passatu?<br>Palchì no torri, di', tempu paldutu?</em></p>
+<p>Perché non torni, dimmi, tempo passato?<br>Perché non torni, dimmi, tempo perduto?</p>
+</blockquote>
+<p>E più avanti arriva la strofa che abbiamo scelto per salutare l'anno: il poeta chiede al tempo di riportarlo all'inizio della corsa, e di trasformare l'ultima stagione della vita in una nuova primavera.</p>
+<blockquote class="versi">
+<p><em>Tempu, chi sempri in ghjusta prupulzioni<br>di lu to' motu in ghjru andi a la sfera,<br>n'hagghj di me, ti precu, cumpassioni,<br>ritorrami a prinzipiu di carrera;<br>di l'anni mei l'ultima stasgioni<br>cunveltil'alta 'olta in primmaera.</em></p>
+<p>Tempo, che sempre con giusta misura<br>fai girare la sfera col tuo moto,<br>abbi pietà di me, ti prego,<br>riportami all'inizio della corsa;<br>l'ultima stagione dei miei anni<br>trasformala di nuovo in primavera.</p>
+</blockquote>
+<p class="nota-trad"><em>Traduzione della Dimora delle Storie. Il testo gallurese segue le edizioni tradizionali della poesia, che nella grafia variano leggermente l'una dall'altra.</em></p>
+
+<h2>Il nostro augurio</h2>
+<p>Ci piace pensare che a fine anno si possa fare come Don Baignu: guardare indietro con un po' di nostalgia, e poi chiedere al tempo che arriva di essere una primavera. È l'augurio che facciamo a voi, ai nostri ospiti e a chi passerà da Tempio nel 2027.</p>
+<p>Nella <a href="/la-dimora#sala-da-te">sala da tè della Dimora</a>, accanto al pianoforte, c'è un libro di poesie che aspetta chi ha voglia di leggere ad alta voce. Il primo verso dell'anno potrebbe essere proprio questo.</p>
+<p><strong>Bon'annu nou</strong> dalla Dimora delle Storie.</p>
+""",
+        "fonti": [
+            ("Wikisource — Gavino Pes, Lu tempu", "https://it.wikisource.org/wiki/Lu_tempu"),
+            ("FilologiaSarda.eu — Gavino Pes, biografia e opere", "https://www.filologiasarda.eu/catalogo/autori/autore.php?sez=36&id=705"),
+            ("Servizi Bibliografici Sardegna — Gavino Pes", "https://www.editoriasarda.it/autore.asp?id=1677&ver=it"),
+        ],
+    },
 ]
 
 # Pagine «in arrivo» (dal piano editoriale)
 IN_ARRIVO = {
     "dimore": [],
     "tempio": [("Bernardo De Muro, il tenore di Tempio", "La voce nata nella Città di pietra nel 1881.")],
-    "poesia": [("Una poesia dal libro della casa", "Versi scelti dal volume che vi aspetta in salotto.")],
+    "poesia": [],
     "lingua": [("La parola della settimana", "Una parola gallurese, il suo significato e come si pronuncia.")],
     "calendario": [("Carrasciali Timpiesu", "Il Carnevale storico di Tempio: date e consigli.")],
 }

@@ -51,6 +51,8 @@ META = {
                    "Tempio Pausania in un weekend: sabato a piedi nel centro storico di granito, domenica Fonti di Rinaggiu, Nuraghe Majori e Monte Limbara."),
     "storie/suppa-cuata-zuppa-gallurese.html": ("Suppa cuata: storia e ricetta della zuppa gallurese",
                    "La suppa cuata, zuppa gallurese: pane raffermo, formaggio e brodo di pecora cotti al forno. Storia del piatto delle feste negli stazzi e ricetta."),
+    "storie/lu-tempu-gavino-pes-poesia-anno-nuovo.html": ("Lu tempu di Gavino Pes: poesia gallurese per l'anno nuovo",
+                   "«Lu tempu» di Gavino Pes, poeta di Tempio Pausania del Settecento: i versi in gallurese con traduzione italiana, per salutare l'anno nuovo."),
     "storie/leggenda-dell-antiquario.html": ("La leggenda dell'Antiquario | Dimora delle Storie",
                    "Vittorio Sanna, l'antiquario di Tempio Pausania che si innamorò del palazzetto di granito oggi Dimora delle Storie, e del suo loft di velluto blu."),
     "storie/leggenda-del-viaggiatore.html": ("La leggenda del Viaggiatore, esploratore del Limbara",
