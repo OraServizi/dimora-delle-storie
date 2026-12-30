@@ -92,6 +92,7 @@ def corpo(alloggi, schede, wa):
     regole = [("Ospiti dichiarati", "Prima della conferma chiediamo il nome di ogni ospite. All'arrivo vi accogliamo di persona e verifichiamo i documenti di tutti."),
               ("Solo chi è registrato", "Loft, Suite e Latteria ospitano al massimo 2 persone, la Dimora intera 4. Non sono ammessi altri ospiti, neanche per una visita o per la notte."),
               ("Quiete dalle 23", "Siamo in un palazzo storico del centro: la festa è in piazza, in casa si riposa. Niente feste negli alloggi."),
+              ("Niente fumo, niente animali", "In tutti gli alloggi è vietato fumare e non sono ammessi animali."),
               ("Caparra e cauzione", f"Caparra del {CAPARRA}% alla conferma e cauzione di {CAUZIONE} € prima dell'arrivo, con bonifico. La cauzione viene restituita dopo la partenza, se è tutto in ordine.")]
     lista = "".join(f"<li><b>{e(a)}</b>{e(b)}</li>" for a, b in regole)
     js = FORM_JS.replace("__DATI__", dati(alloggi)).replace("__WA__", wa)
