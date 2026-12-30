@@ -328,8 +328,8 @@ def pagina_carnevale():
     form_css = re.search(r'FORM_CSS = """(.*?)"""', src, flags=re.S).group(1)
     desc = "Dormire in centro per il Carnevale di Tempio Pausania 2027: case nel centro storico, solo prenotazione diretta su richiesta, minimo 3 notti."
     ld = {"@context": "https://schema.org", "@type": "WebPage", "name": "Carnevale tempiese 2027 — Dimora delle Storie", "url": f"{BASE}/carnevale", "description": desc}
-    s = pagina("carnevale", "Dormire al Carnevale di Tempio Pausania 2027", desc, "/img/foto/g-home-facciata.webp", ld, "/img/foto/g-home-facciata.webp",
-               "La facciata della Dimora delle Storie nel centro storico di Tempio Pausania", "Carrasciali Timpiesu · 4-9 febbraio 2027", "Carnevale a Tempio",
+    s = pagina("carnevale", "Dormire al Carnevale di Tempio Pausania 2027", desc, "/img/foto/carnevale-tempio.webp", ld, "/img/foto/carnevale-tempio.webp",
+               "Coriandoli e un carro di cartapesta alla sfilata del Carnevale di Tempio Pausania", "Carrasciali Timpiesu · 4-9 febbraio 2027", "Carnevale a Tempio",
                carnevale.corpo(ALLOGGI, SCHEDE, WA), form_css + carnevale.CSS, hero_h="min(460px,58vh)")
     wr("carnevale.html", comune(s))
 

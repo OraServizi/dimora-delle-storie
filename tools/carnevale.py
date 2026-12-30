@@ -17,6 +17,9 @@ CAPARRA, CAUZIONE = 50, 200
 SERIF = "font-family:'Bodoni Moda',Georgia,serif"
 
 CSS = """
+.heroimg{object-position:72% 50%}
+.carn .credito,.credito{margin:0;padding:10px clamp(20px,4.5vw,64px) 0;font-size:11px;line-height:1.6;color:rgba(239,232,220,.55)}
+.credito a{color:inherit}
 .carn{padding:clamp(56px,7vw,96px) clamp(20px,4.5vw,64px) 0}
 .carn .apri{max-width:820px;margin:0 0 clamp(40px,5vw,64px)}
 .carn .apri .q{margin:0 0 22px;font-family:'Bodoni Moda',Georgia,serif;font-style:italic;font-size:clamp(18px,1.9vw,25px);line-height:1.5;color:#E2B76A;text-transform:uppercase;letter-spacing:.07em}
@@ -96,7 +99,8 @@ def corpo(alloggi, schede, wa):
               ("Caparra e cauzione", f"Caparra del {CAPARRA}% alla conferma e cauzione di {CAUZIONE} € prima dell'arrivo, con bonifico. La cauzione viene restituita dopo la partenza, se è tutto in ordine.")]
     lista = "".join(f"<li><b>{e(a)}</b>{e(b)}</li>" for a, b in regole)
     js = FORM_JS.replace("__DATI__", dati(alloggi)).replace("__WA__", wa)
-    return f"""  <main class="carn">
+    return f"""  <p class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Carnevale_a_Tempio_Pausania_(3300916955).jpg">Stefano Bussolon</a>, <a href="https://creativecommons.org/licenses/by/2.0/deed.it">CC BY 2.0</a>, ritagliata</p>
+  <main class="carn">
     <div class="apri">
       <p class="q reveal">«La festa è in piazza, la quiete è in casa.»</p>
       <p class="reveal">Dal giovedì al martedì grasso, dal 4 al 9 febbraio {ANNO}, Tempio Pausania vive il Carrasciali Timpiesu: i carri allegorici, le maschere e il processo a Re Giorgio. La Dimora è nel centro storico: si esce di casa a piedi e si rientra quando si vuole.</p>
