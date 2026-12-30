@@ -11,6 +11,8 @@ Le disponibilità di Duplex, Loft e Suite sono sincronizzate in Magellano."""
 import glob, html, json, os, re, sys
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(SITE, "tools"))
+import carnevale
 BASE = "https://www.dimoradellestorie.com"
 SERIF = "font-family:'Bodoni Moda',Georgia,serif"
 e = html.escape
@@ -115,7 +117,7 @@ def sezione_calendario(chiave, kicker="Disponibilità", titolo="Scegliete le vos
     testo = testo or (f"Il calendario mostra in tempo reale le notti libere del {nome}. Selezionate arrivo e partenza, "
                       "poi «Prenota»: la prenotazione si conclude sul portale sicuro della Dimora, senza commissioni.")
     return (f'<section class="cal-sec" id="calendario" data-res="{res}" data-grp="{grp}" data-max="{mx}">'
-            f'<div class="cal-head"><span class="k">{e(kicker)}</span><h2>{e(titolo)}</h2><p>{e(testo)}</p></div>{tabs}'
+            f'<div class="cal-head"><span class="k">{e(kicker)}</span><h2>{e(titolo)}</h2><p>{e(testo)}</p></div>{carnevale.avviso()}{tabs}'
             '<div class="cal-box"><div id="ml-cal" class="ml-cal"><p class="cal-wait">Caricamento del calendario…</p></div>'
             '<button type="button" id="cal-prenota" hidden></button></div>'
             f'<p class="cal-alt">Preferite parlarne con noi? <a href="{WA}">WhatsApp</a> · <a href="tel:{TEL.replace(" ", "")}">{TEL}</a></p>'
@@ -250,7 +252,7 @@ CERCA_CSS = """
 def cerca_js():
     dati = json.dumps({k: {"res": v[0], "grp": v[1], "max": v[2], "nome": v[3], "url": v[4], "foto": SCHEDE[k][0], "det": SCHEDE[k][1]}
                        for k, v in ALLOGGI.items()}, ensure_ascii=False)
-    return """<script>(()=>{const D=""" + dati + """,K='""" + APIKEY + """',API='https://adm.mainapps.com/api/booking/';
+    return """<script>(()=>{const D=""" + dati + """,CARN=""" + carnevale.dati(ALLOGGI) + """,K='""" + APIKEY + """',API='https://adm.mainapps.com/api/booking/';
 const f=document.getElementById('cerca'),out=document.getElementById('esiti'),msg=document.getElementById('cerca-msg');if(!f)return;
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const giorno=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
@@ -271,7 +273,7 @@ async function occupate(r,a,b){const da=giorno(a),ul=giorno(b);ul.setDate(ul.get
 async function minimo(r,a){try{const R=await (await fetch(API+'GetBookingRestriction?apikey='+K,{method:'POST',body:new URLSearchParams({FromDate:a,ToDate:a,ResourceID:r.res})})).json();
   const v=(R||[]).find(x=>x.StartDate.slice(0,10)<=a&&x.EndDate.slice(0,10)>=a);return v&&v.MinMinutes?Math.ceil(v.MinMinutes/1440):1}catch(e){return 1}}
 const scheda=(r,stato,ok,link,pr)=>'<article class="esito'+(ok?'':' off')+'"><img src="'+r.foto+'" alt="'+r.nome+'" loading="lazy"><div class="c"><span class="d">'+r.det+'</span><h3>'+r.nome+'</h3>'
-  +'<p class="s '+(ok?'ok':'no')+'">'+stato+'</p>'+(ok&&pr?'<p class="prezzo"><b>€ '+pr.totale.toLocaleString('it-IT')+'</b> totale, pulizia inclusa</p>':'')+(ok?'<a class="p" href="'+link+'">Prenota</a>':'')+'<a class="v" href="'+r.url+'">Scopri la dimora →</a></div></article>';
+  +'<p class="s '+(ok?'ok':'no')+'">'+stato+'</p>'+(ok&&pr&&pr.totale?'<p class="prezzo"><b>€ '+pr.totale.toLocaleString('it-IT')+'</b> totale, pulizia inclusa</p>':'')+(ok?'<a class="p" href="'+link+'">'+(pr&&pr.richiesta?'Richiedi':'Prenota')+'</a>':'')+'<a class="v" href="'+r.url+'">Scopri la dimora →</a></div></article>';
 f.addEventListener('submit',async ev=>{ev.preventDefault();const a=f.arrivo.value,b=f.partenza.value,px=+f.ospiti.value;
   if(!a||!b){msg.textContent='Indicate le date di arrivo e di partenza.';return}
   if(b<=a){msg.textContent='La partenza deve essere successiva all\\'arrivo.';return}
@@ -280,22 +282,30 @@ f.addEventListener('submit',async ev=>{ev.preventDefault();const a=f.arrivo.valu
   const N=notti(a,b);msg.textContent='Verifico le disponibilità…';out.innerHTML='';
   history.replaceState(null,'','?arrivo='+a+'&partenza='+b+'&ospiti='+px);
   const P=fetch('/api/preventivo?arrivo='+a+'&partenza='+b+'&ospiti='+px).then(r=>r.ok?r.json():{}).then(j=>j.prezzi||{}).catch(()=>({}));
-  try{const R=await Promise.all(Object.values(D).map(async r=>{
+  const car=oggi<CARN.al?N.filter(n=>n>=CARN.dal&&n<CARN.al):[],tutte=car.length==N.length;
+  try{const R=await Promise.all(Object.entries(D).map(async([k,r])=>{
       if(px>r.max)return{r,ok:false,o:3,stato:'Fino a '+r.max+' ospiti'};
       const[S,mn]=await Promise.all([occupate(r,a,b),minimo(r,a)]);
+      if(car.length){if(CARN.esaurite.includes(k))return{r,ok:false,o:2,stato:'Esaurita per Carnevale'};
+        if(N.some(n=>!car.includes(n)&&S.has(n)))return{r,ok:false,o:2,stato:'Non disponibile in queste date'};
+        if(N.length<CARN.min)return{r,ok:false,o:1,stato:'Carnevale · minimo '+CARN.min+' notti'};
+        const c=CARN.prezzi[k];return{r,ok:true,o:0,car:true,stato:'Carnevale · su richiesta',pr:tutte?{totale:c[0]*N.length+c[1],richiesta:1}:{richiesta:1},
+          link:tutte?'/carnevale?dimora='+k+'&arrivo='+a+'&partenza='+b+'&ospiti='+px+'#richiesta':'""" + WA + """?text='+encodeURIComponent('Buongiorno, vorrei chiedere la disponibilità: '+r.nome+', dal '+it(a)+' al '+it(b)+', '+px+(px==1?' ospite.':' ospiti.')).replace(/'/g,'%27')}}
       if(N.some(n=>S.has(n)))return{r,ok:false,o:2,stato:'Non disponibile in queste date'};
       if(N.length<mn)return{r,ok:false,o:1,stato:'Soggiorno minimo '+mn+' notti'};
       return{r,ok:true,o:0,stato:'Disponibile · '+N.length+(N.length==1?' notte':' notti'),
         link:'https://bol.mainapps.com/step2/'+r.res+'/'+a.replace(/-/g,'')+'-'+b.replace(/-/g,'')+'/'+px+'/nc/?apikey='+K+'&lang=it'}}));
     R.sort((x,y)=>x.o-y.o);const liberi=R.filter(x=>x.ok).length;
     msg.textContent=(liberi?(liberi==1?'Una dimora libera':liberi+' dimore libere'):'Nessuna dimora libera')+' dal '+it(a)+' al '+it(b)+' per '+px+(px==1?' ospite':' ospiti')+'.'+(liberi?'':(R.some(x=>x.o==1)&&!R.some(x=>x.o==2)?' In questo periodo il soggiorno minimo è di '+Math.max(...R.filter(x=>x.o==1).map(x=>+x.stato.match(/\\d+/)[0]))+' notti.':' Provate altre date o scriveteci: troveremo una soluzione.'));
-    const PR=await P;out.innerHTML=R.map(x=>scheda(x.r,x.stato,x.ok,x.link,PR[x.r.res])).join('')}
+    if(car.length)msg.textContent=liberi?'A Carnevale la Dimora si prenota solo su richiesta: scegliete una dimora e vi rispondiamo di persona.':N.length<CARN.min?'A Carnevale il soggiorno minimo è di '+CARN.min+' notti.':'Nessuna dimora libera in queste date.';
+    const PR=await P;out.innerHTML=R.map(x=>scheda(x.r,x.stato,x.ok,x.link,x.car?x.pr:PR[x.r.res])).join('')}
   catch(e){msg.innerHTML='Non riusciamo a verificare le disponibilità in questo momento. Scriveteci su <a href=\""""+WA+"""\" style="color:#E2B76A">WhatsApp</a>.'}});
 const q=new URLSearchParams(location.search);if(q.get('arrivo')){f.arrivo.value=q.get('arrivo');f.partenza.value=q.get('partenza')||'';if(q.get('ospiti'))f.ospiti.value=q.get('ospiti');f.requestSubmit()}})();</script>"""
 
 def prenota():
     body = f"""  <main class="cerca">
     <div class="cal-head"><span class="k">Prenotazione diretta</span><h2>Quando arrivate?</h2><p>Indicate le date e il numero di ospiti: vi mostriamo subito quali dimore sono libere. Prenotando qui, direttamente con noi, non pagate commissioni.</p></div>
+    {carnevale.avviso()}
     <form class="cerca-form" id="cerca" novalidate>
       <label>Arrivo<input type="date" name="arrivo" required></label>
       <label>Partenza<input type="date" name="partenza" required></label>
@@ -312,6 +322,16 @@ def prenota():
     s = pagina("prenota", "Prenota — Dimora delle Storie, Tempio Pausania", desc, "/img/loft.jpg", ld, "/img/loft.jpg",
                "Loft dell'Antiquario, Dimora delle Storie", "Prenotazione diretta · senza commissioni", "Prenota il tuo soggiorno", body, CERCA_CSS, hero_h="min(360px,46vh)")
     wr("prenota.html", comune(s, attivo=True))
+
+def pagina_carnevale():
+    src = rd("tools/dimore.py")   # stesso stile dei moduli di «Scrivi la tua storia»
+    form_css = re.search(r'FORM_CSS = """(.*?)"""', src, flags=re.S).group(1)
+    desc = "Dormire in centro per il Carnevale di Tempio Pausania 2027: case nel centro storico, solo prenotazione diretta su richiesta, minimo 3 notti."
+    ld = {"@context": "https://schema.org", "@type": "WebPage", "name": "Carnevale tempiese 2027 — Dimora delle Storie", "url": f"{BASE}/carnevale", "description": desc}
+    s = pagina("carnevale", "Dormire al Carnevale di Tempio Pausania 2027", desc, "/img/foto/g-home-facciata.webp", ld, "/img/foto/g-home-facciata.webp",
+               "La facciata della Dimora delle Storie nel centro storico di Tempio Pausania", "Carrasciali Timpiesu · 4-9 febbraio 2027", "Carnevale a Tempio",
+               carnevale.corpo(ALLOGGI, SCHEDE, WA), form_css + carnevale.CSS, hero_h="min(460px,58vh)")
+    wr("carnevale.html", comune(s))
 
 # ------------------------------------------------------------------ home: collegamenti rimasti vuoti
 LAB = "display:flex;flex-direction:column;gap:6px;padding:18px 24px;border-right:1px solid rgba(239,232,220,.18);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:rgba(239,232,220,.78)"
@@ -393,9 +413,9 @@ def esterni(p, k):
 
 if __name__ == "__main__":
     for p, k in PAGINE_ALLOGGIO.items(): alloggio(p, k)
-    la_dimora_intera(); prenota(); home(); sitemap()
+    la_dimora_intera(); prenota(); pagina_carnevale(); home(); sitemap()
     for p, k in PAGINE_ESTERNI.items(): esterni(p, k)
-    fatte = set(PAGINE_ALLOGGIO) | {"index.html", "la-dimora-intera.html", "prenota.html"}
+    fatte = set(PAGINE_ALLOGGIO) | {"index.html", "la-dimora-intera.html", "prenota.html", "carnevale.html"}
     for p in [os.path.basename(x) for x in glob.glob(f"{SITE}/*.html")] + [os.path.relpath(x, SITE) for x in glob.glob(f"{SITE}/storie/*.html")]:
         if p not in fatte: wr(p, comune(rd(p)))
     import subprocess; subprocess.run([sys.executable, "-B", f"{SITE}/tools/seo.py"], check=True, stdout=subprocess.DEVNULL)  # ultimo passaggio SEO

@@ -284,6 +284,7 @@ input::placeholder{text-transform:uppercase}
   </section>
   <main class="cerca">
     <div class="cal-head"><span class="k">Prenotazione diretta</span><h2>Quando arrivate?</h2><p>Indicate le date e il numero di ospiti: vi mostriamo subito quali dimore sono libere. Prenotando qui, direttamente con noi, non pagate commissioni.</p></div>
+    <!--carn--><style>.carn-avviso{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;margin:0 0 28px;padding:18px 24px;border:1px solid rgba(226,183,106,.45);background:rgba(212,166,90,.08);font-size:14px;line-height:1.7;color:#EFE8DC}.carn-avviso a{color:#E2B76A;font-size:12px;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}</style><div class="carn-avviso" data-fino="2027-02-10"><span>Carnevale tempiese, 4-10 febbraio 2027: si prenota solo su richiesta, minimo 3 notti.</span><a href="/carnevale">Prezzi e richiesta →</a></div><script>document.querySelectorAll('.carn-avviso').forEach(x=>{if(new Date()>=new Date(x.dataset.fino+'T00:00'))x.remove()})</script><!--/carn-->
     <form class="cerca-form" id="cerca" novalidate>
       <label>Arrivo<input type="date" name="arrivo" required></label>
       <label>Partenza<input type="date" name="partenza" required></label>
@@ -294,7 +295,7 @@ input::placeholder{text-transform:uppercase}
     <div class="esiti" id="esiti"></div>
     <p class="cal-alt">Preferite parlarne con noi? <a href="https://wa.me/393791656864">WhatsApp</a> · <a href="tel:+393791656864">+39 379 165 6864</a></p>
   </main>
-<script>(()=>{const D={"loft": {"res": 47201, "grp": 16915, "max": 2, "nome": "Loft dell'Antiquario", "url": "/loft-dell-antiquario", "foto": "/img/loft.jpg", "det": "Ultimo piano · 45 mq · 2 ospiti"}, "suite": {"res": 47540, "grp": 16915, "max": 2, "nome": "Suite del Viaggiatore", "url": "/suite-del-viaggiatore", "foto": "/img/suite.jpg", "det": "Primo piano · 25 mq · 2 ospiti"}, "latteria": {"res": 50407, "grp": 18791, "max": 2, "nome": "Antica Latteria 1930", "url": "/antica-latteria-1930", "foto": "/img/latteria.jpg", "det": "Due livelli · 38 mq · 2 ospiti"}, "intera": {"res": 48070, "grp": 16915, "max": 4, "nome": "La Dimora intera", "url": "/la-dimora-intera", "foto": "/img/foto/est-02.webp", "det": "Loft + Suite · 70 mq · fino a 4 ospiti"}},K='YVQw8J6NyW',API='https://adm.mainapps.com/api/booking/';
+<script>(()=>{const D={"loft": {"res": 47201, "grp": 16915, "max": 2, "nome": "Loft dell'Antiquario", "url": "/loft-dell-antiquario", "foto": "/img/loft.jpg", "det": "Ultimo piano · 45 mq · 2 ospiti"}, "suite": {"res": 47540, "grp": 16915, "max": 2, "nome": "Suite del Viaggiatore", "url": "/suite-del-viaggiatore", "foto": "/img/suite.jpg", "det": "Primo piano · 25 mq · 2 ospiti"}, "latteria": {"res": 50407, "grp": 18791, "max": 2, "nome": "Antica Latteria 1930", "url": "/antica-latteria-1930", "foto": "/img/latteria.jpg", "det": "Due livelli · 38 mq · 2 ospiti"}, "intera": {"res": 48070, "grp": 16915, "max": 4, "nome": "La Dimora intera", "url": "/la-dimora-intera", "foto": "/img/foto/est-02.webp", "det": "Loft + Suite · 70 mq · fino a 4 ospiti"}},CARN={"dal": "2027-02-04", "al": "2027-02-10", "min": 3, "esaurite": [], "prezzi": {"loft": [150, 35], "suite": [120, 35], "latteria": [150, 35], "intera": [255, 50]}, "max": {"loft": 2, "suite": 2, "latteria": 2, "intera": 4}, "nomi": {"loft": "Loft dell'Antiquario", "suite": "Suite del Viaggiatore", "latteria": "Antica Latteria 1930", "intera": "La Dimora intera"}},K='YVQw8J6NyW',API='https://adm.mainapps.com/api/booking/';
 const f=document.getElementById('cerca'),out=document.getElementById('esiti'),msg=document.getElementById('cerca-msg');if(!f)return;
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const giorno=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
@@ -315,7 +316,7 @@ async function occupate(r,a,b){const da=giorno(a),ul=giorno(b);ul.setDate(ul.get
 async function minimo(r,a){try{const R=await (await fetch(API+'GetBookingRestriction?apikey='+K,{method:'POST',body:new URLSearchParams({FromDate:a,ToDate:a,ResourceID:r.res})})).json();
   const v=(R||[]).find(x=>x.StartDate.slice(0,10)<=a&&x.EndDate.slice(0,10)>=a);return v&&v.MinMinutes?Math.ceil(v.MinMinutes/1440):1}catch(e){return 1}}
 const scheda=(r,stato,ok,link,pr)=>'<article class="esito'+(ok?'':' off')+'"><img src="'+r.foto+'" alt="'+r.nome+'" loading="lazy"><div class="c"><span class="d">'+r.det+'</span><h3>'+r.nome+'</h3>'
-  +'<p class="s '+(ok?'ok':'no')+'">'+stato+'</p>'+(ok&&pr?'<p class="prezzo"><b>€ '+pr.totale.toLocaleString('it-IT')+'</b> totale, pulizia inclusa</p>':'')+(ok?'<a class="p" href="'+link+'">Prenota</a>':'')+'<a class="v" href="'+r.url+'">Scopri la dimora →</a></div></article>';
+  +'<p class="s '+(ok?'ok':'no')+'">'+stato+'</p>'+(ok&&pr&&pr.totale?'<p class="prezzo"><b>€ '+pr.totale.toLocaleString('it-IT')+'</b> totale, pulizia inclusa</p>':'')+(ok?'<a class="p" href="'+link+'">'+(pr&&pr.richiesta?'Richiedi':'Prenota')+'</a>':'')+'<a class="v" href="'+r.url+'">Scopri la dimora →</a></div></article>';
 f.addEventListener('submit',async ev=>{ev.preventDefault();const a=f.arrivo.value,b=f.partenza.value,px=+f.ospiti.value;
   if(!a||!b){msg.textContent='Indicate le date di arrivo e di partenza.';return}
   if(b<=a){msg.textContent='La partenza deve essere successiva all\'arrivo.';return}
@@ -324,16 +325,23 @@ f.addEventListener('submit',async ev=>{ev.preventDefault();const a=f.arrivo.valu
   const N=notti(a,b);msg.textContent='Verifico le disponibilità…';out.innerHTML='';
   history.replaceState(null,'','?arrivo='+a+'&partenza='+b+'&ospiti='+px);
   const P=fetch('/api/preventivo?arrivo='+a+'&partenza='+b+'&ospiti='+px).then(r=>r.ok?r.json():{}).then(j=>j.prezzi||{}).catch(()=>({}));
-  try{const R=await Promise.all(Object.values(D).map(async r=>{
+  const car=oggi<CARN.al?N.filter(n=>n>=CARN.dal&&n<CARN.al):[],tutte=car.length==N.length;
+  try{const R=await Promise.all(Object.entries(D).map(async([k,r])=>{
       if(px>r.max)return{r,ok:false,o:3,stato:'Fino a '+r.max+' ospiti'};
       const[S,mn]=await Promise.all([occupate(r,a,b),minimo(r,a)]);
+      if(car.length){if(CARN.esaurite.includes(k))return{r,ok:false,o:2,stato:'Esaurita per Carnevale'};
+        if(N.some(n=>!car.includes(n)&&S.has(n)))return{r,ok:false,o:2,stato:'Non disponibile in queste date'};
+        if(N.length<CARN.min)return{r,ok:false,o:1,stato:'Carnevale · minimo '+CARN.min+' notti'};
+        const c=CARN.prezzi[k];return{r,ok:true,o:0,car:true,stato:'Carnevale · su richiesta',pr:tutte?{totale:c[0]*N.length+c[1],richiesta:1}:{richiesta:1},
+          link:tutte?'/carnevale?dimora='+k+'&arrivo='+a+'&partenza='+b+'&ospiti='+px+'#richiesta':'https://wa.me/393791656864?text='+encodeURIComponent('Buongiorno, vorrei chiedere la disponibilità: '+r.nome+', dal '+it(a)+' al '+it(b)+', '+px+(px==1?' ospite.':' ospiti.')).replace(/'/g,'%27')}}
       if(N.some(n=>S.has(n)))return{r,ok:false,o:2,stato:'Non disponibile in queste date'};
       if(N.length<mn)return{r,ok:false,o:1,stato:'Soggiorno minimo '+mn+' notti'};
       return{r,ok:true,o:0,stato:'Disponibile · '+N.length+(N.length==1?' notte':' notti'),
         link:'https://bol.mainapps.com/step2/'+r.res+'/'+a.replace(/-/g,'')+'-'+b.replace(/-/g,'')+'/'+px+'/nc/?apikey='+K+'&lang=it'}}));
     R.sort((x,y)=>x.o-y.o);const liberi=R.filter(x=>x.ok).length;
     msg.textContent=(liberi?(liberi==1?'Una dimora libera':liberi+' dimore libere'):'Nessuna dimora libera')+' dal '+it(a)+' al '+it(b)+' per '+px+(px==1?' ospite':' ospiti')+'.'+(liberi?'':(R.some(x=>x.o==1)&&!R.some(x=>x.o==2)?' In questo periodo il soggiorno minimo è di '+Math.max(...R.filter(x=>x.o==1).map(x=>+x.stato.match(/\d+/)[0]))+' notti.':' Provate altre date o scriveteci: troveremo una soluzione.'));
-    const PR=await P;out.innerHTML=R.map(x=>scheda(x.r,x.stato,x.ok,x.link,PR[x.r.res])).join('')}
+    if(car.length)msg.textContent=liberi?'A Carnevale la Dimora si prenota solo su richiesta: scegliete una dimora e vi rispondiamo di persona.':N.length<CARN.min?'A Carnevale il soggiorno minimo è di '+CARN.min+' notti.':'Nessuna dimora libera in queste date.';
+    const PR=await P;out.innerHTML=R.map(x=>scheda(x.r,x.stato,x.ok,x.link,x.car?x.pr:PR[x.r.res])).join('')}
   catch(e){msg.innerHTML='Non riusciamo a verificare le disponibilità in questo momento. Scriveteci su <a href="https://wa.me/393791656864" style="color:#E2B76A">WhatsApp</a>.'}});
 const q=new URLSearchParams(location.search);if(q.get('arrivo')){f.arrivo.value=q.get('arrivo');f.partenza.value=q.get('partenza')||'';if(q.get('ospiti'))f.ospiti.value=q.get('ospiti');f.requestSubmit()}})();</script>
 <!--est--><section class="esterni"><div class="t reveal"><span>Gli esterni</span><h2>Due palazzetti, uno di fronte all&#x27;altro</h2><p>La Dimora e l&#x27;Antica Latteria si guardano attraverso un vicolo di granito del centro storico: facciate bianche, portoni azzurri, balconi in ferro battuto.</p><a href="/la-dimora">Scoprite la casa →</a></div><div class="f"><figure class="reveal"><img src="/img/foto/g-home-facciata.webp" alt="La facciata della Dimora — Dimora delle Storie, Tempio Pausania" loading="lazy" decoding="async"><figcaption>La facciata della Dimora</figcaption></figure><figure class="reveal"><img src="/img/foto/g-est-02.webp" alt="Il vicolo — Dimora delle Storie, Tempio Pausania" loading="lazy" decoding="async"><figcaption>Il vicolo</figcaption></figure><figure class="reveal"><img src="/img/foto/g-latf-01.webp" alt="La palazzina della Latteria, di fronte — Dimora delle Storie, Tempio Pausania" loading="lazy" decoding="async"><figcaption>La palazzina della Latteria, di fronte</figcaption></figure></div></section>

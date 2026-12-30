@@ -35,6 +35,8 @@ META = {
                    "Un palazzetto del 1930 in Piazza Eleonora d'Arborea, nel centro storico di Tempio Pausania, con sala da tè, pianoforte e libreria."),
     "prenota.html": ("Prenota — Dimora delle Storie, Tempio Pausania",
                    "Prenota direttamente alla Dimora delle Storie a Tempio Pausania: scegli le date e vedi subito quali dimore sono libere."),
+    "carnevale.html": ("Dormire al Carnevale di Tempio Pausania 2027",
+                   "Dormire in centro per il Carnevale di Tempio Pausania 2027: case nel centro storico, prenotazione diretta su richiesta, minimo 3 notti."),
     "scrivi-la-tua-storia.html": ("Scrivi la tua storia | Dimora delle Storie",
                    "Avete soggiornato alla Dimora delle Storie a Tempio Pausania? Scrivete la vostra storia: le più belle entrano nel Libro delle Storie."),
     "storie.html": ("Il Libro delle Storie — Tempio Pausania e Gallura",
