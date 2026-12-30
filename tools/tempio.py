@@ -153,6 +153,7 @@ def page():
     <h2>Nei dintorni: nuraghi, Limbara e mare</h2>
     <p class="lead">Tra montagna e mare: una base tranquilla per scoprire tutta la Gallura.</p>
     <div class="t-grid">{dint}</div>
+    <p style="margin:36px 0 0"><a href="/cinque-giorni-in-gallura">Cinque giorni in Gallura: l'itinerario →</a></p>
   </section></div>
   <section class="t-sec">
     <h2>Un giorno a piedi nel centro</h2>

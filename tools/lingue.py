@@ -13,10 +13,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://www.dimoradellestorie.com"
-PAGINE = ["index", "loft-dell-antiquario", "suite-del-viaggiatore", "antica-latteria-1930", "la-dimora-intera", "la-dimora", "tempio-pausania", "prenota"]
+PAGINE = ["index", "loft-dell-antiquario", "suite-del-viaggiatore", "antica-latteria-1930", "la-dimora-intera", "la-dimora", "tempio-pausania", "cinque-giorni-in-gallura", "prenota"]
 # indirizzi tradotti: Dimora intera, la casa, prenota (gli altri sono uguali in tutte le lingue)
-SLUG = {"en": ("whole-house", "the-house", "book"), "de": ("ganzes-haus", "das-haus", "buchen"),
-        "fr": ("maison-entiere", "la-maison", "reserver"), "es": ("casa-entera", "la-casa", "reservar")}
+SLUG = {"en": ("whole-house", "the-house", "book", "five-days-in-gallura"), "de": ("ganzes-haus", "das-haus", "buchen", "fuenf-tage-gallura"),
+        "fr": ("maison-entiere", "la-maison", "reserver", "cinq-jours-en-gallura"), "es": ("casa-entera", "la-casa", "reservar", "cinco-dias-en-gallura")}
 NOMI = {"it": "Italiano", "en": "English", "de": "Deutsch", "fr": "Français", "es": "Español"}
 SCEGLI = {"it": "Lingua", "en": "Language", "de": "Sprache", "fr": "Langue", "es": "Idioma"}
 LOCALE = {"en": "en_GB", "de": "de_DE", "fr": "fr_FR", "es": "es_ES"}
@@ -25,7 +25,7 @@ CARNEVALE = {"en": "Hello, I would like to ask about staying at Dimora delle Sto
              "fr": "Bonjour, je souhaite séjourner à la Dimora delle Storie pendant le carnaval de Tempio.",
              "es": "Hola, quisiera información para alojarme en la Dimora delle Storie durante el Carnaval de Tempio."}
 def indirizzi(c):
-    d = dict(zip(("la-dimora-intera", "la-dimora", "prenota"), SLUG[c]))
+    d = dict(zip(("la-dimora-intera", "la-dimora", "prenota", "cinque-giorni-in-gallura"), SLUG[c]))
     return {p: f"/{c}" + ("" if p == "index" else "/" + d.get(p, p)) for p in PAGINE}
 URL = {"it": {p: "/" if p == "index" else "/" + p for p in PAGINE}, **{c: indirizzi(c) for c in SLUG}}
 IT = URL["it"]
@@ -164,10 +164,11 @@ def sitemap():
 
 def main():
     global L, T, META, JS
+    import testi_itinerario as itin
     solo_italiane()
     italiane = {p: italiana(p) for p in PAGINE}
     for L in SLUG:
-        m = importlib.import_module("testi_" + L); T, META, JS = m.T, m.META, m.JS
+        m = importlib.import_module("testi_" + L); T, META, JS = {**m.T, **itin.testi(L)}, {**m.META, "cinque-giorni-in-gallura": itin.META[L]}, m.JS
         for t, d in META.values(): assert len(t) <= 62 and len(d) <= 160, (len(t), len(d), t)
         for p in PAGINE: tradotta(p, italiane[p])
         if mancanti:
