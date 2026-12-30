@@ -1,8 +1,8 @@
-"""Testi inglesi del sito: italiano = inglese, una riga per testo. Usato da inglese.py.
-Se in una pagina italiana compare un testo nuovo, inglese.py si ferma e lo elenca: va aggiunto qui."""
+"""Testi inglesi del sito: italiano = inglese, una riga per testo. Usato da lingue.py.
+Se in una pagina italiana compare un testo nuovo, lingue.py si ferma e lo elenca: va aggiunto qui."""
 
 # Testi uguali nelle due lingue (nomi propri, contatti, marchi)
-UGUALI = """Dimora|delle Storie|Home|Tempio|Tempio Pausania|Pausania|Loft dell'Antiquario|Suite del Viaggiatore|Antica Latteria 1930|Limbara|Monte Limbara|Monte Pulchiana|Piazza Faber|La Dimora|WhatsApp|Wi-Fi|Smart TV|Il Libro|Dimora delle Storie|Piazza Eleonora d'Arborea 6|07029 Tempio Pausania (SS)|info@dimoradellestorie.com|Instagram · @dimoradellestorie|CIN IT090070C2000S8992|Tempio Pausania · Gallura|Carrasciali Timpiesu|01|02|03|1930|Loft dell'Antiquario →|Suite del Viaggiatore →|Sardegna Turismo|Italia.it|Wikivoyage|Sardegna Cultura|website|summary_large_image|Dimora delle Storie, Tempio Pausania|Loft dell'Antiquario, Dimora delle Storie|Loft dell'Antiquario, Dimora delle Storie, Tempio Pausania|Suite del Viaggiatore, Dimora delle Storie, Tempio Pausania|Antica Latteria 1930, Dimora delle Storie, Tempio Pausania|jhGrYVoggbXWwPBEhrQ1hidz6IVTA56Iq5drewmk0Lc"""
+UGUALI = """Dimora|delle Storie|Home|Tempio|Tempio Pausania|Pausania|Loft dell'Antiquario|Suite del Viaggiatore|Antica Latteria 1930|Limbara|Monte Limbara|Monte Pulchiana|Piazza Faber|La Dimora|WhatsApp|Wi-Fi|Smart TV|Il Libro|Dimora delle Storie|Piazza Eleonora d'Arborea 6|07029 Tempio Pausania (SS)|info@dimoradellestorie.com|Instagram · @dimoradellestorie|CIN IT090070C2000S8992|Tempio Pausania · Gallura|Carrasciali Timpiesu|01|02|03|1930|Loft dell'Antiquario →|Suite del Viaggiatore →|Sardegna Turismo|Italia.it|Wikivoyage|Sardegna Cultura|website|summary_large_image|Dimora delle Storie, Tempio Pausania|Loft dell'Antiquario, Dimora delle Storie|Loft dell'Antiquario, Dimora delle Storie, Tempio Pausania|Suite del Viaggiatore, Dimora delle Storie, Tempio Pausania|Antica Latteria 1930, Dimora delle Storie, Tempio Pausania|jhGrYVoggbXWwPBEhrQ1hidz6IVTA56Iq5drewmk0Lc|Piazza Eleonora d'Arborea · 1930 · Tempio Pausania|Nuraghe Majori"""
 
 # Titoli e descrizioni per Google: pagina = (title, description)
 META = {

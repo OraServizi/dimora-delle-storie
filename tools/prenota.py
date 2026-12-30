@@ -96,7 +96,7 @@ const carica=()=>pronto||(pronto=load('https://bookingcalendar.mainapps.com/css/
 const avvia=()=>{const d=sec.dataset,now=new Date(),n=innerWidth<760?1:2;
   const b=document.getElementById('cal-prenota'),nb=b.cloneNode(true);b.replaceWith(nb);
   box.innerHTML='';sel&&(sel.textContent='Selezionate arrivo e partenza');
-  $jma('#ml-cal').mlCalendar({apikey:'"""+APIKEY+"""',language:document.documentElement.lang==='en'?'en':'it',
+  $jma('#ml-cal').mlCalendar({apikey:'"""+APIKEY+"""',language:document.documentElement.lang||'it',
     resourceID:+d.res,realGroupID:+d.grp,year:now.getFullYear(),month:now.getMonth()+1,calNumber:n,cols:n,
     calWrapper:'ml-m',startDay:1,scrollMonths:1,minYear:now.getFullYear(),minMonth:now.getMonth()+1,
     dataStart:null,dataEnd:null,dateFormat:'dd/mm/yyyy',pax:Math.min(2,+d.max),minPax:1,maxPax:+d.max,
