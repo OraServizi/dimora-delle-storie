@@ -4,7 +4,7 @@ const nodemailer = require("nodemailer");
 
 const DAL = "2027-02-04", AL = "2027-02-10", MIN = 3;
 const DIMORE = { // nome, ospiti massimi, prezzo a notte, pulizia
-  loft: ["Loft dell'Antiquario", 2, 150, 35], suite: ["Suite del Viaggiatore", 2, 120, 35],
+  loft: ["Loft dell'Antiquario", 2, 150, 35], suite: ["Suite del Viaggiatore", 2, 135, 35],
   latteria: ["Antica Latteria 1930", 2, 150, 35], intera: ["La Dimora intera", 4, 255, 50],
 };
 const riga = (v, n) => String(v || "").replace(/\s+/g, " ").trim().slice(0, n);

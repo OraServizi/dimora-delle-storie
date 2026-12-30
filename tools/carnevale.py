@@ -10,7 +10,7 @@ e = html.escape
 ANNO = 2027
 DAL, AL = "2027-02-04", "2027-02-10"      # prima notte / giorno di partenza dell'ultima
 MIN_NOTTI = 3
-PREZZI = {"loft": (150, 35), "suite": (120, 35), "latteria": (150, 35), "intera": (255, 50)}  # (a notte, pulizia)
+PREZZI = {"loft": (150, 35), "suite": (135, 35), "latteria": (150, 35), "intera": (255, 50)}  # (a notte, pulizia)
 ESAURITE = []                              # es. ["loft"] quando il Loft è venduto
 CAPARRA, CAUZIONE = 50, 200
 
