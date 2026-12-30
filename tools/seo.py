@@ -5,7 +5,7 @@
 - og:url, og:site_name, twitter:card su ogni pagina
 - dati strutturati della home arricchiti (CIN, prenotazione, mappa)
 - sitemap.xml con tutte le pagine
-- toglie il pulsante IT / EN finché non c'è la traduzione
+- pagine inglesi in en/ (tools/inglese.py)
 
 Va lanciato dopo gli altri generatori: storie.py, tempio.py e prenota.py lo richiamano da soli.
 Uso: python3 tools/seo.py
@@ -171,6 +171,8 @@ def main():
         if len(t) > 62 or len(d) > 160:
             print(f"attenzione {p}: title {len(t)} / description {len(d)} caratteri")
     sitemap(tutte)
+    import inglese
+    inglese.main()
 
 if __name__ == "__main__":
     for t, d in META.values():

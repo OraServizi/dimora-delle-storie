@@ -13,6 +13,7 @@ import glob, html, json, os, re, sys
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(SITE, "tools"))
 import carnevale
+DEL = {"Suite del Viaggiatore": "della Suite del Viaggiatore", "Antica Latteria 1930": "dell'Antica Latteria 1930"}  # preposizione giusta
 BASE = "https://www.dimoradellestorie.com"
 SERIF = "font-family:'Bodoni Moda',Georgia,serif"
 e = html.escape
@@ -114,7 +115,7 @@ const io=new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting)){io.disco
 
 def sezione_calendario(chiave, kicker="Disponibilità", titolo="Scegliete le vostre date", testo=None, tabs=""):
     res, grp, mx, nome, _ = ALLOGGI[chiave]
-    testo = testo or (f"Il calendario mostra in tempo reale le notti libere del {nome}. Selezionate arrivo e partenza, "
+    testo = testo or (f"Il calendario mostra in tempo reale le notti libere {DEL.get(nome, 'del ' + nome)}. Selezionate arrivo e partenza, "
                       "poi «Prenota»: la prenotazione si conclude sul portale sicuro della Dimora, senza commissioni.")
     return (f'<section class="cal-sec" id="calendario" data-res="{res}" data-grp="{grp}" data-max="{mx}">'
             f'<div class="cal-head"><span class="k">{e(kicker)}</span><h2>{e(titolo)}</h2><p>{e(testo)}</p></div>{carnevale.avviso()}{tabs}'
