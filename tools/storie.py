@@ -400,6 +400,11 @@ ARTICLE_CSS = '''
 .art p{margin:0 0 18px}.art ul{margin:0 0 18px;padding-left:20px}.art li{margin:0 0 10px}
 .art a{color:#E2B76A;text-decoration-color:rgba(226,183,106,.4);text-underline-offset:3px}
 .art strong{color:#EFE8DC;font-weight:500}
+.art blockquote.versi{margin:28px 0 32px;padding:24px 28px;border-left:2px solid #D4A65A;background:rgba(9,12,32,.45)}
+.art blockquote.versi p{margin:0 0 14px;line-height:1.75;font-family:'Bodoni Moda',Georgia,serif;font-style:italic;font-variation-settings:'opsz' 11}
+.art blockquote.versi p:last-child{margin:0;color:rgba(239,232,220,.72)}
+.art blockquote.versi em{font-family:'Bodoni Moda',Georgia,serif;font-variation-settings:'opsz' 11;font-size:1.05em;color:#EFE8DC}
+.art .nota-trad{font-size:14px;font-style:italic;color:rgba(239,232,220,.55)}
 .fonti{margin-top:64px;padding-top:24px;border-top:1px solid rgba(239,232,220,.14);font-size:14px;line-height:1.7;color:rgba(239,232,220,.6)}
 .fonti h3{font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:500;margin:0 0 8px;color:rgba(239,232,220,.7)}
 .fonti a{color:rgba(239,232,220,.75)}
