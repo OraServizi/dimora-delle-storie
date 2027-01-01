@@ -271,7 +271,10 @@ async function occupate(r,a,b){const da=giorno(a),ul=giorno(b);ul.setDate(ul.get
   const doc=new DOMParser().parseFromString(h,'text/html'),S=new Set();
   doc.querySelectorAll('button.cal-day[data-date]').forEach(x=>{const c=x.classList;if(c.contains('cal-day-block-booking')&&(!c.contains('cal-day-block-booking-last')||c.contains('cal-day-block-booking-first')))S.add(x.dataset.date)});
   return S}
-async function minimo(r,a){try{const R=await (await fetch(API+'GetBookingRestriction?apikey='+K,{method:'POST',body:new URLSearchParams({FromDate:a,ToDate:a,ResourceID:r.res})})).json();
+const dopo=s=>{const d=giorno(s);d.setDate(d.getDate()+1);return iso(d)};/* per la data di oggi Magellano risponde solo se l'intervallo arriva a domani */
+/* preavviso di 2 giorni in Magellano: gli arrivi di oggi e domani sono solo una richiesta */
+const suRichiesta=a=>a<dopo(dopo(oggi));
+async function minimo(r,a){try{const R=await (await fetch(API+'GetBookingRestriction?apikey='+K,{method:'POST',body:new URLSearchParams({FromDate:a,ToDate:dopo(a),ResourceID:r.res})})).json();
   const v=(R||[]).find(x=>x.StartDate.slice(0,10)<=a&&x.EndDate.slice(0,10)>=a);return v&&v.MinMinutes?Math.ceil(v.MinMinutes/1440):1}catch(e){return 1}}
 const scheda=(r,stato,ok,link,pr)=>'<article class="esito'+(ok?'':' off')+'"><img src="'+r.foto+'" alt="'+r.nome+'" loading="lazy"><div class="c"><span class="d">'+r.det+'</span><h3>'+r.nome+'</h3>'
   +'<p class="s '+(ok?'ok':'no')+'">'+stato+'</p>'+(ok&&pr&&pr.totale?'<p class="prezzo"><b>€ '+pr.totale.toLocaleString('it-IT')+'</b> totale, pulizia inclusa</p>':'')+(ok?'<a class="p" href="'+link+'">'+(pr&&pr.richiesta?'Richiedi':'Prenota')+'</a>':'')+'<a class="v" href="'+r.url+'">Scopri la dimora →</a></div></article>';
@@ -294,12 +297,12 @@ f.addEventListener('submit',async ev=>{ev.preventDefault();const a=f.arrivo.valu
           link:tutte?'/carnevale?dimora='+k+'&arrivo='+a+'&partenza='+b+'&ospiti='+px+'#richiesta':'""" + WA + """?text='+encodeURIComponent('Buongiorno, vorrei chiedere la disponibilità: '+r.nome+', dal '+it(a)+' al '+it(b)+', '+px+(px==1?' ospite.':' ospiti.')).replace(/'/g,'%27')}}
       if(N.some(n=>S.has(n)))return{r,ok:false,o:2,stato:'Non disponibile in queste date'};
       if(N.length<mn)return{r,ok:false,o:1,stato:'Soggiorno minimo '+mn+' notti'};
-      return{r,ok:true,o:0,stato:'Disponibile · '+N.length+(N.length==1?' notte':' notti'),
+      return{r,ok:true,o:0,stato:suRichiesta(a)?'Su richiesta':'Disponibile · '+N.length+(N.length==1?' notte':' notti'),
         link:'https://bol.mainapps.com/step2/'+r.res+'/'+a.replace(/-/g,'')+'-'+b.replace(/-/g,'')+'/'+px+'/nc/?apikey='+K+'&lang=it'}}));
     R.sort((x,y)=>x.o-y.o);const liberi=R.filter(x=>x.ok).length;
     msg.textContent=(liberi?(liberi==1?'Una dimora libera':liberi+' dimore libere'):'Nessuna dimora libera')+' dal '+it(a)+' al '+it(b)+' per '+px+(px==1?' ospite':' ospiti')+'.'+(liberi?'':(R.some(x=>x.o==1)&&!R.some(x=>x.o==2)?' In questo periodo il soggiorno minimo è di '+Math.max(...R.filter(x=>x.o==1).map(x=>+x.stato.match(/\\d+/)[0]))+' notti.':' Provate altre date o scriveteci: troveremo una soluzione.'));
     if(car.length)msg.textContent=liberi?'A Carnevale la Dimora si prenota solo su richiesta: scegliete una dimora e vi rispondiamo di persona.':N.length<CARN.min?'A Carnevale il soggiorno minimo è di '+CARN.min+' notti.':'Nessuna dimora libera in queste date.';
-    const PR=await P;out.innerHTML=R.map(x=>scheda(x.r,x.stato,x.ok,x.link,x.car?x.pr:PR[x.r.res])).join('')}
+    const PR=await P;out.innerHTML=R.map(x=>scheda(x.r,x.stato,x.ok,x.link,x.car?x.pr:suRichiesta(a)?{...PR[x.r.res],richiesta:1}:PR[x.r.res])).join('')}
   catch(e){msg.innerHTML='Non riusciamo a verificare le disponibilità in questo momento. Scriveteci su <a href=\""""+WA+"""\" style="color:#E2B76A">WhatsApp</a>.'}});
 const q=new URLSearchParams(location.search);if(q.get('arrivo')){f.arrivo.value=q.get('arrivo');f.partenza.value=q.get('partenza')||'';if(q.get('ospiti'))f.ospiti.value=q.get('ospiti');f.requestSubmit()}})();</script>"""
 

@@ -414,6 +414,7 @@ JS = [
  ("'Non disponibile in queste date'", "'Not available on these dates'"),
  ("'Carnevale · minimo '+CARN.min+' notti'", "'Carnival · minimum '+CARN.min+' nights'"),
  ("'Carnevale · su richiesta'", "'Carnival · on request'"),
+ ("suRichiesta(a)?'Su richiesta'", "suRichiesta(a)?'On request'"),
  ("link:tutte?'/carnevale?dimora='+k+'&arrivo='+a+'&partenza='+b+'&ospiti='+px+'#richiesta':'https://wa.me/", "link:'https://wa.me/"),
  ("'Buongiorno, vorrei chiedere la disponibilità: '+r.nome+', dal '+it(a)+' al '+it(b)+', '+px+(px==1?' ospite.':' ospiti.')", "'Hello, I would like to ask about availability: '+r.nome+', from '+it(a)+' to '+it(b)+', '+px+(px==1?' guest.':' guests.')"),
  ("'Soggiorno minimo '+mn+' notti'", "'Minimum stay '+mn+' nights'"),

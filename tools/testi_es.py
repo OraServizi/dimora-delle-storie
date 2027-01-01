@@ -698,6 +698,7 @@ _JS = [
  "'No disponible en estas fechas'",
  "'Carnaval · mínimo '+CARN.min+' noches'",
  "'Carnaval · previa solicitud'",
+ "suRichiesta(a)?'Previa solicitud'",
  None,
  "'Hola, quisiera consultar la disponibilidad: '+r.nome+', del '+it(a)+' al '+it(b)+', '+px+(px==1?' huésped.':' huéspedes.')",
  "'Estancia mínima '+mn+' noches'",

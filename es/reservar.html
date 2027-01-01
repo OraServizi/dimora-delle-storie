@@ -314,7 +314,10 @@ async function occupate(r,a,b){const da=giorno(a),ul=giorno(b);ul.setDate(ul.get
   const doc=new DOMParser().parseFromString(h,'text/html'),S=new Set();
   doc.querySelectorAll('button.cal-day[data-date]').forEach(x=>{const c=x.classList;if(c.contains('cal-day-block-booking')&&(!c.contains('cal-day-block-booking-last')||c.contains('cal-day-block-booking-first')))S.add(x.dataset.date)});
   return S}
-async function minimo(r,a){try{const R=await (await fetch(API+'GetBookingRestriction?apikey='+K,{method:'POST',body:new URLSearchParams({FromDate:a,ToDate:a,ResourceID:r.res})})).json();
+const dopo=s=>{const d=giorno(s);d.setDate(d.getDate()+1);return iso(d)};/* per la data di oggi Magellano risponde solo se l'intervallo arriva a domani */
+/* preavviso di 2 giorni in Magellano: gli arrivi di oggi e domani sono solo una richiesta */
+const suRichiesta=a=>a<dopo(dopo(oggi));
+async function minimo(r,a){try{const R=await (await fetch(API+'GetBookingRestriction?apikey='+K,{method:'POST',body:new URLSearchParams({FromDate:a,ToDate:dopo(a),ResourceID:r.res})})).json();
   const v=(R||[]).find(x=>x.StartDate.slice(0,10)<=a&&x.EndDate.slice(0,10)>=a);return v&&v.MinMinutes?Math.ceil(v.MinMinutes/1440):1}catch(e){return 1}}
 const scheda=(r,stato,ok,link,pr)=>'<article class="esito'+(ok?'':' off')+'"><img src="'+r.foto+'" alt="'+r.nome+'" loading="lazy"><div class="c"><span class="d">'+r.det+'</span><h3>'+r.nome+'</h3>'
   +'<p class="s '+(ok?'ok':'no')+'">'+stato+'</p>'+(ok&&pr&&pr.totale?'<p class="prezzo"><b>€ '+pr.totale.toLocaleString('es-ES')+'</b> en total, limpieza incluida</p>':'')+(ok?'<a class="p" href="'+link+'">'+(pr&&pr.richiesta?'Solicitar':'Reservar')+'</a>':'')+'<a class="v" href="'+r.url+'">Descubrir el alojamiento →</a></div></article>';
@@ -337,12 +340,12 @@ f.addEventListener('submit',async ev=>{ev.preventDefault();const a=f.arrivo.valu
           link:'https://wa.me/393791656864?text='+encodeURIComponent('Hola, quisiera consultar la disponibilidad: '+r.nome+', del '+it(a)+' al '+it(b)+', '+px+(px==1?' huésped.':' huéspedes.')).replace(/'/g,'%27')}}
       if(N.some(n=>S.has(n)))return{r,ok:false,o:2,stato:'No disponible en estas fechas'};
       if(N.length<mn)return{r,ok:false,o:1,stato:'Estancia mínima '+mn+' noches'};
-      return{r,ok:true,o:0,stato:'Disponible · '+N.length+(N.length==1?' noche':' noches'),
+      return{r,ok:true,o:0,stato:suRichiesta(a)?'Previa solicitud':'Disponible · '+N.length+(N.length==1?' noche':' noches'),
         link:'https://bol.mainapps.com/step2/'+r.res+'/'+a.replace(/-/g,'')+'-'+b.replace(/-/g,'')+'/'+px+'/nc/?apikey='+K+'&lang=es'}}));
     R.sort((x,y)=>x.o-y.o);const liberi=R.filter(x=>x.ok).length;
     msg.textContent=(liberi?(liberi==1?'Un alojamiento libre':liberi+' alojamientos libres'):'Ningún alojamiento libre')+' del '+it(a)+' al '+it(b)+' para '+px+(px==1?' huésped':' huéspedes')+'.'+(liberi?'':(R.some(x=>x.o==1)&&!R.some(x=>x.o==2)?' En estas fechas la estancia mínima es de '+Math.max(...R.filter(x=>x.o==1).map(x=>+x.stato.match(/\d+/)[0]))+' noches.':' Pruebe otras fechas o escríbanos: encontraremos una solución.'));
     if(car.length)msg.textContent=liberi?'En Carnaval se reserva solo previa solicitud: elija un alojamiento y le responderemos personalmente.':N.length<CARN.min?'En Carnaval la estancia mínima es de '+CARN.min+' noches.':'Ningún alojamiento libre en estas fechas.';
-    const PR=await P;out.innerHTML=R.map(x=>scheda(x.r,x.stato,x.ok,x.link,x.car?x.pr:PR[x.r.res])).join('')}
+    const PR=await P;out.innerHTML=R.map(x=>scheda(x.r,x.stato,x.ok,x.link,x.car?x.pr:suRichiesta(a)?{...PR[x.r.res],richiesta:1}:PR[x.r.res])).join('')}
   catch(e){msg.innerHTML='No podemos comprobar la disponibilidad en este momento. Escríbanos por <a href="https://wa.me/393791656864" style="color:#E2B76A">WhatsApp</a>.'}});
 const q=new URLSearchParams(location.search);if(q.get('arrivo')){f.arrivo.value=q.get('arrivo');f.partenza.value=q.get('partenza')||'';if(q.get('ospiti'))f.ospiti.value=q.get('ospiti');f.requestSubmit()}})();</script>
 <!--est--><section class="esterni"><div class="t reveal"><span>Los exteriores</span><h2>Dos casitas, una frente a la otra</h2><p>La Dimora y la Antica Latteria se miran a través de un callejón de granito del casco antiguo: fachadas blancas, portones celestes, balcones de hierro forjado.</p><a href="/es/la-casa">Descubrir la casa →</a></div><div class="f"><figure class="reveal"><img src="/img/foto/g-home-facciata.webp" alt="La fachada de la Dimora, Dimora delle Storie, Tempio Pausania" loading="lazy" decoding="async"><figcaption>La fachada de la Dimora</figcaption></figure><figure class="reveal"><img src="/img/foto/g-est-02.webp" alt="El callejón, Dimora delle Storie, Tempio Pausania" loading="lazy" decoding="async"><figcaption>El callejón</figcaption></figure><figure class="reveal"><img src="/img/foto/g-latf-01.webp" alt="La casita de la Latteria, enfrente, Dimora delle Storie, Tempio Pausania" loading="lazy" decoding="async"><figcaption>La casita de la Latteria, enfrente</figcaption></figure></div></section>
