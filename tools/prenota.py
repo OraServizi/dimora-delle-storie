@@ -272,8 +272,8 @@ async function occupate(r,a,b){const da=giorno(a),ul=giorno(b);ul.setDate(ul.get
   doc.querySelectorAll('button.cal-day[data-date]').forEach(x=>{const c=x.classList;if(c.contains('cal-day-block-booking')&&(!c.contains('cal-day-block-booking-last')||c.contains('cal-day-block-booking-first')))S.add(x.dataset.date)});
   return S}
 const dopo=s=>{const d=giorno(s);d.setDate(d.getDate()+1);return iso(d)};/* per la data di oggi Magellano risponde solo se l'intervallo arriva a domani */
-/* preavviso di 2 giorni in Magellano: gli arrivi di oggi e domani sono solo una richiesta */
-const suRichiesta=a=>a<dopo(dopo(oggi));
+/* preavviso di 1 giorno in Magellano: l'arrivo di oggi è solo una richiesta */
+const suRichiesta=a=>a<dopo(oggi);
 async function minimo(r,a){try{const R=await (await fetch(API+'GetBookingRestriction?apikey='+K,{method:'POST',body:new URLSearchParams({FromDate:a,ToDate:dopo(a),ResourceID:r.res})})).json();
   const v=(R||[]).find(x=>x.StartDate.slice(0,10)<=a&&x.EndDate.slice(0,10)>=a);return v&&v.MinMinutes?Math.ceil(v.MinMinutes/1440):1}catch(e){return 1}}
 const scheda=(r,stato,ok,link,pr)=>'<article class="esito'+(ok?'':' off')+'"><img src="'+r.foto+'" alt="'+r.nome+'" loading="lazy"><div class="c"><span class="d">'+r.det+'</span><h3>'+r.nome+'</h3>'
