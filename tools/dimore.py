@@ -486,7 +486,7 @@ for slug in ["leggenda-dell-antiquario", "leggenda-del-viaggiatore", "leggenda-d
 wr("sitemap.xml", sm)
 import subprocess, glob
 for t in ["storie.py", "tempio.py", "legali.py"]:
-    subprocess.run([sys.executable, "-B", f"{SITE}/tools/{t}"], check=True, stdout=subprocess.DEVNULL)
+    subprocess.run([sys.executable, "-B", f"{SITE}/tools/{t}"], check=True, stdout=subprocess.DEVNULL, env={**os.environ, "SALTA_SEO": "1"})  # SEO e lingue solo alla fine, da prenota.py
 ATTIVO = {"index.html": "/", "loft-dell-antiquario.html": "/#dimore", "suite-del-viaggiatore.html": "/#dimore",
           "antica-latteria-1930.html": "/#dimore", "la-dimora.html": "/la-dimora", "storie.html": "/storie",
           "tempio-pausania.html": "/tempio-pausania", "scrivi-la-tua-storia.html": "/storie"}

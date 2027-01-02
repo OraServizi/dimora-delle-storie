@@ -98,38 +98,78 @@ ARTICOLI = [
         "slug": "dove-dormire-a-tempio-pausania",
         "cap": "tempio",
         "titolo": "Dove dormire a Tempio Pausania",
-        "sottotitolo": "Guida al centro storico della «Città di pietra»",
+        "sottotitolo": "Zone, tipi di alloggio e prezzi, consigliati da chi ci vive",
         "data": "2026-11-21",
-        "data_it": "21 novembre 2026",
-        "descrizione": "Dove dormire a Tempio Pausania: perché scegliere il centro storico in granito, cosa vedere a piedi, come arrivare da Olbia e le tre dimore della Dimora delle Storie.",
+        "aggiornato": "2027-01-02",
+        "data_it": "Aggiornato il 2 gennaio 2027",
+        "descrizione": "Dove dormire a Tempio Pausania: centro storico o campagna, B&B, hotel o appartamento, quanto si spende nelle varie stagioni, dove si parcheggia e quando prenotare.",
         "img": "/img/loft.jpg",
-        "estratto": "Tempio sorge su un altopiano di granito ai piedi del Limbara. Dormire nel centro storico vuol dire avere piazze, chiese e fonti a portata di passeggiata, e la Gallura intera a meno di un'ora.",
+        "estratto": "Centro storico o campagna? B&B, hotel o appartamento? Zone, prezzi indicativi, parcheggio e periodi da prenotare per tempo: la guida di chi a Tempio ci vive.",
         "corpo": """
-<p class="lead">Tempio Pausania sorge su un altopiano di granito a circa 566 metri di altitudine, con il Monte Limbara alle spalle. Conta circa 14 mila abitanti e un centro storico costruito in blocchi di pietra grigia, in gran parte settecenteschi: per questo la chiamano «Città di pietra». Il Touring Club Italiano le ha assegnato la Bandiera Arancione.</p>
+<p class="lead">Per una visita di due o tre giorni conviene dormire nel centro storico di Tempio Pausania: si gira tutto a piedi e l'auto serve solo per il Limbara e per il mare. Chi viaggia in famiglia sta più comodo in un appartamento con cucina; chi cerca silenzio e spazio può guardare agli stazzi e agli agriturismi della campagna.</p>
 
-<h2>Perché dormire nel centro storico</h2>
-<p>Il centro si gira a piedi, e la sera, quando le facciate di granito prendono la luce dei lampioni, è il momento più bello. In piazza San Pietro si affacciano la Cattedrale, nata all'inizio del Duecento e riconsacrata nel 1839 dopo l'ampliamento, l'Oratorio di Santa Croce, l'Oratorio del Rosario e l'elegante teatro del Carmine.</p>
-<p>Poco lontano c'è piazza Faber, dedicata a Fabrizio De André, con un'installazione progettata da Renzo Piano. Il viale Fonte Nuova porta, in una passeggiata tra gli alberi, fino alle fonti di Rinaggiu, note fin dall'epoca romana. Nei locali del centro si assaggia la suppa cuata, il piatto simbolo della cucina gallurese.</p>
-
-<h2>Una base per tutta la Gallura</h2>
-<p>Da Tempio il mare è in media a una cinquantina di chilometri: le spiagge del nord Sardegna si raggiungono in giornata. La montagna è a due passi: la cima di Punta Balistreri arriva a 1.359 metri e il sentiero «la sommità», lungo 12 chilometri, attraversa boschi e il giardino del Pavari. A febbraio la città si riempie per il Carrasciali Timpiesu, il Carnevale storico tempiese.</p>
-
-<h2>Come arrivare</h2>
+<h2>In quale zona dormire</h2>
 <ul>
-<li><strong>In aereo:</strong> l'aeroporto più vicino è Olbia Costa Smeralda, a circa 50 km, poco meno di un'ora in auto. L'aeroporto di Alghero è a circa 100 km.</li>
+<li><strong>Centro storico.</strong> È la zona più comoda per chi viene a visitare la città: <a href="/tempio-pausania">Cattedrale, piazza Gallura e Teatro del Carmine</a> sono a pochi minuti a piedi l'uno dall'altro, come i locali per la cena. Si dorme in palazzi di granito, in camere, B&amp;B e appartamenti.</li>
+<li><strong>Verso Fonte Nuova e Rinaggiu.</strong> La parte alta e alberata della città, vicina alle fonti. È più verde e tranquilla, e il centro resta raggiungibile con una passeggiata.</li>
+<li><strong>Campagna e stazzi.</strong> Attorno a Tempio ci sono agriturismi e antiche case rurali tra sughere e graniti. Sono belli d'estate, ma l'auto serve per ogni spostamento, anche la sera.</li>
+</ul>
+
+<h2>Hotel, B&amp;B o appartamento?</h2>
+<ul>
+<li><strong>B&amp;B e affittacamere:</strong> adatti a una o due notti in coppia. La colazione è quasi sempre compresa; la cucina, di solito, non c'è.</li>
+<li><strong>Hotel:</strong> utili se servono reception e ristorante. In città sono pochi e spesso fuori dal centro storico.</li>
+<li><strong>Appartamenti e case vacanze:</strong> la scelta migliore da due o tre notti in su. C'è più spazio e si entra e si esce con i propri orari.</li>
+</ul>
+
+<h2>Quanto costa dormire a Tempio Pausania</h2>
+<p>Ecco i prezzi indicativi per due persone, a notte, che abbiamo letto sui portali il 2 gennaio 2027 per alloggi del centro con voti da 9 in su:</p>
+<div class="tab"><table>
+<thead><tr><th>Periodo</th><th>Camera con colazione</th><th>Appartamento in centro</th></tr></thead>
+<tbody>
+<tr><td>Da metà febbraio ad aprile</td><td>circa 75-95 €</td><td>circa 80-110 €</td></tr>
+<tr><td>Maggio e giugno</td><td>circa 75-95 €</td><td>circa 95-110 €</td></tr>
+<tr><td>Luglio e agosto</td><td>circa 85-120 €</td><td>circa 100-140 €</td></tr>
+<tr><td>Settembre e ottobre</td><td>circa 75-90 €</td><td>circa 90-110 €</td></tr>
+<tr><td>Carnevale</td><td>circa 120-150 €</td><td>da 150 € in su</td></tr>
+</tbody></table></div>
+<p>Prima di confrontare due offerte guardate il totale: su alcuni annunci pulizie e biancheria si pagano a parte. Nelle nostre case sono già comprese nel prezzo.</p>
+
+<h2>Quando prenotare</h2>
+<ul>
+<li><strong>Carnevale, dal 4 al 9 febbraio 2027:</strong> è il periodo più richiesto dell'anno e il centro si riempie per primo. Qui trovate <a href="/storie/carnevale-di-tempio-pausania-2027">date e consigli sul Carnevale di Tempio</a>.</li>
+<li><strong>Agosto:</strong> le settimane intorno a Ferragosto sono le prime a finire.</li>
+<li><strong>Natale e ponti:</strong> gli alloggi del centro sono pochi, quindi meglio muoversi con qualche settimana di anticipo.</li>
+<li><strong>Primavera e autunno:</strong> si trova posto più facilmente e i prezzi sono più bassi. Sono anche le stagioni migliori per camminare sul Limbara.</li>
+</ul>
+
+<h2>Dormire a Tempio e andare al mare</h2>
+<p>D'estate molti scelgono Tempio come base: Badesi e Isola Rossa sono a circa 35-40 minuti, Santa Teresa a un'ora, e la sera si torna al fresco. Qui c'è la tabella con <a href="/storie/spiagge-vicino-a-tempio-pausania">le spiagge più vicine a Tempio Pausania</a>, distanze comprese.</p>
+
+<h2>Arrivare e parcheggiare</h2>
+<ul>
+<li><strong>In aereo:</strong> l'aeroporto più vicino è Olbia Costa Smeralda, a circa 50 km, poco meno di un'ora in auto. Alghero è a circa 100 km.</li>
 <li><strong>In nave:</strong> i porti di Olbia e Golfo Aranci sono a meno di un'ora di strada.</li>
-<li><strong>In autobus:</strong> la linea ARST 602 collega Olbia e Tempio in circa un'ora e venti; gli orari vanno verificati sul sito ARST prima di partire.</li>
+<li><strong>In autobus:</strong> la linea ARST 602 collega Olbia e Tempio in circa un'ora e venti. Verificate gli orari sul sito ARST prima di partire.</li>
+<li><strong>In auto:</strong> le vie del centro sono strette. Chiedete sempre a chi vi ospita dove lasciare la macchina: da noi ci sono parcheggi gratuiti nella piazza adiacente.</li>
 </ul>
 
-<h2>Dove dormire: la Dimora delle Storie</h2>
-<p>La Dimora delle Storie è una residenza del 1930 restaurata, in piazza Eleonora d'Arborea, nel cuore del centro storico. Ha tre dimore indipendenti, ognuna con il suo carattere:</p>
+<h2>Le nostre case nel centro storico</h2>
+<p>La Dimora delle Storie è un palazzetto di granito del 1930 in piazza Eleonora d'Arborea. Ha tre case indipendenti, ognuna per due persone e con il proprio bagno:</p>
 <ul>
-<li><a href="/loft-dell-antiquario"><strong>Loft dell'Antiquario</strong></a>: 45 mq all'ultimo piano, velluto blu e peonie dipinte, zona notte separabile e bagno di 9 mq.</li>
-<li><a href="/suite-del-viaggiatore"><strong>Suite del Viaggiatore</strong></a>: 25 mq al primo piano, sabbia e oro, con accesso alla sala da tè e all'angolo lettura.</li>
-<li><a href="/antica-latteria-1930"><strong>Antica Latteria 1930</strong></a>: nella palazzina di fronte, dove un tempo si vendeva il latte, con il granito a vista e una vasca d'epoca.</li>
+<li><a href="/loft-dell-antiquario"><strong>Loft dell'Antiquario</strong></a>: 45 mq all'ultimo piano, velluto blu e peonie dipinte, con la zona notte separabile.</li>
+<li><a href="/suite-del-viaggiatore"><strong>Suite del Viaggiatore</strong></a>: 25 mq al primo piano, sabbia e oro, con accesso alla sala da tè.</li>
+<li><a href="/antica-latteria-1930"><strong>Antica Latteria 1930</strong></a>: 38 mq su due livelli nella palazzina di fronte, con il granito a vista e una vasca con i piedini.</li>
 </ul>
-<p>Si prenota direttamente con noi, senza intermediari: scriveteci su <a href="https://wa.me/393791656864">WhatsApp</a> o chiamate il +39 379 165 6864.</p>
+<p>Siete in quattro? Il Loft e la Suite si prenotano anche insieme: è <a href="/la-dimora-intera">la Dimora intera</a>. Per avere il prezzo esatto <a href="/prenota">inserite le date</a>: prenotate direttamente con noi, senza intermediari. Se avete dubbi, scriveteci su <a href="https://wa.me/393791656864">WhatsApp</a>.</p>
 """,
+        "faq": [
+            ("Qual è la zona migliore dove dormire a Tempio Pausania?", "Il centro storico, se volete visitare la città a piedi: chiese, piazze e locali sono a pochi minuti l'uno dall'altro. La campagna è adatta a chi cerca silenzio e ha l'auto."),
+            ("Quanto costa dormire a Tempio Pausania?", "A inizio gennaio 2027, per due persone, una camera con colazione in centro costava in genere tra 75 e 95 euro a notte e un appartamento tra 80 e 110. In luglio e agosto si sale, e a Carnevale ancora di più."),
+            ("Quante notti fermarsi?", "Una giornata basta per il centro storico. Con due o tre notti si aggiungono il Nuraghe Majori, il Monte Limbara e una giornata al mare."),
+            ("Serve l'auto?", "Per il centro storico no. Serve per il Limbara, per il Nuraghe Majori e per le spiagge: le più vicine sono a circa 35 chilometri."),
+            ("Tempio Pausania è una buona base per il mare?", "Sì, se non cercate la spiaggia sotto casa: Badesi e Isola Rossa sono a circa 35-40 minuti d'auto e la sera, a 566 metri di quota, fa più fresco."),
+        ],
         "fonti": [
             ("Sardegna Turismo — Tempio Pausania", "https://www.sardegnaturismo.it/it/esplora/tempio-pausania"),
             ("Italia.it — Tempio Pausania", "https://www.italia.it/it/sardegna/tempio-pausania"),
@@ -176,7 +216,7 @@ ARTICOLI = [
 <p>Alle spalle della città, il Monte Limbara d'inverno ha un'altra luce: boschi silenziosi, aria tersa e, nelle giornate più fredde, qualche spolverata di neve sulle creste. Una passeggiata nel bosco, al ritorno un tè caldo: è il modo migliore per passare una giornata di dicembre. Sentieri, nuraghi e le altre mete vicine sono nella guida ai <a href="/tempio-pausania#dintorni">dintorni di Tempio</a>.</p>
 
 <h2>Dopo le feste: il Carnevale</h2>
-<p>Finito il Natale, Tempio si prepara al <em>Carrasciali Timpiesu</em>, il Carnevale storico della città, con i carri allegorici e il processo a Re Giorgio. Se volete esserci conviene prenotare per tempo: trovate date e disponibilità nella pagina <a href="/carnevale">dormire al Carnevale di Tempio</a>.</p>
+<p>Finito il Natale, Tempio si prepara al <em>Carrasciali Timpiesu</em>, il Carnevale storico della città, con i carri allegorici e il processo a Re Giorgio. Se volete esserci conviene prenotare per tempo: trovate date, sfilate e consigli nella guida al <a href="/storie/carnevale-di-tempio-pausania-2027">Carnevale di Tempio Pausania 2027</a> e i prezzi nella pagina <a href="/carnevale">dormire al Carnevale</a>.</p>
 
 <h2>Le sere nella sala da tè</h2>
 <p>Quando fuori fa freddo, la Dimora dà il meglio di sé. Nella sala da tè ci sono il pianoforte verticale, i libri su Tempio e sulla Gallura e il volume di poesie della casa: è il posto giusto per chiudere la giornata, come facevano gli ospiti dell'antiquario nella <a href="/storie/leggenda-della-sala-da-te">leggenda della sala da tè</a>.</p>
@@ -341,6 +381,149 @@ ARTICOLI = [
             ("Servizi Bibliografici Sardegna — Gavino Pes", "https://www.editoriasarda.it/autore.asp?id=1677&ver=it"),
         ],
     },
+    {
+        "slug": "carnevale-di-tempio-pausania-2027",
+        "cap": "calendario",
+        "titolo": "Carnevale di Tempio Pausania 2027",
+        "sottotitolo": "Carrasciali Timpiesu: date, sfilate e consigli",
+        "data": "2027-01-02",
+        "data_it": "2 gennaio 2027",
+        "descrizione": "Carnevale di Tempio Pausania 2027, dal 4 al 9 febbraio: le sfilate dei carri, Re Giorgio e Mannena, le maschere galluresi, come arrivare e dove dormire in centro.",
+        "img": "/img/foto/carnevale-tempio.webp",
+        "estratto": "Dal 4 al 9 febbraio 2027 Tempio torna nelle mani di Re Giorgio: undici carri in gara, quattro sfilate e il rogo del martedì grasso. Date, maschere e consigli per viverlo.",
+        "corpo": """
+<p class="lead">Il Carnevale di Tempio Pausania 2027 si festeggia da giovedì 4 a martedì 9 febbraio. In gallurese si chiama Carrasciali Timpiesu: sei giorni di carri allegorici, maschere e satira, fino al processo e al rogo di Re Giorgio.</p>
+
+<h2>Le date del 2027</h2>
+<p>Il Comune ha confermato sei giornate di festa, quattro sfilate, compresa quella dei bambini, e undici carri allegorici in concorso. Lo organizza insieme alla Pro Loco. Al 2 gennaio il programma con gli orari non è ancora uscito: aggiorneremo questa pagina appena sarà pubblicato.</p>
+<p>Intanto, ecco come si è svolta la festa negli ultimi anni:</p>
+<div class="tab"><table>
+<thead><tr><th>Giorno</th><th>Che cosa succede di solito</th></tr></thead>
+<tbody>
+<tr><td>Giovedì 4 febbraio</td><td>Giovedì grasso: Re Giorgio entra in città con la sua corte</td></tr>
+<tr><td>Sabato 6 febbraio</td><td>Nel 2026, di sera, toccava ai gruppi in maschera senza carro</td></tr>
+<tr><td>Domenica 7 febbraio</td><td>Grande sfilata dei carri e nozze tra Re Giorgio e Mannena</td></tr>
+<tr><td>Lunedì 8 febbraio</td><td>Nel 2024 e nel 2026 era il giorno dei bambini</td></tr>
+<tr><td>Martedì 9 febbraio</td><td>Martedì grasso: ultima sfilata, processo e rogo di Re Giorgio, premiazione dei carri</td></tr>
+</tbody></table></div>
+<p>Nel 2026 le sfilate del giovedì e dei bambini partivano alle 15. È un'indicazione, non l'orario di quest'anno.</p>
+
+<h2>Chi è Re Giorgio</h2>
+<p>È il sovrano della festa: un gigante di cartapesta che per sei giorni comanda sulla città e alla fine paga per tutti. Dietro la burla c'è qualcosa di molto più antico. Re Giorgio richiama lo spirito della terra che deve dare frutto, e il suo sacrificio era un modo per chiedere un buon raccolto.</p>
+<p>La domenica sposa <strong>Mannena</strong>, la popolana, che gli resta accanto fino alla fine. Il martedì arriva il conto: un processo sbrigativo, la condanna e il fuoco in piazza. Poi si ricomincia ad aspettare l'anno dopo.</p>
+
+<h2>Le maschere della tradizione gallurese</h2>
+<p>I grandi carri di satira sono arrivati negli anni Sessanta. Prima c'erano i balli, i canti, le tavolate e figure uscite dalle paure della campagna:</p>
+<ul>
+<li><strong>Lu Traicogghju</strong>, un'anima in pena che si trascina dietro una pelle di toro facendo un gran fracasso.</li>
+<li><strong>La Reula</strong>, la schiera dei morti che cammina di notte: meglio non incontrarla.</li>
+<li><strong>La Filugnana</strong>, la filatrice che tiene in mano il filo della vita di ognuno.</li>
+<li><strong>Il Domino</strong>, la maschera che copre da capo a piedi. Nasce da un semplice lenzuolo e permette di scherzare con tutti senza farsi riconoscere.</li>
+</ul>
+
+<h2>Consigli di chi abita in centro</h2>
+<ul>
+<li><strong>Arrivate presto.</strong> Nei giorni di sfilata le strade del centro si chiudono al traffico e il parcheggio diventa difficile. Lasciate l'auto e non toccatela più.</li>
+<li><strong>Vestitevi a strati.</strong> Tempio è a 566 metri: a febbraio il sole del pomeriggio inganna, appena scende fa freddo.</li>
+<li><strong>Scegliete il giorno.</strong> Domenica e martedì sono i più spettacolari e affollati. Il giovedì c'è la stessa allegria con un po' più di spazio.</li>
+<li><strong>Tenete un piano per la pioggia.</strong> Con il maltempo orari e sfilate possono cambiare: controllate i canali del Comune e della Pro Loco la mattina stessa.</li>
+<li><strong>Fate un giro in città.</strong> La mattina il centro è tranquillo: è il momento giusto per scoprire <a href="/tempio-pausania">cosa vedere a Tempio Pausania</a>, o per assaggiare la <a href="/storie/suppa-cuata-zuppa-gallurese">suppa cuata</a>.</li>
+</ul>
+
+<h2>Dove dormire durante il Carnevale</h2>
+<p>La Dimora delle Storie è nel centro storico: si va e si torna dalla festa a piedi, e in casa si riposa. In quei giorni le nostre case si prenotano solo direttamente con noi, su richiesta, per almeno tre notti. Il prezzo è tutto compreso, pulizie incluse, da 145 € a notte per due persone.</p>
+<p><a href="/carnevale"><strong>Prezzi e richiesta per il Carnevale →</strong></a></p>
+""",
+        "faq": [
+            ("Quando si festeggia il Carnevale di Tempio Pausania nel 2027?", "Da giovedì 4 a martedì 9 febbraio 2027, cioè dal giovedì grasso al martedì grasso."),
+            ("Quante sfilate ci sono?", "Per il 2027 il Comune ne ha previste quattro, compresa quella dei bambini, con undici carri allegorici in concorso. Gli orari non sono ancora stati pubblicati."),
+            ("Quando viene bruciato Re Giorgio?", "Il martedì grasso, che nel 2027 è il 9 febbraio, dopo l'ultima sfilata e il processo in piazza."),
+            ("Dove dormire per il Carnevale di Tempio?", "Il più comodo è il centro storico, per raggiungere le sfilate a piedi. Gli alloggi sono pochi e molti chiedono più notti: conviene prenotare appena possibile."),
+        ],
+        "fonti": [
+            ("Olbia.it — Carnevale Tempiese 2027, il Comune sceglie la Pro Loco", "https://www.olbia.it/tempio-pausania-il-comune-sceglie-la-pro-loco-per-il-carnevale-2027"),
+            ("Lamaddalena.tv — Sei giornate di festa, quattro sfilate e undici carri", "https://lamaddalena.tv/2026/11/06/tempio-carnevale-2027-sei-giornate-di-festa-quattro-sfilate-e-undici-carri-allegorici"),
+            ("Sardegna Turismo — Lu Carrasciali Timpiesu", "https://www.sardegnaturismo.it/it/eventi/lu-carrasciali-timpiesu"),
+            ("L'Unione Sarda — Origini, Re Giorgio e maschere tradizionali", "https://www.unionesarda.it/bella-sardegna/ricorrenze/il-carnevale-di-tempio-le-origini-la-storia-di-re-giorgio-e-le-maschere-tradizionali-il-programma-del-2024-uramqews"),
+        ],
+    },
+    {
+        "slug": "spiagge-vicino-a-tempio-pausania",
+        "cap": "tempio",
+        "titolo": "Le spiagge più vicine a Tempio Pausania",
+        "sottotitolo": "Dal centro storico al mare della Gallura: chilometri, minuti e consigli",
+        "data": "2027-01-02",
+        "data_it": "2 gennaio 2027",
+        "descrizione": "Le spiagge più vicine a Tempio Pausania: Badesi e Isola Rossa a circa 35 minuti, poi Vignola, Palau, Santa Teresa e la Costa Smeralda. Distanze e consigli.",
+        "img": "/img/tempio-drone.jpg",
+        "estratto": "Badesi e Isola Rossa a poco più di mezz'ora, Vignola, Porto Pollo e Santa Teresa entro l'ora: la tabella delle distanze e la spiaggia giusta secondo il vento.",
+        "corpo": """
+<p class="lead">Il mare più vicino a Tempio Pausania è quello di Badesi e di Isola Rossa: circa 35 chilometri, poco più di mezz'ora in auto. Entro un'ora si arriva anche a Vignola, Palau, Porto Pollo e Santa Teresa Gallura. Tempio sta nel mezzo, e ogni mattina si può scegliere una costa diversa.</p>
+
+<h2>Quanto dista il mare da Tempio Pausania</h2>
+<p>Distanze e tempi partono dal centro storico e sono indicativi: in agosto, soprattutto verso Palau e la Costa Smeralda, mettete in conto qualche minuto in più.</p>
+<div class="tab"><table>
+<thead><tr><th>Spiaggia</th><th>Distanza</th><th>In auto</th></tr></thead>
+<tbody>
+<tr><td>Li Junchi, Badesi</td><td>35 km</td><td>circa 40 min</td></tr>
+<tr><td>La Marinedda e Isola Rossa</td><td>34 km</td><td>circa 35-40 min</td></tr>
+<tr><td>Vignola Mare, Aglientu</td><td>43 km</td><td>circa 45 min</td></tr>
+<tr><td>Porto Pollo, Palau</td><td>46 km</td><td>circa 50 min</td></tr>
+<tr><td>Cannigione</td><td>50 km</td><td>circa 55 min</td></tr>
+<tr><td>Li Cossi, Costa Paradiso</td><td>45 km</td><td>circa 1 ora</td></tr>
+<tr><td>Rena Bianca, Santa Teresa Gallura</td><td>58 km</td><td>circa 1 ora</td></tr>
+<tr><td>Pittulongu, Olbia</td><td>54 km</td><td>circa 1 ora</td></tr>
+<tr><td>Porto Cervo, Costa Smeralda</td><td>59 km</td><td>circa 1 ora e 10</td></tr>
+<tr><td>San Teodoro</td><td>70 km</td><td>circa 1 ora e 20</td></tr>
+</tbody></table></div>
+
+<h2>Le più vicine: Badesi e Isola Rossa</h2>
+<p><strong>Li Junchi</strong>, a Badesi, è una lunga spiaggia di sabbia con le dune alle spalle, che verso la foce del Coghinas prende il nome di Baia delle Mimose. C'è spazio anche in alta stagione: è la scelta più semplice con i bambini.</p>
+<p><strong>Isola Rossa</strong> è un borgo di pescatori con la torre di granito. La spiaggia Longa è accanto al paese e ha i servizi a portata di mano. La vicina <strong>Marinedda</strong> è una baia chiara chiusa dalle rocce rosse. Entrambe hanno avuto la Bandiera Blu nel 2026.</p>
+
+<h2>Verso nord: Vignola, Rena Majori e Santa Teresa</h2>
+<ul>
+<li><strong>Vignola Mare:</strong> sabbia, parcheggio ampio, punti di ristoro e accesso per persone con disabilità.</li>
+<li><strong>Rena Majori:</strong> sabbia bianca con la pineta subito dietro. Tra gli scogli si formano piccole piscine naturali che piacciono ai più piccoli.</li>
+<li><strong>Rena Bianca:</strong> la spiaggia di Santa Teresa, con il fondale basso e la Corsica all'orizzonte. Da lì a Capo Testa, con i graniti scolpiti dal vento, sono pochi minuti.</li>
+</ul>
+
+<h2>Verso est: Palau, l'arcipelago e la Costa Smeralda</h2>
+<p>A <strong>Porto Pollo</strong> il vento non manca quasi mai: è il posto del windsurf e del kitesurf. Da <strong>Palau</strong> partono i traghetti per La Maddalena. Più a sud ci sono Cannigione e la <strong>Costa Smeralda</strong>, da vedere in giornata senza pagarne i prezzi per dormire.</p>
+
+<h2>Come scegliere: guardate il vento</h2>
+<p>In Gallura la spiaggia si sceglie la mattina. Con il maestrale, che soffia da nord-ovest, le coste di Badesi, Isola Rossa e Vignola sono le più esposte: meglio andare verso Cannigione, Olbia e San Teodoro. Con il vento da est vale il contrario. Da Tempio si può decidere a colazione, perché le due coste sono a distanze simili.</p>
+
+<h2>Spiagge con ingresso a numero chiuso</h2>
+<p>D'estate alcune spiagge si prenotano online. Nel 2026 valeva, tra le altre, per Rena Bianca (3,50 €) e per Cala Brandinchi e Lu Impostu, a San Teodoro. Le regole del 2027 possono cambiare: controllate i siti dei Comuni prima di partire.</p>
+
+<h2>Perché dormire a Tempio se si va al mare</h2>
+<ul>
+<li><strong>La sera fa più fresco.</strong> Tempio è a 566 metri di quota, tra i boschi del Limbara.</li>
+<li><strong>Due coste, una sola casa.</strong> Non serve cambiare alloggio per vedere posti diversi.</li>
+<li><strong>Una città viva.</strong> Al rientro si cena in centro, a piedi.</li>
+<li><strong>Giorni senza spiaggia.</strong> Se il mare è mosso ci sono il <a href="/tempio-pausania">centro storico</a>, il Limbara e <a href="/cinque-giorni-in-gallura">i borghi della Gallura</a>.</li>
+</ul>
+<p>Se invece volete scendere in spiaggia a piedi ogni mattina, è meglio dormire sulla costa.</p>
+<p>La Dimora delle Storie è nel centro storico di Tempio, con tre case per due persone e parcheggi gratuiti nella piazza adiacente. Per l'estate conviene muoversi presto: <a href="/prenota">verificate le date</a> oppure leggete <a href="/storie/dove-dormire-a-tempio-pausania">dove dormire a Tempio Pausania</a>.</p>
+""",
+        "faq": [
+            ("Qual è la spiaggia più vicina a Tempio Pausania?", "Le più vicine sono quelle di Isola Rossa, con La Marinedda, e di Badesi, con Li Junchi: circa 35 chilometri, tra 35 e 40 minuti in auto dal centro."),
+            ("Tempio Pausania è sul mare?", "No, è una città di collina a 566 metri di quota, ai piedi del Monte Limbara. Il mare si raggiunge in auto in poco più di mezz'ora."),
+            ("Quali spiagge vicine sono adatte ai bambini?", "Li Junchi a Badesi, per lo spazio e la sabbia, e Rena Majori ad Aglientu, per le piccole piscine naturali tra gli scogli. Anche Rena Bianca a Santa Teresa ha il fondale basso, ma d'estate va prenotata."),
+            ("Si può andare al mare da Tempio senza auto?", "È scomodo. Alcuni autobus collegano Tempio alla costa, ma con poche corse: gli orari vanno verificati sul sito ARST. Per girare le spiagge serve l'auto."),
+            ("Dove andare al mare con il maestrale?", "Sulla costa est, più riparata: Cannigione, Golfo Aranci, Olbia e San Teodoro."),
+        ],
+        "fonti": [
+            ("Sardegna Turismo — Spiaggia Longa, Isola Rossa", "https://www.sardegnaturismo.it/it/esplora/spiaggia-longa-isola-rossa"),
+            ("Sardegna Turismo — Vignola Mare", "https://www.sardegnaturismo.it/it/node/261501"),
+            ("Italia.it — Rena Majori", "https://www.italia.it/it/sardegna/sassari/rena-majore"),
+            ("Italia.it — Rena Bianca", "https://www.italia.it/it/sardegna/spiaggia-rena-bianca"),
+            ("Spiagge.it — Bandiere Blu 2026 in Sardegna", "https://www.spiagge.it/magazine/bandiere-blu-2026-sardegna/"),
+            ("Sky TG24 — Spiagge a numero chiuso in Sardegna, 2026", "https://tg24.sky.it/lifestyle/2026/07/02/spiagge-numero-chiuso-sardegna"),
+            ("OpenStreetMap / OSRM — distanze stradali", "https://www.openstreetmap.org"),
+        ],
+    },
 ]
 
 # Pagine «in arrivo» (dal piano editoriale)
@@ -349,5 +532,5 @@ IN_ARRIVO = {
     "tempio": [("Bernardo De Muro, il tenore di Tempio", "La voce nata nella Città di pietra nel 1881.")],
     "poesia": [],
     "lingua": [("La parola della settimana", "Una parola gallurese, il suo significato e come si pronuncia.")],
-    "calendario": [("Carrasciali Timpiesu", "Il Carnevale storico di Tempio: date e consigli.")],
+    "calendario": [],
 }

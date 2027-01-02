@@ -607,6 +607,16 @@ T.update({
   "Lire l'histoire →",
  'Dove dormire a Tempio Pausania':
   'Où dormir à Tempio Pausania',
+ 'Carnevale di Tempio Pausania 2027':
+  'Carnaval de Tempio Pausania 2027 (en italien)',
+ "Badesi e Isola Rossa sono a circa 35 chilometri, Palau e Santa Teresa Gallura entro un'ora d'auto: la mattina si sceglie la costa, la sera si torna al fresco della collina.":
+  "Badesi et Isola Rossa sont à environ 35 kilomètres, Palau et Santa Teresa Gallura à moins d'une heure de route : le matin on choisit sa côte, le soir on retrouve la fraîcheur des collines.",
+ "Le spiagge più vicine, Badesi e Isola Rossa, sono a circa 35 chilometri, 35-40 minuti in auto. Palau, Porto Pollo e Santa Teresa Gallura si raggiungono entro un'ora.":
+  "Les plages les plus proches, Badesi et Isola Rossa, sont à environ 35 kilomètres, soit 35-40 minutes en voiture. Palau, Porto Pollo et Santa Teresa Gallura sont à moins d'une heure.",
+ 'Le spiagge più vicine →':
+  'Les plages les plus proches →',
+ 'Le spiagge più vicine a Tempio Pausania':
+  'Les plages les plus proches de Tempio Pausania (en italien)',
  'Natale nella Città di pietra':
   'Noël dans la Ville de pierre',
  'Domande frequenti':

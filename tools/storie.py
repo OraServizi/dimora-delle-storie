@@ -434,6 +434,13 @@ ARTICLE_CSS = '''
 .cv-card span{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:#8FA2E6}
 .cv-card strong{font-family:'Bodoni Moda',Georgia,serif;font-variation-settings:'opsz' 11;font-weight:400;font-size:16px;line-height:1.35;letter-spacing:.07em;text-transform:uppercase;color:#EFE8DC}
 .cv-card em{font-style:normal;font-size:14px;line-height:1.5;color:rgba(239,232,220,.65)}
+.art .tab{overflow-x:auto;margin:0 0 20px}
+.art table{text-transform:none;width:100%;border-collapse:collapse;font-size:16px;line-height:1.5}
+.art th{text-align:left;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:#8FA2E6;padding:10px 14px 10px 0;border-bottom:1px solid rgba(226,183,106,.35)}
+.art td{text-transform:none;padding:12px 14px 12px 0;border-bottom:1px solid rgba(239,232,220,.14);vertical-align:top}.art td:first-child{color:#EFE8DC}
+.dom{border-top:1px solid rgba(239,232,220,.14)}.dom details{border-bottom:1px solid rgba(239,232,220,.14)}
+.dom summary{cursor:pointer;list-style:none;position:relative;padding:18px 32px 18px 0;min-height:44px;box-sizing:border-box;color:#EFE8DC;font-size:17px;line-height:1.5}
+.dom summary::-webkit-details-marker{display:none}.dom summary::after{content:"+";position:absolute;right:4px;top:14px;color:#E2B76A;font-size:22px}.dom details[open] summary::after{content:"–"}
 '''
 
 # dimora legata a ogni storia (le altre storie rimandano a tutte e tre)
@@ -467,12 +474,18 @@ def article_page(a):
     url = f"{BASE}/storie/{a['slug']}"
     title = f"{a['titolo']} — {a['sottotitolo']} | Dimora delle Storie"
     ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": a["titolo"], "description": a["descrizione"],
-          "datePublished": a["data"], "dateModified": a["data"], "inLanguage": "it-IT", "mainEntityOfPage": url,
+          "datePublished": a["data"], "dateModified": a.get("aggiornato", a["data"]), "inLanguage": "it-IT", "mainEntityOfPage": url,
           "image": f"{BASE}{a['img']}", "articleSection": c["titolo"],
           "author": {"@type": "Organization", "name": "Dimora delle Storie", "url": BASE},
           "publisher": {"@type": "LodgingBusiness", "name": "Dimora delle Storie", "url": BASE,
                         "address": {"@type": "PostalAddress", "streetAddress": "Piazza Eleonora d'Arborea 6", "postalCode": "07029", "addressLocality": "Tempio Pausania", "addressRegion": "SS", "addressCountry": "IT"}},
           "about": {"@type": "City", "name": "Tempio Pausania"}}
+    faq = a.get("faq", [])
+    if faq:
+        ld = [ld, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+              {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]}]
+    domande = ('<h2>Domande frequenti</h2>\n<div class="dom">' + "".join(
+        f'<details><summary>{e(q)}</summary><p>{e(r)}</p></details>' for q, r in faq) + '</div>') if faq else ""
     h = head(title, a["descrizione"], url, a["img"], ld, "article") + f"<style>{ARTICLE_CSS}</style>\n"
     pnum = art_page[a["slug"]]
     fonti = "".join(f'<li><a href="{u}" rel="noopener">{e(t)}</a></li>' for t, u in a["fonti"])
@@ -489,6 +502,7 @@ def article_page(a):
   </section>
   <main class="art">
 {a["corpo"]}
+{domande}
 {continua(a)}
     <div class="art-nav"><a class="gold" href="/prenota">Verifica disponibilità</a><a href="https://wa.me/393791656864">Scrivici su WhatsApp</a><a href="/storie#p{pnum}">Torna al libro</a></div>
     {('<aside class="fonti"><h3>Fonti</h3><ul>' + fonti + '</ul></aside>') if fonti else ''}
@@ -502,4 +516,4 @@ for a in ARTICOLI:
     open(f"{SITE}/storie/{a['slug']}.html", "w", encoding="utf-8").write(article_page(a))
 print("pagine libro:", N, "fogli:", N // 2, "articoli:", art_page)
 
-import subprocess as _sp; _sp.run([sys.executable, "-B", os.path.join(SITE, "tools", "seo.py")], check=True, stdout=_sp.DEVNULL)  # ultimo passaggio SEO
+import subprocess as _sp; os.environ.get("SALTA_SEO") or _sp.run([sys.executable, "-B", os.path.join(SITE, "tools", "seo.py")], check=True, stdout=_sp.DEVNULL)  # ultimo passaggio SEO

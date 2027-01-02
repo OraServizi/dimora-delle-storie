@@ -105,6 +105,7 @@ def corpo(alloggi, schede, wa):
       <p class="q reveal">«La festa è in piazza, la quiete è in casa.»</p>
       <p class="reveal">Dal giovedì al martedì grasso, dal 4 al 9 febbraio {ANNO}, Tempio Pausania vive il Carrasciali Timpiesu: i carri allegorici, le maschere e il processo a Re Giorgio. La Dimora è nel centro storico: si esce di casa a piedi e si rientra quando si vuole.</p>
       <p class="reveal">Per quei giorni le nostre case si prenotano solo direttamente con noi, su richiesta, per almeno {MIN_NOTTI} notti. Leggiamo ogni richiesta di persona e vi rispondiamo con la conferma.</p>
+      <p class="reveal"><a href="/storie/carnevale-di-tempio-pausania-2027" style="color:#E2B76A">Date, sfilate e maschere: la guida al Carnevale di Tempio 2027 →</a></p>
     </div>
     <h2 class="reveal">Le dimore a Carnevale</h2>
     <div class="carn-dimore">{carte}</div>

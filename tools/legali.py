@@ -75,4 +75,4 @@ open(f"{SITE}/cookie.html", "w", encoding="utf-8").write(page(
     "Il sito della Dimora delle Storie non usa cookie: solo strumenti tecnici e statistiche anonime, senza profilazione né pubblicità.", COOKIE))
 print("privacy.html, cookie.html")
 
-import subprocess as _sp; _sp.run([sys.executable, "-B", os.path.join(SITE, "tools", "seo.py")], check=True, stdout=_sp.DEVNULL)  # ultimo passaggio SEO
+import subprocess as _sp; os.environ.get("SALTA_SEO") or _sp.run([sys.executable, "-B", os.path.join(SITE, "tools", "seo.py")], check=True, stdout=_sp.DEVNULL)  # ultimo passaggio SEO

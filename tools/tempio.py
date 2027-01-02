@@ -27,7 +27,7 @@ DINTORNI = [
     ("Il Nuraghe Majori", "A circa 2 km dalla città, lungo la statale per Palau, in mezzo a un bosco di sughere e lecci: è il nuraghe meglio conservato di Tempio, abitato tra il 1400 e il 900 a.C. Da metà aprile a ottobre, nella sala più grande, vive una colonia di minuscoli pipistrelli; dalla terrazza del bastione si abbraccia tutta la valle (ingresso a pagamento)."),
     ("Monte Limbara", "Alle spalle della città. La cima di Punta Balistreri arriva a 1.359 metri; il sentiero «la sommità», lungo 12 km, attraversa i boschi e il giardino del Pavari. D'estate, lungo il Rio Pisciaroni, ci sono le piscine naturali; d'inverno, a volte, la neve sulle creste."),
     ("Monte Pulchiana", "Un grande inselberg di granito che si alza isolato nella campagna: monumento naturale, uno dei paesaggi più fotografati della Gallura."),
-    ("Il mare della Gallura", "Le spiagge del nord Sardegna sono in media a una cinquantina di chilometri: si raggiungono in giornata e la sera si torna al fresco della collina."),
+    ("Il mare della Gallura", "Badesi e Isola Rossa sono a circa 35 chilometri, Palau e Santa Teresa Gallura entro un'ora d'auto: la mattina si sceglie la costa, la sera si torna al fresco della collina.", "/storie/spiagge-vicino-a-tempio-pausania", "Le spiagge più vicine →"),
     ("Carrasciali Timpiesu", "A febbraio il Carnevale storico tempiese, con i carri allegorici e il processo a Re Giorgio, riempie le piazze del centro: ogni anno conta circa centomila presenze.", "/carnevale", "Dormire al Carnevale →"),
 ]
 QUANDO = [
@@ -48,7 +48,7 @@ FAQ = [
     ("Il centro storico si gira a piedi?", "Sì: le chiese, i palazzi di granito, il Teatro del Carmine e piazza Faber sono a pochi minuti l'uno dall'altro. Anche le Fonti di Rinaggiu si raggiungono a piedi lungo il viale di Fonte Nuova."),
     ("Quando andare a Tempio Pausania?", "In ogni stagione: a febbraio per il Carnevale, a dicembre per le luci di Natale, in primavera e in autunno per camminare sul Limbara. D'estate è una base più fresca della costa."),
     ("Cosa si mangia a Tempio Pausania?", "La suppa cuata, il piatto simbolo della Gallura: pane raffermo, formaggio e brodo di pecora, a strati e cotti al forno. Da accompagnare con un bicchiere di Vermentino di Gallura; a Natale, i papassini con l'uva passa e le mandorle."),
-    ("Quanto dista il mare da Tempio Pausania?", "Le spiagge del nord Sardegna sono in media a una cinquantina di chilometri: Tempio è una base tranquilla tra montagna e mare."),
+    ("Quanto dista il mare da Tempio Pausania?", "Le spiagge più vicine, Badesi e Isola Rossa, sono a circa 35 chilometri, 35-40 minuti in auto. Palau, Porto Pollo e Santa Teresa Gallura si raggiungono entro un'ora."),
     ("Dove dormire per visitare Tempio?", "Nel centro storico, per avere tutto a piedi. La Dimora delle Storie è in piazza Eleonora d'Arborea, con tre dimore per due persone ciascuna, o quattro con la Dimora intera."),
 ]
 FONTI = [
@@ -147,7 +147,7 @@ def page():
     arr = "".join(f'<div class="t-row"><h3>{e(t)}</h3><p>{e(d)}</p></div>' for t, d in ARRIVO)
     giro = "".join(f'<div class="t-row"><h3>{e(t)}</h3><p>{e(d)}</p></div>' for t, d in GIRO)
     faq = "".join(f'<details class="t-faq"><summary>{e(q)}</summary><p>{e(r)}</p></details>' for q, r in FAQ)
-    leggi = [a for a in S.ARTICOLI if a["slug"] in ("dove-dormire-a-tempio-pausania", "natale-a-tempio-pausania", "tempio-in-un-weekend", "suppa-cuata-zuppa-gallurese", "leggenda-del-viaggiatore")]
+    leggi = [a for a in S.ARTICOLI if a["slug"] in ("dove-dormire-a-tempio-pausania", "spiagge-vicino-a-tempio-pausania", "carnevale-di-tempio-pausania-2027", "tempio-in-un-weekend", "suppa-cuata-zuppa-gallurese")]
     storie = "".join(f'<a class="card" href="/storie/{a["slug"]}"><span>Il Libro delle Storie</span><strong>{e(a["titolo"])}</strong><em>Leggi la storia →</em></a>' for a in leggi)
     fonti = " · ".join(f'<a href="{u}" rel="noopener">{e(t)}</a>' for t, u in FONTI)
     body = f'''  <section class="t-hero">
@@ -207,4 +207,4 @@ def page():
 open(f"{SITE}/tempio-pausania.html", "w", encoding="utf-8").write(page())
 print("tempio-pausania.html", "video:" , HAS_VIDEO)
 
-import subprocess as _sp; _sp.run([sys.executable, "-B", os.path.join(SITE, "tools", "seo.py")], check=True, stdout=_sp.DEVNULL)  # ultimo passaggio SEO
+import subprocess as _sp; os.environ.get("SALTA_SEO") or _sp.run([sys.executable, "-B", os.path.join(SITE, "tools", "seo.py")], check=True, stdout=_sp.DEVNULL)  # ultimo passaggio SEO
