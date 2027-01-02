@@ -60,6 +60,15 @@
           "value": "noindex, nofollow"
         }
       ]
+    },
+    {
+      "source": "/img/social/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
     }
   ]
 }
