@@ -4,8 +4,8 @@ const nodemailer = require("nodemailer");
 
 const DAL = "2027-02-04", AL = "2027-02-10", MIN = 3;
 const DIMORE = { // nome, ospiti massimi, prezzo a notte, pulizia
-  loft: ["Loft dell'Antiquario", 2, 150, 35], suite: ["Suite del Viaggiatore", 2, 135, 35],
-  latteria: ["Antica Latteria 1930", 2, 150, 35], intera: ["La Dimora intera", 4, 255, 50],
+  loft: ["Loft dell'Antiquario", 2, 160, 0], suite: ["Suite del Viaggiatore", 2, 145, 0],
+  latteria: ["Antica Latteria 1930", 2, 160, 0], intera: ["La Dimora intera", 4, 270, 0],
 };
 const riga = (v, n) => String(v || "").replace(/\s+/g, " ").trim().slice(0, n);
 const it = (s) => s.split("-").reverse().join("/");
@@ -43,7 +43,7 @@ module.exports = async (req, res) => {
   const testo = [
     "Nuova richiesta per Carnevale, da confermare.", "",
     `Dimora: ${dimora[0]}`, `Dal ${it(d.arrivo)} al ${it(d.partenza)}: ${notti} notti`, `Ospiti: ${d.ospiti}`,
-    `Prezzo indicato sul sito: ${totale} € (${dimora[2]} € a notte + ${dimora[3]} € di pulizia)`, "",
+    `Prezzo indicato sul sito: ${totale} € (${dimora[2]} € a notte, pulizie comprese)`, "",
     `Nome: ${d.nome}`, `Email: ${d.email}`, `Telefono: ${d.telefono}`, `Altri ospiti: ${d.altri || "non indicati"}`,
     "", "Messaggio:", d.messaggio || "nessuno", "", "Regole della casa e informativa: accettate.",
     "", "Le date sono bloccate in Magellano: dopo la conferma va inserita la prenotazione a mano.",
