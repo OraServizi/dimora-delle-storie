@@ -144,7 +144,7 @@ ARTICOLI = [
 </ul>
 
 <h2>Dormire a Tempio e andare al mare</h2>
-<p>D'estate molti scelgono Tempio come base: Badesi e Isola Rossa sono a circa 35-40 minuti, Santa Teresa a un'ora, e la sera si torna al fresco. Qui c'è la tabella con <a href="/storie/spiagge-vicino-a-tempio-pausania">le spiagge più vicine a Tempio Pausania</a>, distanze comprese.</p>
+<p>D'estate molti scelgono Tempio come base: Badesi e Isola Rossa sono a circa 35-40 minuti, Vignola a 45, Santa Teresa a un'ora, e la sera si torna al fresco. Qui c'è la tabella con <a href="/storie/spiagge-vicino-a-tempio-pausania">le spiagge più vicine a Tempio Pausania</a>, distanze comprese.</p>
 
 <h2>Arrivare e parcheggiare</h2>
 <ul>
@@ -456,9 +456,9 @@ ARTICOLI = [
         "data_it": "2 gennaio 2027",
         "descrizione": "Le spiagge più vicine a Tempio Pausania: Badesi e Isola Rossa a circa 35 minuti, poi Vignola, Palau, Santa Teresa e la Costa Smeralda. Distanze e consigli.",
         "img": "/img/tempio-drone.jpg",
-        "estratto": "Badesi e Isola Rossa a poco più di mezz'ora, Vignola, Porto Pollo e Santa Teresa entro l'ora: la tabella delle distanze e la spiaggia giusta secondo il vento.",
+        "estratto": "Badesi, Isola Rossa e Vignola entro tre quarti d'ora, Porto Pollo e Santa Teresa entro l'ora: la tabella delle distanze e la spiaggia giusta secondo il vento.",
         "corpo": """
-<p class="lead">Il mare più vicino a Tempio Pausania è quello di Badesi e di Isola Rossa: circa 35 chilometri, poco più di mezz'ora in auto. Entro un'ora si arriva anche a Vignola, Palau, Porto Pollo e Santa Teresa Gallura. Tempio sta nel mezzo, e ogni mattina si può scegliere una costa diversa.</p>
+<p class="lead">Il mare più vicino a Tempio Pausania è quello di Badesi, Isola Rossa e Vignola Mare: tra 35 e 45 chilometri, da mezz'ora abbondante a tre quarti d'ora in auto. Entro un'ora si arriva anche a Palau, Porto Pollo e Santa Teresa Gallura. Tempio sta nel mezzo, e ogni mattina si può scegliere una costa diversa.</p>
 
 <h2>Quanto dista il mare da Tempio Pausania</h2>
 <p>Distanze e tempi partono dal centro storico e sono indicativi: in agosto, soprattutto verso Palau e la Costa Smeralda, mettete in conto qualche minuto in più.</p>
@@ -477,15 +477,16 @@ ARTICOLI = [
 <tr><td>San Teodoro</td><td>70 km</td><td>circa 1 ora e 20</td></tr>
 </tbody></table></div>
 
-<h2>Le più vicine: Badesi e Isola Rossa</h2>
+<h2>Le più vicine: Badesi, Isola Rossa e Vignola</h2>
 <p><strong>Li Junchi</strong>, a Badesi, è una lunga spiaggia di sabbia con le dune alle spalle, che verso la foce del Coghinas prende il nome di Baia delle Mimose. C'è spazio anche in alta stagione: è la scelta più semplice con i bambini.</p>
-<p><strong>Isola Rossa</strong> è un borgo di pescatori con la torre di granito. La spiaggia Longa è accanto al paese e ha i servizi a portata di mano. La vicina <strong>Marinedda</strong> è una baia chiara chiusa dalle rocce rosse. Entrambe hanno avuto la Bandiera Blu nel 2026.</p>
+<p><strong>Isola Rossa</strong> è un borgo di pescatori con la torre di granito. La spiaggia Longa è accanto al paese e ha i servizi a portata di mano. La vicina <strong>Marinedda</strong> è una baia chiara chiusa dalle rocce rosse, amata dai surfisti. Entrambe hanno avuto la Bandiera Blu nel 2026.</p>
+<p><strong>Vignola Mare</strong>, nel territorio di Aglientu, è ampia e sabbiosa, con la torre aragonese che guarda il mare. Ha un grande parcheggio, punti di ristoro e l'accesso per persone con disabilità: è comoda per le famiglie. Anche qui nel 2026 c'era la Bandiera Blu.</p>
 
-<h2>Verso nord: Vignola, Rena Majori e Santa Teresa</h2>
+<h2>Verso nord: Rena Majori e Santa Teresa</h2>
 <ul>
-<li><strong>Vignola Mare:</strong> sabbia, parcheggio ampio, punti di ristoro e accesso per persone con disabilità.</li>
 <li><strong>Rena Majori:</strong> sabbia bianca con la pineta subito dietro. Tra gli scogli si formano piccole piscine naturali che piacciono ai più piccoli.</li>
 <li><strong>Rena Bianca:</strong> la spiaggia di Santa Teresa, con il fondale basso e la Corsica all'orizzonte. Da lì a Capo Testa, con i graniti scolpiti dal vento, sono pochi minuti.</li>
+<li><strong>Rena di Ponente e Rena di Levante:</strong> due spiagge gemelle ai lati di Capo Testa. Si sceglie l'una o l'altra secondo il vento.</li>
 </ul>
 
 <h2>Verso est: Palau, l'arcipelago e la Costa Smeralda</h2>
@@ -508,9 +509,9 @@ ARTICOLI = [
 <p>La Dimora delle Storie è nel centro storico di Tempio, con tre case per due persone e parcheggi gratuiti nella piazza adiacente. Per l'estate conviene muoversi presto: <a href="/prenota">verificate le date</a> oppure leggete <a href="/storie/dove-dormire-a-tempio-pausania">dove dormire a Tempio Pausania</a>.</p>
 """,
         "faq": [
-            ("Qual è la spiaggia più vicina a Tempio Pausania?", "Le più vicine sono quelle di Isola Rossa, con La Marinedda, e di Badesi, con Li Junchi: circa 35 chilometri, tra 35 e 40 minuti in auto dal centro."),
+            ("Qual è la spiaggia più vicina a Tempio Pausania?", "Le più vicine sono quelle di Isola Rossa, con La Marinedda, e di Badesi, con Li Junchi: circa 35 chilometri, tra 35 e 40 minuti in auto dal centro. Subito dopo viene Vignola Mare, a 43 chilometri e circa 45 minuti."),
             ("Tempio Pausania è sul mare?", "No, è una città di collina a 566 metri di quota, ai piedi del Monte Limbara. Il mare si raggiunge in auto in poco più di mezz'ora."),
-            ("Quali spiagge vicine sono adatte ai bambini?", "Li Junchi a Badesi, per lo spazio e la sabbia, e Rena Majori ad Aglientu, per le piccole piscine naturali tra gli scogli. Anche Rena Bianca a Santa Teresa ha il fondale basso, ma d'estate va prenotata."),
+            ("Quali spiagge vicine sono adatte ai bambini?", "Li Junchi a Badesi e Vignola Mare, ampie e sabbiose, e Rena Majori ad Aglientu, per le piccole piscine naturali tra gli scogli. Anche Rena Bianca a Santa Teresa ha il fondale basso, ma d'estate va prenotata."),
             ("Si può andare al mare da Tempio senza auto?", "È scomodo. Alcuni autobus collegano Tempio alla costa, ma con poche corse: gli orari vanno verificati sul sito ARST. Per girare le spiagge serve l'auto."),
             ("Dove andare al mare con il maestrale?", "Sulla costa est, più riparata: Cannigione, Golfo Aranci, Olbia e San Teodoro."),
         ],

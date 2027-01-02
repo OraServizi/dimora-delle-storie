@@ -27,7 +27,7 @@ DINTORNI = [
     ("Il Nuraghe Majori", "A circa 2 km dalla città, lungo la statale per Palau, in mezzo a un bosco di sughere e lecci: è il nuraghe meglio conservato di Tempio, abitato tra il 1400 e il 900 a.C. Da metà aprile a ottobre, nella sala più grande, vive una colonia di minuscoli pipistrelli; dalla terrazza del bastione si abbraccia tutta la valle (ingresso a pagamento)."),
     ("Monte Limbara", "Alle spalle della città. La cima di Punta Balistreri arriva a 1.359 metri; il sentiero «la sommità», lungo 12 km, attraversa i boschi e il giardino del Pavari. D'estate, lungo il Rio Pisciaroni, ci sono le piscine naturali; d'inverno, a volte, la neve sulle creste."),
     ("Monte Pulchiana", "Un grande inselberg di granito che si alza isolato nella campagna: monumento naturale, uno dei paesaggi più fotografati della Gallura."),
-    ("Il mare della Gallura", "Badesi e Isola Rossa sono a circa 35 chilometri, Palau e Santa Teresa Gallura entro un'ora d'auto: la mattina si sceglie la costa, la sera si torna al fresco della collina.", "/storie/spiagge-vicino-a-tempio-pausania", "Le spiagge più vicine →"),
+    ("Il mare della Gallura", "Badesi e Isola Rossa sono a circa 35 chilometri, Vignola Mare a 43, Palau e Santa Teresa Gallura entro un'ora d'auto: la mattina si sceglie la costa, la sera si torna al fresco della collina.", "/storie/spiagge-vicino-a-tempio-pausania", "Le spiagge più vicine →"),
     ("Carrasciali Timpiesu", "A febbraio il Carnevale storico tempiese, con i carri allegorici e il processo a Re Giorgio, riempie le piazze del centro: ogni anno conta circa centomila presenze.", "/carnevale", "Dormire al Carnevale →"),
 ]
 QUANDO = [
@@ -48,7 +48,7 @@ FAQ = [
     ("Il centro storico si gira a piedi?", "Sì: le chiese, i palazzi di granito, il Teatro del Carmine e piazza Faber sono a pochi minuti l'uno dall'altro. Anche le Fonti di Rinaggiu si raggiungono a piedi lungo il viale di Fonte Nuova."),
     ("Quando andare a Tempio Pausania?", "In ogni stagione: a febbraio per il Carnevale, a dicembre per le luci di Natale, in primavera e in autunno per camminare sul Limbara. D'estate è una base più fresca della costa."),
     ("Cosa si mangia a Tempio Pausania?", "La suppa cuata, il piatto simbolo della Gallura: pane raffermo, formaggio e brodo di pecora, a strati e cotti al forno. Da accompagnare con un bicchiere di Vermentino di Gallura; a Natale, i papassini con l'uva passa e le mandorle."),
-    ("Quanto dista il mare da Tempio Pausania?", "Le spiagge più vicine, Badesi e Isola Rossa, sono a circa 35 chilometri, 35-40 minuti in auto. Palau, Porto Pollo e Santa Teresa Gallura si raggiungono entro un'ora."),
+    ("Quanto dista il mare da Tempio Pausania?", "Le spiagge più vicine, Badesi e Isola Rossa, sono a circa 35 chilometri, 35-40 minuti in auto. Vignola Mare è a 43 chilometri, circa 45 minuti. Palau, Porto Pollo e Santa Teresa Gallura si raggiungono entro un'ora."),
     ("Dove dormire per visitare Tempio?", "Nel centro storico, per avere tutto a piedi. La Dimora delle Storie è in piazza Eleonora d'Arborea, con tre dimore per due persone ciascuna, o quattro con la Dimora intera."),
 ]
 FONTI = [

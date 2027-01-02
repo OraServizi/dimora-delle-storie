@@ -609,10 +609,10 @@ T.update({
   'Übernachten in Tempio Pausania',
  'Carnevale di Tempio Pausania 2027':
   'Karneval in Tempio Pausania 2027 (auf Italienisch)',
- "Badesi e Isola Rossa sono a circa 35 chilometri, Palau e Santa Teresa Gallura entro un'ora d'auto: la mattina si sceglie la costa, la sera si torna al fresco della collina.":
-  'Badesi und Isola Rossa liegen rund 35 Kilometer entfernt, Palau und Santa Teresa Gallura innerhalb einer Autostunde: Morgens wählt man die Küste, abends kehrt man in die Frische der Hügel zurück.',
- "Le spiagge più vicine, Badesi e Isola Rossa, sono a circa 35 chilometri, 35-40 minuti in auto. Palau, Porto Pollo e Santa Teresa Gallura si raggiungono entro un'ora.":
-  'Die nächsten Strände, Badesi und Isola Rossa, sind rund 35 Kilometer entfernt, 35-40 Minuten mit dem Auto. Palau, Porto Pollo und Santa Teresa Gallura erreicht man innerhalb einer Stunde.',
+ "Badesi e Isola Rossa sono a circa 35 chilometri, Vignola Mare a 43, Palau e Santa Teresa Gallura entro un'ora d'auto: la mattina si sceglie la costa, la sera si torna al fresco della collina.":
+  'Badesi und Isola Rossa liegen rund 35 Kilometer entfernt, Vignola Mare 43, Palau und Santa Teresa Gallura innerhalb einer Autostunde: Morgens wählt man die Küste, abends kehrt man in die Frische der Hügel zurück.',
+ "Le spiagge più vicine, Badesi e Isola Rossa, sono a circa 35 chilometri, 35-40 minuti in auto. Vignola Mare è a 43 chilometri, circa 45 minuti. Palau, Porto Pollo e Santa Teresa Gallura si raggiungono entro un'ora.":
+  'Die nächsten Strände, Badesi und Isola Rossa, sind rund 35 Kilometer entfernt, 35-40 Minuten mit dem Auto. Vignola Mare liegt 43 Kilometer entfernt, etwa 45 Minuten. Palau, Porto Pollo und Santa Teresa Gallura erreicht man innerhalb einer Stunde.',
  'Le spiagge più vicine →':
   'Die nächsten Strände →',
  'Le spiagge più vicine a Tempio Pausania':

@@ -347,8 +347,8 @@ Le storie di Tempio, dei suoi personaggi e della Gallura, da sfogliare come un l
 Leggi la storia → = Read the story (Italian) →
 Dove dormire a Tempio Pausania = Where to stay in Tempio Pausania
 Carnevale di Tempio Pausania 2027 = Tempio Pausania Carnival 2027 (in Italian)
-Badesi e Isola Rossa sono a circa 35 chilometri, Palau e Santa Teresa Gallura entro un'ora d'auto: la mattina si sceglie la costa, la sera si torna al fresco della collina. = Badesi and Isola Rossa are about 35 kilometres away, Palau and Santa Teresa Gallura within an hour's drive: choose your coast in the morning and come back to the cool of the hills in the evening.
-Le spiagge più vicine, Badesi e Isola Rossa, sono a circa 35 chilometri, 35-40 minuti in auto. Palau, Porto Pollo e Santa Teresa Gallura si raggiungono entro un'ora. = The nearest beaches, Badesi and Isola Rossa, are about 35 kilometres away, a 35-40 minute drive. Palau, Porto Pollo and Santa Teresa Gallura can be reached within an hour.
+Badesi e Isola Rossa sono a circa 35 chilometri, Vignola Mare a 43, Palau e Santa Teresa Gallura entro un'ora d'auto: la mattina si sceglie la costa, la sera si torna al fresco della collina. = Badesi and Isola Rossa are about 35 kilometres away, Vignola Mare 43, Palau and Santa Teresa Gallura within an hour's drive: choose your coast in the morning and come back to the cool of the hills in the evening.
+Le spiagge più vicine, Badesi e Isola Rossa, sono a circa 35 chilometri, 35-40 minuti in auto. Vignola Mare è a 43 chilometri, circa 45 minuti. Palau, Porto Pollo e Santa Teresa Gallura si raggiungono entro un'ora. = The nearest beaches, Badesi and Isola Rossa, are about 35 kilometres away, a 35-40 minute drive. Vignola Mare is 43 kilometres away, about 45 minutes. Palau, Porto Pollo and Santa Teresa Gallura can be reached within an hour.
 Le spiagge più vicine → = The nearest beaches →
 Le spiagge più vicine a Tempio Pausania = The beaches nearest to Tempio Pausania (in Italian)
 Natale nella Città di pietra = Christmas in the City of Stone
