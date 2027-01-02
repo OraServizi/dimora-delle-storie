@@ -121,7 +121,8 @@ def italiana(p):
     scrivi(p + ".html", s); return s
 
 def tradotta(p, s):
-    s = senza_scelta(s)
+    import navigazione
+    s = navigazione.senza_solo_it(senza_scelta(s))
     fuori = []                                       # script, stili e commenti: messi da parte durante la traduzione
     def via(m): fuori.append(m.group(0)); return f"\x00{len(fuori) - 1}\x00"
     s = re.sub(r'<(script|style|title)\b.*?</\1>|<!--.*?-->', via, s, flags=re.S)
@@ -164,11 +165,11 @@ def sitemap():
 
 def main():
     global L, T, META, JS
-    import testi_itinerario as itin
+    import testi_itinerario as itin, navigazione as nav
     solo_italiane()
     italiane = {p: italiana(p) for p in PAGINE}
     for L in SLUG:
-        m = importlib.import_module("testi_" + L); T, META, JS = {**m.T, **itin.testi(L)}, {**m.META, "cinque-giorni-in-gallura": itin.META[L]}, m.JS
+        m = importlib.import_module("testi_" + L); T, META, JS = {**m.T, **itin.testi(L), **nav.testi(L)}, {**m.META, "cinque-giorni-in-gallura": itin.META[L]}, m.JS
         for t, d in META.values(): assert len(t) <= 62 and len(d) <= 160, (len(t), len(d), t)
         for p in PAGINE: tradotta(p, italiane[p])
         if mancanti:

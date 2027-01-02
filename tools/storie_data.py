@@ -478,13 +478,13 @@ ARTICOLI = [
 </tbody></table></div>
 
 <h2>Le più vicine: Badesi, Isola Rossa e Vignola</h2>
-<p><strong>Li Junchi</strong>, a Badesi, è una lunga spiaggia di sabbia con le dune alle spalle, che verso la foce del Coghinas prende il nome di Baia delle Mimose. C'è spazio anche in alta stagione: è la scelta più semplice con i bambini.</p>
+<p><strong>Li Junchi</strong>, a Badesi, è una lunga spiaggia di sabbia con le dune alle spalle, che verso la foce del Coghinas prende il nome di Baia delle Mimose. C'è spazio anche in alta stagione.</p>
 <p><strong>Isola Rossa</strong> è un borgo di pescatori con la torre di granito. La spiaggia Longa è accanto al paese e ha i servizi a portata di mano. La vicina <strong>Marinedda</strong> è una baia chiara chiusa dalle rocce rosse, amata dai surfisti. Entrambe hanno avuto la Bandiera Blu nel 2026.</p>
-<p><strong>Vignola Mare</strong>, nel territorio di Aglientu, è ampia e sabbiosa, con la torre aragonese che guarda il mare. Ha un grande parcheggio, punti di ristoro e l'accesso per persone con disabilità: è comoda per le famiglie. Anche qui nel 2026 c'era la Bandiera Blu.</p>
+<p><strong>Vignola Mare</strong>, nel territorio di Aglientu, è ampia e sabbiosa, con la torre aragonese che guarda il mare. Ha un grande parcheggio, punti di ristoro e l'accesso per persone con disabilità. Anche qui nel 2026 c'era la Bandiera Blu.</p>
 
 <h2>Verso nord: Rena Majori e Santa Teresa</h2>
 <ul>
-<li><strong>Rena Majori:</strong> sabbia bianca con la pineta subito dietro. Tra gli scogli si formano piccole piscine naturali che piacciono ai più piccoli.</li>
+<li><strong>Rena Majori:</strong> sabbia bianca con la pineta subito dietro. Tra gli scogli si formano piccole piscine naturali.</li>
 <li><strong>Rena Bianca:</strong> la spiaggia di Santa Teresa, con il fondale basso e la Corsica all'orizzonte. Da lì a Capo Testa, con i graniti scolpiti dal vento, sono pochi minuti.</li>
 <li><strong>Rena di Ponente e Rena di Levante:</strong> due spiagge gemelle ai lati di Capo Testa. Si sceglie l'una o l'altra secondo il vento.</li>
 </ul>
@@ -511,7 +511,7 @@ ARTICOLI = [
         "faq": [
             ("Qual è la spiaggia più vicina a Tempio Pausania?", "Le più vicine sono quelle di Isola Rossa, con La Marinedda, e di Badesi, con Li Junchi: circa 35 chilometri, tra 35 e 40 minuti in auto dal centro. Subito dopo viene Vignola Mare, a 43 chilometri e circa 45 minuti."),
             ("Tempio Pausania è sul mare?", "No, è una città di collina a 566 metri di quota, ai piedi del Monte Limbara. Il mare si raggiunge in auto in poco più di mezz'ora."),
-            ("Quali spiagge vicine sono adatte ai bambini?", "Li Junchi a Badesi e Vignola Mare, ampie e sabbiose, e Rena Majori ad Aglientu, per le piccole piscine naturali tra gli scogli. Anche Rena Bianca a Santa Teresa ha il fondale basso, ma d'estate va prenotata."),
+            ("Quali spiagge vicine sono più comode?", "Li Junchi a Badesi e Vignola Mare: sono ampie, sabbiose e con parcheggio vicino. Anche Rena Bianca a Santa Teresa ha il fondale basso, ma d'estate va prenotata."),
             ("Si può andare al mare da Tempio senza auto?", "È scomodo. Alcuni autobus collegano Tempio alla costa, ma con poche corse: gli orari vanno verificati sul sito ARST. Per girare le spiagge serve l'auto."),
             ("Dove andare al mare con il maestrale?", "Sulla costa est, più riparata: Cannigione, Golfo Aranci, Olbia e San Teodoro."),
         ],

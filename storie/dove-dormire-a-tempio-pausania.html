@@ -226,6 +226,40 @@ input::placeholder{text-transform:uppercase}
 .ml-cal .ml-confirm-booking:hover{background:#E2B76A!important}
 </style>
 <style id="inter-font">@font-face{font-family:'Inter';font-style:normal;font-weight:300;font-display:swap;src:url(/fonts/inter-latin-300-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/inter-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/inter-latin-500-normal.woff2) format('woff2')}</style>
+<!--nv:stile--><style>
+.topnav .nv-m,.nv-b button{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin:-10px 0;padding:0;border:0;background:none;color:#E2B76A;font:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer}
+.nv-m i,.nv-b i{display:block;width:17px;height:11px;border:solid currentColor;border-width:1.5px 0;box-sizing:border-box;position:relative}.nv-m i::after,.nv-b i::after{content:"";position:absolute;left:0;right:0;top:3.25px;height:1.5px;background:currentColor}
+.topnav a{display:inline-flex;align-items:center;min-height:44px;margin:-10px 0}
+.topnav a[aria-current]::after{bottom:7px}
+#nv-d{width:100%;max-width:none;max-height:100dvh;margin:0;padding:0;border:0;border-bottom:1px solid rgba(226,183,106,.35);background:#0B1030;color:#EFE8DC;overflow:auto;overscroll-behavior:contain;text-transform:none}
+#nv-d::backdrop{background:rgba(5,7,20,.72)}
+#nv-d .su{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(20px,4.5vw,64px);background:#0B1030;z-index:1}
+#nv-d .su strong{font-family:'Bodoni Moda',Georgia,serif;font-variation-settings:'opsz' 11;font-weight:400;font-size:19px}
+#nv-d .su button{min-height:44px;padding:0 20px;border:1px solid rgba(239,232,220,.3);border-radius:999px;background:none;color:#EFE8DC;font:400 15px 'Inter',system-ui,sans-serif;cursor:pointer}#nv-d .su button:hover{color:#E2B76A;border-color:#E2B76A}
+.nv-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(24px,3vw,48px)}
+#nv-d .nv-g{padding:14px clamp(20px,4.5vw,64px) 44px}
+.nv-g h2{margin:0 0 8px!important;font-family:'Bodoni Moda',Georgia,serif!important;font-variation-settings:'opsz' 11;font-weight:400!important;font-size:18px!important;line-height:1.3!important;letter-spacing:.03em!important;text-transform:none!important;color:#E2B76A!important}
+.nv-g ul{list-style:none;margin:0;padding:0}.nv-g li{margin:0}
+.nv-g a{display:flex;flex-direction:column;justify-content:center;min-height:44px;padding:5px 0;box-sizing:border-box;font:400 16px/1.35 'Inter',system-ui,sans-serif;letter-spacing:0;text-transform:none;color:#EFE8DC;text-decoration:none;overflow-wrap:anywhere}
+.nv-g a small{font-size:14px;color:rgba(239,232,220,.72)}.nv-g a:hover{color:#E2B76A}.nv-g a[aria-current]{color:#E2B76A}
+@media (max-width:1000px){.nv-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.nv-g{grid-template-columns:1fr;gap:26px}}
+.nv-b{position:fixed;inset:0 0 auto;z-index:90;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:6px clamp(20px,4.5vw,64px);background:rgba(11,16,48,.96);border-bottom:1px solid rgba(239,232,220,.14);visibility:hidden;transform:translateY(-100%);transition:transform .25s,visibility .25s;font:400 15px 'Inter',system-ui,sans-serif}
+.nv-b.su{visibility:visible;transform:none}.nv-b img{display:block;height:38px;width:auto}.nv-b>a:first-child{display:flex;align-items:center;min-height:44px}.nv-b button{margin:0;padding:0 10px;color:#EFE8DC}.nv-b button:hover{color:#E2B76A}
+.nv-b .nv-p{display:inline-flex;align-items:center;min-height:44px;padding:0 24px;border-radius:999px;background:#D4A65A;color:#0F111A;font-weight:500;text-decoration:none}.nv-b .nv-p:hover{background:#E2B76A}
+.nv-c{position:relative;z-index:2;padding:0 clamp(20px,4.5vw,64px)}.nv-c ol{list-style:none;display:flex;flex-wrap:wrap;margin:0;padding:0;font:400 14px/1.4 'Inter',system-ui,sans-serif;letter-spacing:0;text-transform:none;color:#EFE8DC;text-shadow:0 1px 6px #080a18,0 0 2px #080a18}
+.nv-c li{display:inline-flex;align-items:center;min-height:32px;margin:0}.nv-c li+li::before{content:"›";margin:0 9px;color:#E2B76A}.nv-c a{display:inline-flex;align-items:center;min-height:32px;color:inherit;text-decoration:none}.nv-c a:hover{color:#E2B76A}
+.nv-i{max-width:720px;margin:0 0 44px;border-block:1px solid rgba(226,183,106,.35);text-transform:none}.nv-i summary{display:flex;align-items:center;justify-content:space-between;min-height:52px;cursor:pointer;list-style:none;color:#E2B76A;font:400 16px 'Inter',system-ui,sans-serif;letter-spacing:0}.nv-i summary::-webkit-details-marker{display:none}.nv-i summary::after{content:"+";font-size:22px}.nv-i[open] summary::after{content:"–"}
+.nv-i ul{list-style:none;margin:0!important;padding:0 0 14px!important}.nv-i li{margin:0!important}.nv-i a{display:flex;align-items:center;min-height:44px;font:400 16px/1.4 'Inter',system-ui,sans-serif;letter-spacing:0;color:#EFE8DC!important;text-decoration:none}.nv-i a:hover{color:#E2B76A!important}
+@media (min-width:700px){.nv-i ul{columns:2;column-gap:36px}.nv-i li{break-inside:avoid}}
+.nv-f{grid-column:1/-1;padding-bottom:36px;border-bottom:1px solid rgba(239,232,220,.12)}
+#nv-d *,.nv-b *,.nv-c *,.nv-i *,.nv-f *{text-transform:none!important}
+.t-hero .topnav,.t-hero .lingua summary{background:rgba(11,16,48,.72)!important}
+:target{scroll-margin-top:76px}h2[id],section[id]{scroll-margin-top:76px}
+@media (max-width:700px){.topnav{width:100%;box-sizing:border-box;justify-content:space-between!important}.topnav a[href$="#prenota"]{display:none}}
+@media (min-width:701px) and (max-width:900px){.brand b{display:none}.topnav{gap:16px!important;padding-inline:18px!important}.topnav a[href$="#prenota"]{display:none}header:has(.topnav){gap:12px!important}}
+@media (prefers-reduced-motion:reduce){.nv-b{transition:none}}
+</style><!--/nv:stile-->
 </head>
 <body>
 <div class="vpage" style="width:100%;background:transparent;color:#EFE8DC;font-family:'Inter',system-ui,sans-serif;font-weight:300">
@@ -235,10 +269,8 @@ input::placeholder{text-transform:uppercase}
     <div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,17,26,.75) 0%,rgba(15,17,26,.35) 40%,rgba(15,17,26,1) 100%)"></div>
     <header style="position:relative;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center;padding:32px clamp(20px,4.5vw,64px)">
       <a class="brand" href="/" aria-label="Dimora delle Storie — torna alla home"><img src="/img/logo-icona.svg" alt="" style="height:52px;width:auto;display:block"><b>Dimora<br>delle Storie</b></a>
-      <nav class="topnav" style="display:flex;flex-wrap:wrap;gap:28px;align-items:center;font-size:13px;letter-spacing:.06em;padding:12px 28px;border-radius:999px;background:rgba(239,232,220,.08);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.18)">
-        <a href="/" style="text-decoration:none">Home</a><a href="/#dimore" style="text-decoration:none">Dimore</a><a href="/la-dimora" style="text-decoration:none">La casa</a><a href="/storie" style="text-decoration:none" aria-current="page">Storie</a><a href="/tempio-pausania" style="text-decoration:none">Tempio</a><a href="/#prenota" style="text-decoration:none">Contatti</a>
-      </nav><!--pb--><a class="btn-prenota" href="/prenota">Prenota</a><!--/pb-->
-    </header>
+      <nav class="topnav" style="display:flex;flex-wrap:wrap;gap:28px;align-items:center;font-size:13px;letter-spacing:.06em;padding:12px 28px;border-radius:999px;background:rgba(239,232,220,.08);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.18)"><button class="nv-m" type="button" data-nv aria-haspopup="dialog" aria-label="Apri il menu"><i></i><span>Menu</span></button><a href="/#dimore" style="text-decoration: none">Alloggi</a><a href="/tempio-pausania" style="text-decoration: none" aria-current="true">Tempio</a><a href="/storie" style="text-decoration: none">Storie</a><a href="/#prenota" style="text-decoration: none">Contatti</a></nav><!--pb--><a class="btn-prenota" href="/prenota">Prenota</a><!--/pb-->
+    </header><!--nv:percorso--><nav class="nv-c" aria-label="Percorso"><ol><li><a href="/">Home</a></li><li><a href="/tempio-pausania">Tempio e Gallura</a></li><li aria-current="page"><span>Dove dormire: zone e prezzi</span></li></ol></nav><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.dimoradellestorie.com/"}, {"@type": "ListItem", "position": 2, "name": "Tempio e Gallura", "item": "https://www.dimoradellestorie.com/tempio-pausania"}, {"@type": "ListItem", "position": 3, "name": "Dove dormire: zone e prezzi", "item": "https://www.dimoradellestorie.com/storie/dove-dormire-a-tempio-pausania"}]}</script><!--/nv:percorso-->
     <div style="position:relative;flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;padding:0 clamp(20px,4.5vw,64px) 48px;max-width:960px">
       <span style="font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#8FA2E6"><a href="/storie" style="text-decoration:none">Il Libro delle Storie</a> · Capitolo II · Storie di Tempio</span>
       <h1 style="margin:0;font-family:'Bodoni Moda',Georgia,serif;font-weight:400;font-size:clamp(24px,3.6vw,50px);line-height:1.18;text-transform:uppercase;letter-spacing:.07em;font-variation-settings:'opsz' 11">Dove dormire a Tempio Pausania</h1>
@@ -250,21 +282,21 @@ input::placeholder{text-transform:uppercase}
 
 <p class="lead">Per una visita di due o tre giorni conviene dormire nel centro storico di Tempio Pausania: si gira tutto a piedi e l'auto serve solo per il Limbara e per il mare. Chi viaggia in famiglia sta più comodo in un appartamento con cucina; chi cerca silenzio e spazio può guardare agli stazzi e agli agriturismi della campagna.</p>
 
-<h2>In quale zona dormire</h2>
+<!--nv:indice--><details class="nv-i"><summary>In questa pagina</summary><ul><li><a href="#nv-in-quale-zona-dormire">In quale zona dormire</a></li><li><a href="#nv-hotel-b-b-o-appartamento">Hotel, B&amp;B o appartamento?</a></li><li><a href="#nv-quanto-costa-dormire-a-tempio-pausania">Quanto costa dormire a Tempio Pausania</a></li><li><a href="#nv-quando-prenotare">Quando prenotare</a></li><li><a href="#nv-dormire-a-tempio-e-andare-al-mare">Dormire a Tempio e andare al mare</a></li><li><a href="#nv-arrivare-e-parcheggiare">Arrivare e parcheggiare</a></li><li><a href="#nv-le-nostre-case-nel-centro-storico">Le nostre case nel centro storico</a></li><li><a href="#nv-domande-frequenti">Domande frequenti</a></li></ul></details><!--/nv:indice--><h2 id="nv-in-quale-zona-dormire">In quale zona dormire</h2>
 <ul>
 <li><strong>Centro storico.</strong> È la zona più comoda per chi viene a visitare la città: <a href="/tempio-pausania">Cattedrale, piazza Gallura e Teatro del Carmine</a> sono a pochi minuti a piedi l'uno dall'altro, come i locali per la cena. Si dorme in palazzi di granito, in camere, B&amp;B e appartamenti.</li>
 <li><strong>Verso Fonte Nuova e Rinaggiu.</strong> La parte alta e alberata della città, vicina alle fonti. È più verde e tranquilla, e il centro resta raggiungibile con una passeggiata.</li>
 <li><strong>Campagna e stazzi.</strong> Attorno a Tempio ci sono agriturismi e antiche case rurali tra sughere e graniti. Sono belli d'estate, ma l'auto serve per ogni spostamento, anche la sera.</li>
 </ul>
 
-<h2>Hotel, B&amp;B o appartamento?</h2>
+<h2 id="nv-hotel-b-b-o-appartamento">Hotel, B&amp;B o appartamento?</h2>
 <ul>
 <li><strong>B&amp;B e affittacamere:</strong> adatti a una o due notti in coppia. La colazione è quasi sempre compresa; la cucina, di solito, non c'è.</li>
 <li><strong>Hotel:</strong> utili se servono reception e ristorante. In città sono pochi e spesso fuori dal centro storico.</li>
 <li><strong>Appartamenti e case vacanze:</strong> la scelta migliore da due o tre notti in su. C'è più spazio e si entra e si esce con i propri orari.</li>
 </ul>
 
-<h2>Quanto costa dormire a Tempio Pausania</h2>
+<h2 id="nv-quanto-costa-dormire-a-tempio-pausania">Quanto costa dormire a Tempio Pausania</h2>
 <p>Ecco i prezzi indicativi per due persone, a notte, che abbiamo letto sui portali il 2 gennaio 2027 per alloggi del centro con voti da 9 in su:</p>
 <div class="tab"><table>
 <thead><tr><th>Periodo</th><th>Camera con colazione</th><th>Appartamento in centro</th></tr></thead>
@@ -277,7 +309,7 @@ input::placeholder{text-transform:uppercase}
 </tbody></table></div>
 <p>Prima di confrontare due offerte guardate il totale: su alcuni annunci pulizie e biancheria si pagano a parte. Nelle nostre case sono già comprese nel prezzo.</p>
 
-<h2>Quando prenotare</h2>
+<h2 id="nv-quando-prenotare">Quando prenotare</h2>
 <ul>
 <li><strong>Carnevale, dal 4 al 9 febbraio 2027:</strong> è il periodo più richiesto dell'anno e il centro si riempie per primo. Qui trovate <a href="/storie/carnevale-di-tempio-pausania-2027">date e consigli sul Carnevale di Tempio</a>.</li>
 <li><strong>Agosto:</strong> le settimane intorno a Ferragosto sono le prime a finire.</li>
@@ -285,10 +317,10 @@ input::placeholder{text-transform:uppercase}
 <li><strong>Primavera e autunno:</strong> si trova posto più facilmente e i prezzi sono più bassi. Sono anche le stagioni migliori per camminare sul Limbara.</li>
 </ul>
 
-<h2>Dormire a Tempio e andare al mare</h2>
+<h2 id="nv-dormire-a-tempio-e-andare-al-mare">Dormire a Tempio e andare al mare</h2>
 <p>D'estate molti scelgono Tempio come base: Badesi e Isola Rossa sono a circa 35-40 minuti, Vignola a 45, Santa Teresa a un'ora, e la sera si torna al fresco. Qui c'è la tabella con <a href="/storie/spiagge-vicino-a-tempio-pausania">le spiagge più vicine a Tempio Pausania</a>, distanze comprese.</p>
 
-<h2>Arrivare e parcheggiare</h2>
+<h2 id="nv-arrivare-e-parcheggiare">Arrivare e parcheggiare</h2>
 <ul>
 <li><strong>In aereo:</strong> l'aeroporto più vicino è Olbia Costa Smeralda, a circa 50 km, poco meno di un'ora in auto. Alghero è a circa 100 km.</li>
 <li><strong>In nave:</strong> i porti di Olbia e Golfo Aranci sono a meno di un'ora di strada.</li>
@@ -296,7 +328,7 @@ input::placeholder{text-transform:uppercase}
 <li><strong>In auto:</strong> le vie del centro sono strette. Chiedete sempre a chi vi ospita dove lasciare la macchina: da noi ci sono parcheggi gratuiti nella piazza adiacente.</li>
 </ul>
 
-<h2>Le nostre case nel centro storico</h2>
+<h2 id="nv-le-nostre-case-nel-centro-storico">Le nostre case nel centro storico</h2>
 <p>La Dimora delle Storie è un palazzetto di granito del 1930 in piazza Eleonora d'Arborea. Ha tre case indipendenti, ognuna per due persone e con il proprio bagno:</p>
 <ul>
 <li><a href="/loft-dell-antiquario"><strong>Loft dell'Antiquario</strong></a>: 45 mq all'ultimo piano, velluto blu e peonie dipinte, con la zona notte separabile.</li>
@@ -305,18 +337,22 @@ input::placeholder{text-transform:uppercase}
 </ul>
 <p>Siete in quattro? Il Loft e la Suite si prenotano anche insieme: è <a href="/la-dimora-intera">la Dimora intera</a>. Per avere il prezzo esatto <a href="/prenota">inserite le date</a>: prenotate direttamente con noi, senza intermediari. Se avete dubbi, scriveteci su <a href="https://wa.me/393791656864">WhatsApp</a>.</p>
 
-<h2>Domande frequenti</h2>
+<h2 id="nv-domande-frequenti">Domande frequenti</h2>
 <div class="dom"><details><summary>Qual è la zona migliore dove dormire a Tempio Pausania?</summary><p>Il centro storico, se volete visitare la città a piedi: chiese, piazze e locali sono a pochi minuti l&#x27;uno dall&#x27;altro. La campagna è adatta a chi cerca silenzio e ha l&#x27;auto.</p></details><details><summary>Quanto costa dormire a Tempio Pausania?</summary><p>A inizio gennaio 2027, per due persone, una camera con colazione in centro costava in genere tra 75 e 95 euro a notte e un appartamento tra 80 e 110. In luglio e agosto si sale, e a Carnevale ancora di più.</p></details><details><summary>Quante notti fermarsi?</summary><p>Una giornata basta per il centro storico. Con due o tre notti si aggiungono il Nuraghe Majori, il Monte Limbara e una giornata al mare.</p></details><details><summary>Serve l&#x27;auto?</summary><p>Per il centro storico no. Serve per il Limbara, per il Nuraghe Majori e per le spiagge: le più vicine sono a circa 35 chilometri.</p></details><details><summary>Tempio Pausania è una buona base per il mare?</summary><p>Sì, se non cercate la spiaggia sotto casa: Badesi e Isola Rossa sono a circa 35-40 minuti d&#x27;auto e la sera, a 566 metri di quota, fa più fresco.</p></details></div>
     <nav class="cv" aria-label="Continua il viaggio"><h2>Continua il viaggio</h2>
       <div class="cv-grid"><a class="cv-card" href="/loft-dell-antiquario"><span>Dormire qui</span><strong>Loft dell&#x27;Antiquario</strong><em>Velluto blu all&#x27;ultimo piano</em></a><a class="cv-card" href="/suite-del-viaggiatore"><span>Dormire qui</span><strong>Suite del Viaggiatore</strong><em>Sabbia e oro, sulla sala da tè</em></a><a class="cv-card" href="/antica-latteria-1930"><span>Dormire qui</span><strong>Antica Latteria 1930</strong><em>Granito a vista, dal 1930</em></a><a class="cv-card" href="/storie/carnevale-di-tempio-pausania-2027"><span>Leggi anche</span><strong>Carnevale di Tempio Pausania 2027</strong><em>Carrasciali Timpiesu: date, sfilate e consigli</em></a><a class="cv-card" href="/storie/spiagge-vicino-a-tempio-pausania"><span>Leggi anche</span><strong>Le spiagge più vicine a Tempio Pausania</strong><em>Dal centro storico al mare della Gallura: chilometri, minuti e consigli</em></a><a class="cv-card" href="/tempio-pausania"><span>Tempio Pausania</span><strong>Cosa vedere in città</strong><em>Il centro di granito e i dintorni</em></a></div></nav>
     <div class="art-nav"><a class="gold" href="/prenota">Verifica disponibilità</a><a href="https://wa.me/393791656864">Scrivici su WhatsApp</a><a href="/storie#p10">Torna al libro</a></div>
     <aside class="fonti"><h3>Fonti</h3><ul><li><a href="https://www.sardegnaturismo.it/it/esplora/tempio-pausania" rel="noopener">Sardegna Turismo — Tempio Pausania</a></li><li><a href="https://www.italia.it/it/sardegna/tempio-pausania" rel="noopener">Italia.it — Tempio Pausania</a></li><li><a href="https://www.touringclub.it/destinazioni/tempio-pausania" rel="noopener">Touring Club Italiano — Tempio Pausania</a></li><li><a href="https://it.wikivoyage.org/wiki/Tempio_Pausania" rel="noopener">Wikivoyage — Tempio Pausania</a></li><li><a href="https://sardegnaturismo.it/it/esplora/monte-limbara" rel="noopener">Sardegna Turismo — Monte Limbara</a></li><li><a href="https://www.italia.it/it/sardegna/massiccio-del-limbara" rel="noopener">Italia.it — Massiccio del Limbara</a></li></ul></aside>
   </main>
-  <footer style="border-top:1px solid rgba(239,232,220,.12);padding:56px clamp(20px,4.5vw,64px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:32px;font-size:14px;line-height:1.8;color:rgba(239,232,220,.74)">
-    <div style="display:flex;flex-direction:column;gap:8px"><a href="/" style="text-decoration:none;font-family:'Bodoni Moda',Georgia,serif;font-size:19px;color:#EFE8DC;text-transform:uppercase;letter-spacing:.08em">Dimora delle Storie</a><span>Piazza Eleonora d'Arborea 6<br>07029 Tempio Pausania (SS)</span><span style="font-size:12px;letter-spacing:.12em;color:rgba(239,232,220,.55)">CIN IT090070C2000S8992</span><span><a href="/privacy" style="text-decoration:none">Privacy</a> · <a href="/cookie" style="text-decoration:none">Cookie</a></span></div>
+  <footer style="border-top:1px solid rgba(239,232,220,.12);padding:56px clamp(20px,4.5vw,64px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:32px;font-size:14px;line-height:1.8;color:rgba(239,232,220,.74)"><!--nv:mappa--><nav class="nv-f" aria-label="Tutte le pagine"><div class="nv-g"><div><h2>Alloggi</h2><ul><li><a href="/loft-dell-antiquario">Loft dell'Antiquario<small>Ultimo piano, 45 mq, 2 ospiti</small></a></li><li><a href="/suite-del-viaggiatore">Suite del Viaggiatore<small>Primo piano, 25 mq, 2 ospiti</small></a></li><li><a href="/antica-latteria-1930">Antica Latteria 1930<small>Due livelli, 38 mq, 2 ospiti</small></a></li><li><a href="/la-dimora-intera">La Dimora intera<small>Loft e Suite insieme, 4 ospiti</small></a></li><li><a href="/la-dimora">La casa e la sala da tè</a></li></ul></div><div><h2>Tempio e Gallura</h2><ul><li><a href="/tempio-pausania">Cosa vedere a Tempio</a></li><!--soloit--><li><a href="/storie/spiagge-vicino-a-tempio-pausania">Le spiagge più vicine</a></li><!--/soloit--><li><a href="/cinque-giorni-in-gallura">Cinque giorni in Gallura</a></li><!--soloit--><li><a href="/storie/tempio-in-un-weekend">Tempio in un weekend</a></li><!--/soloit--><!--soloit--><li><a href="/storie/dove-dormire-a-tempio-pausania" aria-current="page">Dove dormire: zone e prezzi</a></li><!--/soloit--><!--soloit--><li><a href="/storie/carnevale-di-tempio-pausania-2027">Il Carnevale 2027</a></li><!--/soloit--></ul></div><div><h2>Storie</h2><ul><li><a href="/storie">Il Libro delle Storie</a></li><!--soloit--><li><a href="/storie/leggenda-dell-antiquario">La leggenda dell'Antiquario</a></li><!--/soloit--><!--soloit--><li><a href="/storie/suppa-cuata-zuppa-gallurese">La suppa cuata</a></li><!--/soloit--><!--soloit--><li><a href="/scrivi-la-tua-storia">Scrivete la vostra storia</a></li><!--/soloit--></ul></div><div><h2>Prenotare e contatti</h2><ul><li><a href="/prenota">Verificate le date</a></li><!--soloit--><li><a href="/carnevale">Prenotare per il Carnevale</a></li><!--/soloit--><li><a href="https://wa.me/393791656864">WhatsApp</a></li><li><a href="tel:+393791656864">+39 379 165 6864</a></li><li><a href="mailto:info@dimoradellestorie.com">info@dimoradellestorie.com</a></li></ul></div></div></nav><!--/nv:mappa-->    <div style="display:flex;flex-direction:column;gap:8px"><a href="/" style="text-decoration:none;font-family:'Bodoni Moda',Georgia,serif;font-size:19px;color:#EFE8DC;text-transform:uppercase;letter-spacing:.08em">Dimora delle Storie</a><span>Piazza Eleonora d'Arborea 6<br>07029 Tempio Pausania (SS)</span><span style="font-size:12px;letter-spacing:.12em;color:rgba(239,232,220,.55)">CIN IT090070C2000S8992</span><span><a href="/privacy" style="text-decoration:none">Privacy</a> · <a href="/cookie" style="text-decoration:none">Cookie</a></span></div>
     <div style="display:flex;flex-direction:column;gap:4px"><a href="tel:+393791656864" style="text-decoration:none">+39 379 165 6864</a><a href="mailto:info@dimoradellestorie.com" style="text-decoration:none">info@dimoradellestorie.com</a><a href="https://www.instagram.com/dimoradellestorie" style="text-decoration:none">Instagram · @dimoradellestorie</a></div>
   </footer>
 </div>
 <script id="va">window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>
-</body>
+<!--nv:menu--><div class="nv-b"><a href="/" aria-label="Dimora delle Storie — torna alla home"><img src="/img/logo-icona.svg" alt=""></a><button type="button" data-nv aria-haspopup="dialog" aria-label="Apri il menu"><i></i><span>Menu</span></button><a class="nv-p" href="/prenota">Prenota</a></div><dialog id="nv-d" aria-label="Menu del sito"><div class="su"><strong>Dimora delle Storie</strong><button class="chiudi" type="button">Chiudi</button></div><div class="nv-g"><div><h2>Alloggi</h2><ul><li><a href="/loft-dell-antiquario">Loft dell'Antiquario<small>Ultimo piano, 45 mq, 2 ospiti</small></a></li><li><a href="/suite-del-viaggiatore">Suite del Viaggiatore<small>Primo piano, 25 mq, 2 ospiti</small></a></li><li><a href="/antica-latteria-1930">Antica Latteria 1930<small>Due livelli, 38 mq, 2 ospiti</small></a></li><li><a href="/la-dimora-intera">La Dimora intera<small>Loft e Suite insieme, 4 ospiti</small></a></li><li><a href="/la-dimora">La casa e la sala da tè</a></li></ul></div><div><h2>Tempio e Gallura</h2><ul><li><a href="/tempio-pausania">Cosa vedere a Tempio</a></li><!--soloit--><li><a href="/storie/spiagge-vicino-a-tempio-pausania">Le spiagge più vicine</a></li><!--/soloit--><li><a href="/cinque-giorni-in-gallura">Cinque giorni in Gallura</a></li><!--soloit--><li><a href="/storie/tempio-in-un-weekend">Tempio in un weekend</a></li><!--/soloit--><!--soloit--><li><a href="/storie/dove-dormire-a-tempio-pausania" aria-current="page">Dove dormire: zone e prezzi</a></li><!--/soloit--><!--soloit--><li><a href="/storie/carnevale-di-tempio-pausania-2027">Il Carnevale 2027</a></li><!--/soloit--></ul></div><div><h2>Storie</h2><ul><li><a href="/storie">Il Libro delle Storie</a></li><!--soloit--><li><a href="/storie/leggenda-dell-antiquario">La leggenda dell'Antiquario</a></li><!--/soloit--><!--soloit--><li><a href="/storie/suppa-cuata-zuppa-gallurese">La suppa cuata</a></li><!--/soloit--><!--soloit--><li><a href="/scrivi-la-tua-storia">Scrivete la vostra storia</a></li><!--/soloit--></ul></div><div><h2>Prenotare e contatti</h2><ul><li><a href="/prenota">Verificate le date</a></li><!--soloit--><li><a href="/carnevale">Prenotare per il Carnevale</a></li><!--/soloit--><li><a href="https://wa.me/393791656864">WhatsApp</a></li><li><a href="tel:+393791656864">+39 379 165 6864</a></li><li><a href="mailto:info@dimoradellestorie.com">info@dimoradellestorie.com</a></li></ul></div></div></dialog><script>(()=>{const d=document.getElementById('nv-d'),b=document.querySelector('.nv-b');if(!d)return;
+document.querySelectorAll('[data-nv]').forEach(x=>x.onclick=()=>{d.showModal();document.documentElement.style.overflow='hidden';d.scrollTop=0});
+d.addEventListener('close',()=>document.documentElement.style.overflow='');
+d.addEventListener('click',e=>{if(e.target===d||e.target.closest('a,.chiudi'))d.close()});
+const g=()=>{const s=scrollY>420;b.classList.toggle('su',s)};addEventListener('scroll',g,{passive:true});g();
+if(innerWidth>=700)document.querySelectorAll('.nv-i').forEach(x=>x.open=true)})()</script><!--/nv:menu--></body>
 </html>

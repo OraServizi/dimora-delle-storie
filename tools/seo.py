@@ -11,6 +11,7 @@ Va lanciato dopo gli altri generatori: storie.py, tempio.py e prenota.py lo rich
 Uso: python3 tools/seo.py
 """
 import datetime, glob, html, json, os, re
+import navigazione
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://www.dimoradellestorie.com"
@@ -167,7 +168,7 @@ def sitemap(tutte):
 def main():
     tutte = pagine()
     for p in tutte:
-        s = analytics(og_jpg(locale(meta(rd(p), p))))
+        s = navigazione.applica(analytics(og_jpg(locale(meta(navigazione.togli(rd(p)), p)))), p)
         if p == "index.html":
             s = home_jsonld(s)
             if GSC not in s: s = re.sub(r'(<meta name="description"[^>]*>)', lambda m: m.group(1) + "\n" + GSC, s, count=1)
