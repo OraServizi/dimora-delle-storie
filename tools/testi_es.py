@@ -717,3 +717,101 @@ _JS = [
  '"La Dimora entera"',
 ]
 JS = [(a, n or b) for (a, b), n in zip(_EN, _JS)]
+
+# Guida di Tempio: testi aggiunti a gennaio 2027
+T.update({
+ 'Il centro storico: i luoghi da non perdere':
+  'El casco antiguo: los lugares imprescindibles',
+ "Tempio sorge su un altopiano di granito a circa 566 metri, ai piedi del Monte Limbara, e conta circa 14 mila abitanti. Il centro storico si gira tutto a piedi partendo dalla Dimora, in piazza Eleonora d'Arborea: chiese medievali, palazzi nobiliari, piazze e fontane, quasi tutto a pochi minuti l'uno dall'altro.":
+  "Tempio se alza sobre una meseta de granito a unos 566 metros, al pie del monte Limbara, y tiene unos 14.000 habitantes. Todo el casco antiguo se recorre a pie desde la Dimora, en la piazza Eleonora d'Arborea: iglesias medievales, palacios nobiliarios, plazas y fuentes, casi todo a pocos minutos entre sí.",
+ "Interamente in blocchi di granito, è il cuore religioso della città. Nata all'inizio del Duecento, fu ampliata e rifatta tra il 1832 e il 1839, quando venne riconsacrata. Dentro, altari e pulpito in marmo in stile barocco genovese. Si affaccia su piazza San Pietro, a pochi minuti a piedi dalla Dimora.":
+  'Construida enteramente con bloques de granito, es el corazón religioso de la ciudad. Fundada a principios del siglo XIII, fue ampliada y reconstruida entre 1832 y 1839, cuando volvió a consagrarse. En su interior, altares y púlpito de mármol de estilo barroco genovés. Da a la piazza San Pietro, a pocos minutos a pie de la Dimora.',
+ "Proprio di fronte alla Cattedrale, con la facciata di granito, eretto probabilmente tra il XIII e il XIV secolo. Secondo la tradizione sorge dove in età romana c'era un tempio dedicato a Castore e Polluce: una delle ipotesi sull'origine del nome della città.":
+  'Justo enfrente de la catedral, con su fachada de granito, levantado probablemente entre los siglos XIII y XIV. Según la tradición, se alza donde en época romana había un templo dedicado a Cástor y Pólux: una de las hipótesis sobre el origen del nombre de la ciudad.',
+ "Accanto alla Cattedrale, di origine duecentesca: con lei e con l'Oratorio forma il principale complesso religioso di Tempio, tutto raccolto intorno alla stessa piazza. A dicembre la sua facciata si accende con il videomapping di Natale.":
+  'Junto a la catedral, de origen medieval (siglo XIII): con ella y con el oratorio forma el principal conjunto religioso de Tempio, reunido en torno a la misma plaza. En diciembre su fachada se ilumina con el videomapping de Navidad.',
+ 'Nella piccola piazza omonima, è legata a una storia di sangue e di penitenza: secondo la tradizione la fece costruire nel Seicento un nobile della famiglia Misorro per espiare le sue colpe. Le sue iniziali, si racconta, sono ancora incise nella pietra.':
+  'En la pequeña plaza del mismo nombre, está ligada a una historia de sangre y penitencia: según la tradición, un noble de la familia Misorro la mandó construir en el siglo XVII para expiar sus culpas. Sus iniciales, se dice, siguen grabadas en la piedra.',
+ "La chiesa e il convento di San Francesco (1543-48) sono considerati la prima testimonianza rinascimentale della Sardegna. Poco lontano, la chiesa del Pilar, del Seicento, ha invece un'aria tutta spagnola.":
+  'La iglesia y el convento de San Francesco (1543-48) se consideran el primer testimonio renacentista de Cerdeña. No muy lejos, la iglesia del Pilar, del siglo XVII, tiene un aire totalmente español.',
+ 'Piazza Gallura e il Palazzo Pes di Villamarina':
+  'La piazza Gallura y el palacio Pes di Villamarina',
+ 'La piazza del Municipio, dove un tempo sorgeva il convento delle Cappuccine, è il salotto della città. Vi si affaccia il palazzo settecentesco dei marchesi Pes di Villamarina, oggi sede della Curia e del Museum Templense, il museo diocesano.':
+  'La plaza del ayuntamiento, donde antes se levantaba el convento de las Capuchinas, es el salón de la ciudad. A ella se asoma el palacio del siglo XVIII de los marqueses Pes di Villamarina, hoy sede de la Curia y del Museum Templense, el museo diocesano.',
+ 'La casa di Nino di Gallura':
+  'La casa de Nino di Gallura',
+ "Nella via che porta il suo nome, i resti di una residenza medievale che la tradizione attribuisce a Nino Visconti, giudice di Gallura nel Duecento e amico di Dante, che lo incontra nell'VIII canto del Purgatorio: «giudice Nin gentil».":
+  'En la calle que lleva su nombre, los restos de una residencia medieval que la tradición atribuye a Nino Visconti, juez de Gallura en el siglo XIII y amigo de Dante, que lo encuentra en el canto VIII del Purgatorio: «giudice Nin gentil».',
+ "Il piccolo, elegante teatro cittadino in stile liberty, costruito alla fine degli anni Venti. Sulla stessa piazza, nell'ex collegio degli Scolopi, il museo dedicato al tenore tempiese Bernardo De Muro (1881-1955), a ingresso libero.":
+  'El pequeño y elegante teatro de la ciudad, de estilo modernista, construido a finales de los años veinte. En la misma plaza, en el antiguo colegio de los Escolapios, el museo dedicado al tenor nacido en Tempio Bernardo De Muro (1881-1955), con entrada libre.',
+ "Dedicata a Fabrizio De André, che visse a lungo nella campagna di Tempio, alla tenuta dell'Agnata. L'installazione colorata della piazza è stata progettata insieme a Renzo Piano, suo amico.":
+  "Dedicada al cantautor Fabrizio De André, que vivió muchos años en el campo de Tempio, en la finca de l'Agnata. La colorida instalación de la plaza se diseñó junto con su amigo Renzo Piano.",
+ 'La stazione e le tele di Giuseppe Biasi':
+  'La estación y los lienzos de Giuseppe Biasi',
+ "La stazione ferroviaria, costruita tra il 1929 e il 1931, è uno degli edifici più curiosi della città: nella sala d'aspetto, rivestita in legno, erano state collocate le tele di Giuseppe Biasi, il maggiore pittore sardo del Novecento, con scene di vita di paese. Da qui parte il Trenino Verde per Palau.":
+  'La estación de tren, construida entre 1929 y 1931, es uno de los edificios más curiosos de la ciudad: en su sala de espera revestida de madera se colocaron los lienzos de Giuseppe Biasi, el mayor pintor sardo del siglo XX, con escenas de la vida de los pueblos. De aquí sale el Trenino Verde hacia Palau.',
+ 'Le Fonti di Rinaggiu e il Parco delle Rimembranze':
+  'Las fuentes de Rinaggiu y el Parco delle Rimembranze',
+ 'In fondo al viale alberato di Fonte Nuova, una passeggiata di pochi minuti: le sorgenti di acqua oligominerale, note già in epoca romana, hanno reso Tempio famosa per le sue acque. Lungo la strada, il Parco delle Rimembranze: ogni leccio ricorda un tempiese caduto nella Grande Guerra.':
+  'Al final de la avenida arbolada de Fonte Nuova, a pocos minutos a pie: estos manantiales de agua de baja mineralización, conocidos ya en época romana, hicieron famosa a Tempio por sus aguas. Por el camino, el Parco delle Rimembranze: cada encina recuerda a un vecino de Tempio caído en la Gran Guerra.',
+ 'Facciate in blocchi di pietra grigia e strade lastricate: per questo Tempio è la «Città di pietra». Al tramonto, con i lampioni accesi, la pietra prende un colore caldo. La Dimora stessa è un palazzetto di granito del 1930.':
+  'Fachadas de bloques de piedra gris y calles empedradas: por eso Tempio es la «Ciudad de piedra». Al atardecer, con las farolas encendidas, la piedra toma un color cálido. La propia Dimora es una pequeña casa de granito de 1930.',
+ 'Il piatto simbolo della cucina gallurese: pane raffermo, formaggio e brodo di pecora, a strati e cotti al forno. Da assaggiare nei locali del centro con un bicchiere di Vermentino di Gallura.':
+  'El plato emblemático de Gallura: pan duro, queso y caldo de oveja, en capas y horneados. Para probar en los locales del centro con una copa de Vermentino di Gallura.',
+ 'La storia e la ricetta →':
+  'La historia y la receta (en italiano) →',
+ 'A circa 2 km dalla città, lungo la statale per Palau, in mezzo a un bosco di sughere e lecci: è il nuraghe meglio conservato di Tempio, abitato tra il 1400 e il 900 a.C. Da metà aprile a ottobre, nella sala più grande, vive una colonia di minuscoli pipistrelli; dalla terrazza del bastione si abbraccia tutta la valle (ingresso a pagamento).':
+  'A unos 2 km de la ciudad, por la carretera de Palau, en medio de un bosque de alcornoques y encinas: el nuraghe mejor conservado de Tempio, una torre de piedra de la Edad del Bronce habitada entre el 1400 y el 900 a. C. De mediados de abril a octubre vive en la sala mayor una colonia de diminutos murciélagos; desde la terraza del bastión se abarca todo el valle (entrada de pago).',
+ "Alle spalle della città. La cima di Punta Balistreri arriva a 1.359 metri; il sentiero «la sommità», lungo 12 km, attraversa i boschi e il giardino del Pavari. D'estate, lungo il Rio Pisciaroni, ci sono le piscine naturali; d'inverno, a volte, la neve sulle creste.":
+  'Justo detrás de la ciudad. La cima, Punta Balistreri, alcanza los 1.359 metros; el sendero «la sommità», de 12 km, atraviesa los bosques y el jardín del Pavari. En verano, a lo largo del Rio Pisciaroni, hay piscinas naturales; en invierno, a veces, nieve en las crestas.',
+ 'Le spiagge del nord Sardegna sono in media a una cinquantina di chilometri: si raggiungono in giornata e la sera si torna al fresco della collina.':
+  'Las playas del norte de Cerdeña están de media a unos cincuenta kilómetros: una excursión fácil de un día, y por la noche se vuelve al fresco de las colinas.',
+ 'A febbraio il Carnevale storico tempiese, con i carri allegorici e il processo a Re Giorgio, riempie le piazze del centro: ogni anno conta circa centomila presenze.':
+  'En febrero el carnaval histórico de Tempio llena las plazas del casco antiguo con sus carrozas y el juicio al rey Giorgio: cada año reúne a unas cien mil personas.',
+ 'Dormire al Carnevale →':
+  'Alojarse en Carnaval →',
+ "Dalla Dimora, in piazza Eleonora d'Arborea, si sale a piazza San Pietro: Cattedrale, Oratorio del Rosario e Santa Croce. Poi la chiesa del Purgatorio, la casa di Nino di Gallura e le vie lastricate fino a piazza Gallura.":
+  "Desde la Dimora, en la piazza Eleonora d'Arborea, se sube a la piazza San Pietro: la catedral, el oratorio del Rosario y Santa Croce. Después la iglesia del Purgatorio, la casa de Nino di Gallura y las calles empedradas hasta la piazza Gallura.",
+ 'Teatro del Carmine e museo Bernardo De Muro, poi piazza Faber e la passeggiata nel viale di Fonte Nuova, tra i lecci del Parco delle Rimembranze, fino alle Fonti di Rinaggiu.':
+  'El Teatro del Carmine y el museo Bernardo De Muro, después la piazza Faber y el paseo por la avenida de Fonte Nuova, entre las encinas del Parco delle Rimembranze, hasta las fuentes de Rinaggiu.',
+ 'Quando andare':
+  'Cuándo ir',
+ 'Tempio non ha una sola stagione: ognuna ha la sua ragione per venire.':
+  'Tempio no tiene una sola temporada: cada una tiene su motivo para venir.',
+ 'Inverno':
+  'Invierno',
+ 'A dicembre le luci e il mercatino di Natale sul granito; a febbraio il Carnevale. Aria fresca di collina e sere da passare al caldo, con una tazza di tè.':
+  'En diciembre, las luces y el mercadillo de Navidad sobre el granito; en febrero, el carnaval. Aire fresco de colina y noches al calor, con una taza de té.',
+ 'Primavera':
+  'Primavera',
+ 'La stagione migliore per camminare: le giornate si allungano, i sentieri del Limbara sono verdi e il centro è tranquillo, prima della folla estiva della costa.':
+  'La mejor estación para caminar: los días se alargan, los senderos del Limbara están verdes y el casco antiguo está tranquilo, antes de la multitud veraniega de la costa.',
+ 'Estate':
+  'Verano',
+ 'A 566 metri di quota, Tempio è più fresca della costa: di giorno il mare, la sera il centro. A metà luglio, il festival internazionale del folklore.':
+  'A 566 metros de altitud, Tempio es más fresca que la costa: de día el mar, por la noche el casco antiguo. A mediados de julio, el festival internacional de folclore.',
+ 'Autunno':
+  'Otoño',
+ "Giornate ancora miti, la vendemmia nelle vigne della Gallura e i boschi del Limbara senza caldo: il periodo più quieto dell'anno.":
+  'Días todavía templados, la vendimia en los viñedos de Gallura y los bosques del Limbara sin calor: la época más tranquila del año.',
+ 'Tempio in un weekend':
+  'Tempio en un fin de semana (en italiano)',
+ 'Cosa vedere a Tempio Pausania in un giorno?':
+  '¿Qué ver en Tempio Pausania en un día?',
+ "La Cattedrale di San Pietro con l'Oratorio del Rosario e Santa Croce, la chiesa del Purgatorio, piazza Gallura, il Teatro del Carmine, piazza Faber e, nel pomeriggio, la passeggiata fino alle Fonti di Rinaggiu. Con l'auto, a pochi minuti, c'è anche il Nuraghe Majori.":
+  'La catedral de San Pietro con el oratorio del Rosario y Santa Croce, la iglesia del Purgatorio, la piazza Gallura, el Teatro del Carmine, la piazza Faber y, por la tarde, el paseo hasta las fuentes de Rinaggiu. En coche, el Nuraghe Majori está a pocos minutos.',
+ 'Quando andare a Tempio Pausania?':
+  '¿Cuándo visitar Tempio Pausania?',
+ "In ogni stagione: a febbraio per il Carnevale, a dicembre per le luci di Natale, in primavera e in autunno per camminare sul Limbara. D'estate è una base più fresca della costa.":
+  'En cualquier estación: en febrero por el carnaval, en diciembre por las luces de Navidad, en primavera y otoño para caminar por el Limbara. En verano es una base más fresca que la costa.',
+ 'Sardegna Cultura — La stazione ferroviaria di Tempio':
+  'Sardegna Cultura: la estación de tren de Tempio',
+ 'FAI — Stazione di Tempio Pausania e Trenino Verde':
+  'FAI: la estación de Tempio Pausania y el Trenino Verde',
+})
+T.update({
+ 'Cosa si mangia a Tempio Pausania?':
+  '¿Qué se come en Tempio Pausania?',
+ "La suppa cuata, il piatto simbolo della Gallura: pane raffermo, formaggio e brodo di pecora, a strati e cotti al forno. Da accompagnare con un bicchiere di Vermentino di Gallura; a Natale, i papassini con l'uva passa e le mandorle.":
+  'La suppa cuata, el plato emblemático de Gallura: pan duro, queso y caldo de oveja, en capas y horneados. Para acompañar con una copa de Vermentino di Gallura; en Navidad, los papassini con pasas y almendras.',
+})

@@ -42,7 +42,7 @@ META = {
     "storie.html": ("Il Libro delle Storie — Tempio Pausania e Gallura",
                    "Storie di Tempio Pausania e della Gallura, poesia e lingua gallurese: il Libro delle Storie della Dimora, da sfogliare come un libro."),
     "tempio-pausania.html": ("Cosa vedere a Tempio Pausania: centro storico e dintorni",
-                   "Cosa vedere a Tempio Pausania: cattedrale, oratori e palazzi di granito, le fonti di Rinaggiu, il Nuraghe Majori e il Limbara. Itinerario a piedi."),
+                   "Guida a Tempio Pausania scritta da chi ci vive: cosa vedere nel centro storico di granito in un giorno a piedi, il Nuraghe Majori, il Limbara e quando andare."),
     "storie/dove-dormire-a-tempio-pausania.html": ("Dove dormire a Tempio Pausania: case nel centro storico",
                    "Hotel, B&B o casa vacanze? A Tempio conviene il centro storico: tutto a piedi, il Limbara alle spalle, Olbia a 50 km. Consigli e come arrivare."),
     "storie/natale-a-tempio-pausania.html": ("Natale a Tempio Pausania 2026: programma ed eventi",
